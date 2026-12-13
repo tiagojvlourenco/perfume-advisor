@@ -1,1 +1,62 @@
 @import 'tailwindcss';
+@import '@fontsource/cormorant-garamond/latin-500.css';
+@import '@fontsource/cormorant-garamond/latin-600.css';
+
+@custom-variant dark (&:where([data-tema='escuro'], [data-tema='escuro'] *));
+
+/* Paleta (docs/FASE-0.md §9.1). As cores mudam com data-tema no <html>. */
+:root {
+  --pa-fundo: #faf8f4;
+  --pa-superficie: #fffefb;
+  --pa-texto: #141414;
+  --pa-texto-suave: #5f5b54;
+  --pa-linha: #e9e2d6;
+  --pa-areia: #e9e2d6;
+  --pa-bege: #cdbfa9;
+  --pa-dourado: #a8874f;
+  color-scheme: light;
+}
+
+[data-tema='escuro'] {
+  --pa-fundo: #0f0f0e;
+  --pa-superficie: #1a1917;
+  --pa-texto: #f2eee7;
+  --pa-texto-suave: #a8a39a;
+  --pa-linha: #2b2926;
+  --pa-areia: #262420;
+  --pa-bege: #5c5448;
+  --pa-dourado: #a8874f;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-fundo: var(--pa-fundo);
+  --color-superficie: var(--pa-superficie);
+  --color-texto: var(--pa-texto);
+  --color-texto-suave: var(--pa-texto-suave);
+  --color-linha: var(--pa-linha);
+  --color-areia: var(--pa-areia);
+  --color-bege: var(--pa-bege);
+  --color-dourado: var(--pa-dourado);
+  --font-titulo: 'Cormorant Garamond', ui-serif, Georgia, serif;
+  --font-texto: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-fundo text-texto font-texto antialiased;
+    min-height: 100dvh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

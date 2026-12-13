@@ -3,7 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0F0E" media="(prefers-color-scheme: dark)" />
     <title>Perfume Advisor</title>
+    <script>
+      // Aplica o tema antes da primeira pintura, para não haver clarão do tema errado.
+      // Mesma regra que resolverTema() em src/tema.ts.
+      ;(function () {
+        try {
+          var p = localStorage.getItem('pa.tema')
+          var escuro = p === 'escuro' || (p !== 'claro' && matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.dataset.tema = escuro ? 'escuro' : 'claro'
+        } catch (_) {}
+      })()
+    </script>
   </head>
   <body>
     <div id="raiz"></div>
