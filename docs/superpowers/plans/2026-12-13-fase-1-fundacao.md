@@ -74,7 +74,7 @@ docs/OPERACAO.md
 
 ---
 
-### Tarefa 1: Projeto base
+### Task 1 (Tarefa 1): Projeto base
 
 **Ficheiros:** criar `package.json`, `tsconfig.json`, `vite.config.ts`, `vitest.config.ts`, `.gitignore`, `app/index.html`, `app/src/main.tsx`, `app/src/App.tsx` (temporário), `app/src/estilos.css`, `app/src/App.test.tsx`.
 
@@ -92,7 +92,7 @@ docs/OPERACAO.md
 - [ ] **Passo 5:** `npm test` passa; `npm run tipos` sem erros; `npm run build` gera `dist/index.html`.
 - [ ] **Passo 6:** commit «Projeto base: Vite, React, TypeScript, Tailwind e Vitest».
 
-### Tarefa 2: Tokens de design, tipografia e tema
+### Task 2 (Tarefa 2): Tokens de design, tipografia e tema
 
 **Ficheiros:**
 - Criar: `core/formatacao.ts` + teste, `app/src/tema.ts` + teste.
@@ -123,7 +123,7 @@ docs/OPERACAO.md
 - [ ] **Passo 4:** `npm test` passa.
 - [ ] **Passo 5:** commit «Tema claro e escuro, tokens de design e formatação de datas».
 
-### Tarefa 3: Navegação e estrutura dos ecrãs
+### Task 3 (Tarefa 3): Navegação e estrutura dos ecrãs
 
 **Ficheiros:**
 - Criar: `app/src/navegacao.ts`, `app/src/rotas.tsx`, `app/src/componentes/{Estrutura,Icones,EstadoVazio}.tsx`, `app/src/ecras/*.tsx`, `app/src/componentes/Estrutura.test.tsx`, `app/src/ecras/Definicoes.test.tsx`.
@@ -154,7 +154,7 @@ docs/OPERACAO.md
 - [ ] **Passo 4:** `npm test` passa.
 - [ ] **Passo 5:** commit «Navegação principal e ecrãs com estados vazios».
 
-### Tarefa 4: Contrato de dados e validação
+### Task 4 (Tarefa 4): Contrato de dados e validação
 
 **Ficheiros:**
 - Criar: `core/dados/{ean,esquemas,integridade,catalogo}.ts` + testes, `scripts/lib/ler-dados.ts` + teste, `scripts/validar-dados.ts`, `scripts/construir-dados.ts`.
@@ -204,7 +204,7 @@ docs/OPERACAO.md
 - [ ] **Passo 4:** `npm test` passa; `npm run dados:validar` imprime `✓ Dados válidos (0 perfumes)`; `npm run dados:construir` cria o `catalogo.json`.
 - [ ] **Passo 5:** commit «Contrato de dados: esquemas, integridade e catálogo publicado».
 
-### Tarefa 5: Carregamento dos dados com cópia offline
+### Task 5 (Tarefa 5): Carregamento dos dados com cópia offline
 
 **Ficheiros:**
 - Criar: `app/src/dados/{armazem,repositorio}.ts` + `repositorio.test.ts`, `app/src/dados/ContextoCatalogo.tsx`, `app/src/componentes/FaixaLigacao.tsx` + teste.
@@ -235,7 +235,7 @@ docs/OPERACAO.md
 - [ ] **Passo 4:** `npm test` passa.
 - [ ] **Passo 5:** commit «Carregamento do catálogo com cópia offline e faixa de estado».
 
-### Tarefa 6: PWA — manifest, ícones, ecrãs de arranque e atualização controlada
+### Task 6 (Tarefa 6): PWA — manifest, ícones, ecrãs de arranque e atualização controlada
 
 **Ficheiros:**
 - Criar: `scripts/gerar-icones.ts`, `app/public/icones/*` e `app/public/arranque/*` (gerados e commitados), `app/src/componentes/AvisoNovaVersao.tsx` + teste.
@@ -269,7 +269,7 @@ docs/OPERACAO.md
 - [ ] **Passo 4:** `npm test` passa. `npm run build` gera `dist/manifest.webmanifest` e `dist/sw.js`, e `dist/sw.js` não refere `dados/catalogo.json`.
 - [ ] **Passo 5:** commit «PWA: manifest, ícones, ecrãs de arranque e aviso de nova versão».
 
-### Tarefa 7: Testes E2E, publicação no GitHub Pages e documentação
+### Task 7 (Tarefa 7): Testes E2E, publicação no GitHub Pages e documentação
 
 **Ficheiros:**
 - Criar: `playwright.config.ts`, `e2e/{navegacao,tema,offline,pwa}.spec.ts`, `.github/workflows/publicar.yml`, `docs/OPERACAO.md`.
