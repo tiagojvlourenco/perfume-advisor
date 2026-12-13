@@ -10,7 +10,7 @@
 - **Tudo no GitHub:** código, dados e site. Não há base de dados nem servidor próprios. **Custo: 0 €.**
 - **O repositório e o site são públicos.** É a condição do GitHub Pages no plano gratuito ([documentação do GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)). No repositório só entram dados públicos por natureza: catálogo, lojas e preços.
 - **Os teus dados pessoais ficam só no aparelho:** favoritos, coleção, avaliações, preferências e alertas. Podes exportá-los e importá-los num ficheiro. A sincronização entre o iPhone e o Mac fica para depois (secção 10).
-- **Os preços são recolhidos automaticamente todos os dias.** Ainda falta decidir onde corre essa tarefa (secção 6).
+- **Os preços são recolhidos automaticamente todos os dias** por uma tarefa agendada no Cloudflare Workers, que grava os resultados no repositório (secção 6).
 
 ---
 
@@ -35,7 +35,7 @@
 └───────────────▲───────────────────────────────────────────────┘
                 │ grava alterações em dados/ (commit)
 ┌───────────────┴───────────────────────────────────────────────┐
-│ Tarefa diária de recolha (onde corre: decisão pendente, §6)   │
+│ Tarefa diária de recolha: Cloudflare Workers (§6)             │
 │   lojas: só páginas de produto registadas, termos revistos    │
 │   IPMA: previsão diária                                       │
 └───────────────────────────────────────────────────────────────┘
@@ -118,7 +118,9 @@ perfume-advisor/
 
 ---
 
-## 6. Recolha automática de preços: onde corre (decisão pendente)
+## 6. Recolha automática de preços: onde corre
+
+> **Decidido a 13/12/2026: opção B, Cloudflare Workers.** Os limites do plano gratuito são confirmados no início da Fase 3, antes de escrever a integração.
 
 O código da recolha é um só (`scripts/recolher-precos.ts`) e não depende do sítio onde corre. As regras da Fase 0 mantêm-se todas:
 - só as páginas de produto registadas;
@@ -138,7 +140,7 @@ O código da recolha é um só (`scripts/recolher-precos.ts`) e não depende do 
 | B | **Cloudflare Workers** (serviço com tarefas agendadas e plano gratuito), que envia os resultados para o GitHub | Não depende do Mac | Mais uma conta; os limites do plano gratuito (tempo de processamento por execução, número de pedidos) têm de ser confirmados; pedidos saem de servidores, com mais risco de bloqueio |
 | C | **GitHub Actions** | O mais simples | Zona cinzenta nos termos (acima). **Não recomendo** |
 
-**Recomendação:** A, se o Mac estiver ligado ou for aberto quase todos os dias; caso contrário, B. A decisão só é precisa na Fase 3.
+**Recomendação inicial:** A, se o Mac estiver ligado ou for aberto quase todos os dias; caso contrário, B. **Escolhida: B.**
 
 **Atualização manual e alertas:** depende da opção escolhida. Na opção A, é um atalho no Mac. Os alertas de preço são avaliados na app quando a abres (Fase 5). Qualquer forma de notificação será avaliada nessa fase, lembrando que nada de pessoal pode ir para o repositório público.
 
@@ -214,7 +216,7 @@ O código da recolha é um só (`scripts/recolher-precos.ts`) e não depende do 
 
 | Risco | Mitigação |
 |---|---|
-| Termos das GitHub Actions para a recolha | A recolha corre fora das Actions (opção A ou B) |
+| Termos das GitHub Actions para a recolha | A recolha corre no Cloudflare Workers, fora das Actions |
 | Os dados pessoais perdem-se se o Safari limpar o armazenamento | Com a app instalada no ecrã principal o risco é menor; exportação fácil e lembrete periódico para fazer cópia |
 | Site público: direitos de imagens e textos | Marcadores gráficos, descrições próprias com fonte, `noindex` (§9) |
 | A recolha não corre num dia (Mac desligado, falha) | A frescura é calculada no aparelho: os preços passam a «Desatualizado» e nunca aparecem como atuais |
@@ -230,5 +232,5 @@ O código da recolha é um só (`scripts/recolher-precos.ts`) e não depende do 
 | 2 | Preços automáticos como via principal; manual só como recurso | Aprovado a 13/12/2026 |
 | 3 | Repositório próprio, independente da Evolve | Criado a 13/12/2026 |
 | 4 | Tudo no GitHub, sem Supabase; repositório e site públicos | Aprovado a 13/12/2026 |
-| 5 | Onde corre a recolha diária (A: Mac; B: Cloudflare) | Pendente, necessário até à Fase 3 |
+| 5 | Onde corre a recolha diária | **B: Cloudflare Workers**, escolhida a 13/12/2026 |
 | 6 | Fotografias: marcadores gráficos e fotos tuas, guardadas no aparelho | Proposta; podes rever |
