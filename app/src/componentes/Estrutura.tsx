@@ -1,5 +1,6 @@
 import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
 import { SECOES } from '../navegacao'
+import { AvisoNovaVersao } from './AvisoNovaVersao'
 import { FaixaLigacao } from './FaixaLigacao'
 import { Icone } from './Icones'
 
@@ -68,6 +69,7 @@ export function Estrutura() {
           </main>
         </div>
       </div>
+      <AvisoNovaVersao />
       <ScrollRestoration />
     </div>
   )

@@ -15,7 +15,8 @@
     "tipos": "tsc --noEmit",
     "e2e": "playwright test",
     "dados:validar": "tsx scripts/validar-dados.ts",
-    "dados:construir": "tsx scripts/construir-dados.ts"
+    "dados:construir": "tsx scripts/construir-dados.ts",
+    "icones": "tsx scripts/gerar-icones.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",
