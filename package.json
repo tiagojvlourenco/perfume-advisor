@@ -8,12 +8,14 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "dev": "npm run dados:construir && vite",
+    "build": "npm run dados:validar && npm run dados:construir && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "tipos": "tsc --noEmit",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "dados:validar": "tsx scripts/validar-dados.ts",
+    "dados:construir": "tsx scripts/construir-dados.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",

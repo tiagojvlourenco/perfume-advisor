@@ -1,0 +1,230 @@
+// Contrato dos ficheiros em dados/ e do catálogo publicado para a app.
+import * as z from 'zod'
+import { eanBemFormado, eanValido } from './ean'
+
+export const IdEsquema = z
+  .string()
+  .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, { error: 'id inválido: só minúsculas, algarismos e hífenes' })
+const Texto = z.string().trim().min(1, { error: 'texto vazio' })
+const Url = z.url({ protocol: /^https?$/, error: 'URL inválido (tem de começar por https://)' })
+const Data = z.iso.date({ error: 'data inválida (formato AAAA-MM-DD)' })
+const DataHora = z.iso.datetime({ offset: true, error: 'data e hora inválidas (formato ISO 8601)' })
+const Centimos = z.int({ error: 'tem de ser um número inteiro de cêntimos' }).positive()
+const Disponibilidade = z.enum(['disponivel', 'esgotado', 'desconhecido'])
+
+export const FonteEsquema = z.strictObject({
+  url: Url,
+  consultadaEm: Data,
+  tipo: z.enum(['marca_oficial', 'retalhista', 'api_terceiros', 'avaliacao_pessoal', 'outra']),
+})
+
+export const MarcaEsquema = z.strictObject({
+  id: IdEsquema,
+  nome: Texto,
+  pais: Texto.optional(),
+  site: Url.optional(),
+})
+
+export const LinhaEsquema = z.strictObject({ id: IdEsquema, marcaId: IdEsquema, nome: Texto })
+export const FamiliaEsquema = z.strictObject({ id: IdEsquema, nome: Texto, descricao: Texto.optional() })
+export const AcordeEsquema = z.strictObject({ id: IdEsquema, nome: Texto })
+export const NotaEsquema = z.strictObject({
+  id: IdEsquema,
+  nome: Texto,
+  acordeId: IdEsquema,
+  sinonimos: z.array(Texto).default([]),
+})
+
+const EanEsquema = z
+  .string()
+  .refine(eanBemFormado, { error: (q) => `«ean» ${String(q.input)} tem de ter 8 ou 13 algarismos` })
+  .refine((c) => !eanBemFormado(c) || eanValido(c), {
+    error: (q) => `«ean» ${String(q.input)} tem o dígito de controlo errado`,
+  })
+
+export const VarianteEsquema = z.strictObject({
+  id: IdEsquema,
+  volumeMl: z.number().positive().max(1000),
+  formato: z.enum(['normal', 'recarga', 'recarregavel', 'coffret', 'tester', 'miniatura']),
+  ean: EanEsquema.optional(),
+  fonte: FonteEsquema,
+})
+
+const NotasEsquema = z.strictObject({
+  saida: z.array(IdEsquema),
+  coracao: z.array(IdEsquema),
+  fundo: z.array(IdEsquema),
+  semPiramide: z.array(IdEsquema),
+  fonte: FonteEsquema,
+})
+
+export const PerfumeEsquema = z
+  .strictObject({
+    id: IdEsquema,
+    marcaId: IdEsquema,
+    linhaId: IdEsquema.optional(),
+    nome: Texto,
+    concentracao: z.enum([
+      'extrait_de_parfum',
+      'parfum',
+      'eau_de_parfum',
+      'eau_de_toilette',
+      'eau_de_cologne',
+      'eau_fraiche',
+      'outra',
+    ]),
+    genero: z.enum(['masculino', 'feminino', 'unissexo']),
+    estado: z.enum(['rascunho', 'verificado']),
+    descricao: z.strictObject({ texto: Texto, fonte: FonteEsquema }).optional(),
+    familia: z.strictObject({ id: IdEsquema, fonte: FonteEsquema }).optional(),
+    anoLancamento: z.strictObject({ valor: z.int().min(1900).max(2100), fonte: FonteEsquema }).optional(),
+    perfumistas: z.strictObject({ nomes: z.array(Texto).min(1), fonte: FonteEsquema }).optional(),
+    notas: NotasEsquema.optional(),
+    variantes: z.array(VarianteEsquema),
+  })
+  .superRefine((p, ctx) => {
+    if (p.estado !== 'verificado') return
+    if (!p.descricao) {
+      ctx.addIssue({ code: 'custom', path: ['descricao'], message: 'um perfume verificado tem de ter descrição' })
+    }
+    const n = p.notas
+    if (!n || n.saida.length + n.coracao.length + n.fundo.length + n.semPiramide.length === 0) {
+      ctx.addIssue({ code: 'custom', path: ['notas'], message: 'um perfume verificado tem de ter pelo menos uma nota' })
+    }
+  })
+
+export const LojaEsquema = z
+  .strictObject({
+    id: IdEsquema,
+    nome: Texto,
+    site: Url,
+    pais: z.literal('PT'),
+    moeda: z.literal('EUR'),
+    conector: z.enum(['manual', 'pagina_produto']),
+    ativa: z.boolean(),
+    termos: z.strictObject({ url: Url, revistosEm: Data, resumo: Texto }).optional(),
+    intervaloHoras: z.int().positive().default(24),
+    atrasoMinimoSegundos: z.int().min(1).default(20),
+    pausadaAte: DataHora.optional(),
+    notaPortes: Texto.optional(),
+  })
+  .superRefine((l, ctx) => {
+    if (l.conector === 'pagina_produto' && l.ativa && !l.termos) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['termos'],
+        message: 'uma loja com verificação automática ativa tem de ter os termos revistos',
+      })
+    }
+  })
+
+export const OfertaEsquema = z.strictObject({
+  id: IdEsquema,
+  varianteId: IdEsquema,
+  lojaId: IdEsquema,
+  url: Url,
+  origem: z.enum(['automatica', 'manual']),
+  confirmadaPor: z.enum(['ean', 'manual']).optional(),
+})
+
+export const EstadoOfertaEsquema = z.strictObject({
+  ofertaId: IdEsquema,
+  precoCentimos: Centimos.optional(),
+  precoAnteriorCentimos: Centimos.optional(),
+  disponibilidade: Disponibilidade,
+  ultimaTentativaEm: DataHora.optional(),
+  ultimaVerificacaoOkEm: DataHora.optional(),
+  ultimoEstado: z
+    .enum(['ok', 'erro_http', 'bloqueado', 'erro_leitura', 'variante_nao_confirmada', 'anomalia'])
+    .optional(),
+  ultimoErro: Texto.optional(),
+})
+
+export const PrecoManualEsquema = z.strictObject({
+  ofertaId: IdEsquema,
+  precoCentimos: Centimos,
+  disponibilidade: Disponibilidade,
+  registadoEm: DataHora,
+  nota: Texto.optional(),
+})
+
+export type Fonte = z.infer<typeof FonteEsquema>
+export type Marca = z.infer<typeof MarcaEsquema>
+export type Linha = z.infer<typeof LinhaEsquema>
+export type Familia = z.infer<typeof FamiliaEsquema>
+export type Acorde = z.infer<typeof AcordeEsquema>
+export type Nota = z.infer<typeof NotaEsquema>
+export type Variante = z.infer<typeof VarianteEsquema>
+export type Perfume = z.infer<typeof PerfumeEsquema>
+export type Loja = z.infer<typeof LojaEsquema>
+export type Oferta = z.infer<typeof OfertaEsquema>
+export type EstadoOferta = z.infer<typeof EstadoOfertaEsquema>
+export type PrecoManual = z.infer<typeof PrecoManualEsquema>
+
+/** Tudo o que está em dados/, já validado ficheiro a ficheiro. */
+export interface DadosFonte {
+  marcas: Marca[]
+  linhas: Linha[]
+  familias: Familia[]
+  acordes: Acorde[]
+  notas: Nota[]
+  perfumes: Array<{ ficheiro: string; perfume: Perfume }>
+  lojas: Loja[]
+  ofertas: Oferta[]
+  precosAtuais: EstadoOferta[]
+  precosManuais: PrecoManual[]
+}
+
+export interface Problema {
+  ficheiro: string
+  mensagem: string
+}
+
+/** Caminhos dos ficheiros, relativos à pasta dados/. */
+export const FICHEIROS = {
+  marcas: 'catalogo/marcas.json',
+  linhas: 'catalogo/linhas.json',
+  familias: 'catalogo/familias.json',
+  acordes: 'catalogo/acordes.json',
+  notas: 'catalogo/notas.json',
+  lojas: 'lojas.json',
+  ofertas: 'ofertas.json',
+  precosAtuais: 'precos/atual.json',
+  precosManuais: 'precos/manuais.json',
+} as const
+export const PASTA_PERFUMES = 'catalogo/perfumes'
+
+export function caminhoPerfume(p: Pick<Perfume, 'marcaId' | 'id'>): string {
+  return `${PASTA_PERFUMES}/${p.marcaId}/${p.id}.json`
+}
+
+/** Converte os erros do Zod em problemas com o ficheiro e o caminho do campo (p. ex. `variantes[0].ean`). */
+export function problemasDoEsquema(ficheiro: string, erro: z.ZodError): Problema[] {
+  return erro.issues.map((q) => {
+    const campo = q.path
+      .map((parte, i) => (typeof parte === 'number' ? `[${parte}]` : `${i === 0 ? '' : '.'}${String(parte)}`))
+      .join('')
+    return { ficheiro, mensagem: campo ? `${campo}: ${q.message}` : q.message }
+  })
+}
+
+// --- Catálogo publicado (o que a app descarrega) ---
+
+export const VERSAO_CATALOGO = 1
+
+export const CatalogoPublicadoEsquema = z.strictObject({
+  versao: z.literal(VERSAO_CATALOGO),
+  geradoEm: DataHora,
+  marcas: z.array(MarcaEsquema),
+  linhas: z.array(LinhaEsquema),
+  familias: z.array(FamiliaEsquema),
+  acordes: z.array(AcordeEsquema),
+  notas: z.array(NotaEsquema),
+  perfumes: z.array(PerfumeEsquema),
+  lojas: z.array(LojaEsquema),
+  ofertas: z.array(OfertaEsquema),
+  precosAtuais: z.array(EstadoOfertaEsquema),
+  precosManuais: z.array(PrecoManualEsquema),
+})
+
+export type CatalogoPublicado = z.infer<typeof CatalogoPublicadoEsquema>
