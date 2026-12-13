@@ -5,14 +5,22 @@ App pessoal (PWA) para descobrir, organizar, recomendar e comparar perfumes masc
 - Mercado: Portugal · Idioma: português europeu · Moeda: EUR
 - Dispositivos: iPhone e Mac (PWA instalável)
 - Utilizador: um só (uso pessoal)
+- Arquitetura: tudo no GitHub (código, dados em ficheiros e site no GitHub Pages), sem servidor próprio · custo 0 €
 
 Princípio: menos funcionalidades com informação fiável, em vez de muitas funcionalidades com dados incorretos. Nenhum preço, nota olfativa ou característica é inventado; o que não tiver fonte aparece como «Informação não disponível».
+
+Este repositório é público: contém só código e dados públicos por natureza (catálogo, lojas, preços). Os dados pessoais (favoritos, coleção, preferências, alertas) ficam apenas no aparelho de quem usa a app.
+
+## Documentação
+
+- [Arquitetura](docs/ARQUITETURA.md): a arquitetura em vigor
+- [Fase 0](docs/FASE-0.md): investigação de fontes de dados, lojas, motores de recomendação, design e riscos
 
 ## Estado
 
 | Fase | Estado |
 |---|---|
-| 0. Investigação e arquitetura | Concluída: [docs/FASE-0.md](docs/FASE-0.md) |
+| 0. Investigação e arquitetura | Concluída |
 | 1. Fundação | A aguardar aprovação |
 | 2. Catálogo | — |
 | 3. Preços | — |
@@ -20,6 +28,4 @@ Princípio: menos funcionalidades com informação fiável, em vez de muitas fun
 | 5. Personalização | — |
 | 6. Polimento e auditoria | — |
 
-As decisões tomadas e as que estão em aberto estão na secção 14 de [docs/FASE-0.md](docs/FASE-0.md).
-
-Este projeto é independente da Evolve: repositório, base de dados e site próprios.
+Este projeto é independente da Evolve: repositório e site próprios.

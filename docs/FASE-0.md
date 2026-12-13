@@ -1,6 +1,8 @@
 # PERFUME ADVISOR — Fase 0: investigação e arquitetura
 
 > Estado: **Fase 0 entregue; decisões registadas na secção 14**. Nada foi implementado.
+>
+> **Atualização de 13/12/2026: a arquitetura passou a ser «só GitHub», sem Supabase. Ver [ARQUITETURA.md](ARQUITETURA.md), que substitui as secções 1, 2, 3, 6, 7, 10, 11 e 12 deste documento.** As restantes secções continuam válidas.
 > Investigação feita a 13/12/2026. Todas as afirmações sobre terceiros têm a fonte na secção 15. As afirmações que vêm de fontes secundárias, ou que ainda não confirmei, estão assinaladas.
 
 ---
@@ -25,13 +27,13 @@
 - **Fixação e projeção**: nenhuma fonte oficial as publica. Proponho que venham só da tua avaliação pessoal.
 - **IA paga**: é opcional e fica para depois do consultor por regras. Os custos estimados estão na secção 6.
 
-**Custo de operação previsto: 0 € por mês** se houver uma vaga gratuita no Supabase; caso contrário, 25 USD por mês numa organização Pro só para este projeto (secções 6 e 14). Alojamento estático gratuito.
+**Custo de operação previsto: 0 € por mês** (arquitetura «só GitHub», ver [ARQUITETURA.md](ARQUITETURA.md)).
 
 **Decisões** (detalhes na secção 14):
 1. Modelo de dados (cada concentração é uma composição própria): **aprovado**.
 2. Preços: **automáticos** por omissão (verificador diário); inserção manual só como recurso.
 3. Repositório próprio e privado: **criado** (`perfume-advisor`).
-4. Supabase: escolhido o plano gratuito, mas **em revisão**: a quota de projetos gratuitos ativos já está ocupada (secção 14).
+4. Supabase: **substituído** por uma arquitetura só com o GitHub ([ARQUITETURA.md](ARQUITETURA.md)).
 
 ---
 
@@ -632,11 +634,7 @@ Cada fase termina com uma demonstração e testes a passar, e **só avança com 
 1. **Modelo «composição»** (secção 3.1): cada concentração é um perfume próprio, agrupado por linha; a variante é volume + formato + EAN. **Aprovado a 13/12/2026.**
 2. **Preços:** a via principal é o **verificador automático diário** (secção 5.2, Via 2), ativado loja a loja depois de lermos os termos de cada site; a associação de ligações também será automatizada onde for possível. A inserção manual fica só como recurso para lojas que não o permitam. Feeds de afiliados ficam como caminho futuro. **Esclarecido a 13/12/2026** (pediste que fosse automático: é).
 3. **Repositório:** criado `tiagojvlourenco/perfume-advisor` (privado) a 13/12/2026. O projeto é **independente da Evolve**: repositório, base de dados e site próprios.
-4. **Supabase — em revisão.** Escolheste um 2.º projeto gratuito (13/12/2026), mas a verificação da conta no mesmo dia mostrou que:
-   - a única organização (`evolve-nutrition`) já tem **2 projetos gratuitos ativos** (`lista-super` e `a-nossa-mesa`), que é o máximo permitido por pessoa, mesmo em organizações diferentes (fonte: Billing FAQ do Supabase);
-   - o projeto da Evolve (`Nutrição EVOLVE`) está **pausado**: a tarefa automática que o mantinha ativo falha desde 22/11/2026 porque o endereço do projeto deixou de responder.
-
-   Opções: (a) pausar um dos projetos ativos que não uses; (b) uma organização Pro só para este projeto (25 USD/mês, sem tocar nos outros); (c) passar a organização atual a Pro (inclui todos os projetos; custo por projeto). A decisão é tua.
+4. **Supabase — substituído a 13/12/2026.** A quota de projetos gratuitos da conta já estava ocupada. Decidiu-se dispensar o Supabase e usar só o GitHub: código, dados em ficheiros e site no GitHub Pages, com o repositório público. Detalhes em [ARQUITETURA.md](ARQUITETURA.md).
 
 **Decisões que tomei e podes rever:** Vite em vez de Next.js; Cloudflare Pages (ou Vercel Hobby); fixação e projeção só pela tua avaliação; estações climatológicas; pesos dos motores (secção 8); pesquisa e recomendações no dispositivo; login por palavra-passe em vez de *magic link*; consultor por regras antes de IA.
 
