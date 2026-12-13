@@ -50,3 +50,9 @@ export function iniciarTema(): () => void {
   consulta.addEventListener('change', aoMudar)
   return () => consulta.removeEventListener('change', aoMudar)
 }
+
+/** Guarda a escolha feita nas Definições e aplica-a de imediato. */
+export function escolherTema(preferencia: PreferenciaTema): void {
+  guardarPreferenciaTema(preferencia)
+  aplicarTema(resolverTema(preferencia, sistemaEscuro()))
+}
