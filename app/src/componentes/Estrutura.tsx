@@ -1,5 +1,6 @@
 import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
 import { SECOES } from '../navegacao'
+import { FaixaLigacao } from './FaixaLigacao'
 import { Icone } from './Icones'
 
 const margens = 'pl-[max(1.25rem,env(safe-area-inset-left))] pr-[max(1.25rem,env(safe-area-inset-right))]'
@@ -62,6 +63,7 @@ export function Estrutura() {
           <main
             className="min-w-0 flex-1 pt-8 pb-[calc(6rem+env(safe-area-inset-bottom))] md:pb-16 md:pl-10"
           >
+            <FaixaLigacao />
             <Outlet />
           </main>
         </div>

@@ -3,10 +3,28 @@ import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { createMemoryRouter, RouterProvider } from 'react-router'
 import { describe, expect, it } from 'vitest'
+import { ProvedorCatalogo } from '../dados/ContextoCatalogo'
+import type { ResultadoCarga } from '../dados/repositorio'
 import { rotas } from '../rotas'
+import { catalogoComUmPerfume, catalogoVazio } from '../testes/catalogo'
 
-function abrir(caminho = '/') {
-  render(<RouterProvider router={createMemoryRouter(rotas, { initialEntries: [caminho] })} />)
+const OBTIDO = '2026-12-13T09:12:00.000Z'
+const comCatalogoVazio = async (): Promise<ResultadoCarga> => ({
+  origem: 'rede',
+  catalogo: catalogoVazio(),
+  obtidoEm: OBTIDO,
+})
+
+function app(caminho: string, carregar = comCatalogoVazio) {
+  return (
+    <ProvedorCatalogo carregar={carregar}>
+      <RouterProvider router={createMemoryRouter(rotas, { initialEntries: [caminho] })} />
+    </ProvedorCatalogo>
+  )
+}
+
+function abrir(caminho = '/', carregar = comCatalogoVazio) {
+  return render(app(caminho, carregar))
 }
 
 const navegacao = () => screen.getByRole('navigation', { name: 'Secções principais' })
@@ -56,10 +74,10 @@ describe('Estrutura', () => {
     abrir('/nao-existe')
     expect(screen.getByRole('heading', { level: 1, name: 'Página não encontrada' })).toBeInTheDocument()
     await userEvent.click(screen.getByRole('link', { name: 'Voltar ao Início' }))
-    expect(screen.getByText('Ainda não há perfumes no catálogo.')).toBeInTheDocument()
+    expect(await screen.findByText('Ainda não há perfumes no catálogo.')).toBeInTheDocument()
   })
 
-  it('mostra o estado vazio honesto de cada secção', () => {
+  it('mostra o estado vazio honesto de cada secção', async () => {
     const casos: Array<[string, string]> = [
       ['/', 'Ainda não há perfumes no catálogo.'],
       ['/explorar', 'A pesquisa e os filtros chegam com o catálogo.'],
@@ -67,11 +85,27 @@ describe('Estrutura', () => {
       ['/favoritos', 'Ainda não tens favoritos.'],
     ]
     for (const [caminho, texto] of casos) {
-      const { unmount } = render(
-        <RouterProvider router={createMemoryRouter(rotas, { initialEntries: [caminho] })} />,
-      )
-      expect(screen.getByText(texto)).toBeInTheDocument()
+      const { unmount } = abrir(caminho)
+      expect(await screen.findByText(texto)).toBeInTheDocument()
       unmount()
     }
+  })
+
+  it('mostra no Início quantos perfumes há no catálogo', async () => {
+    abrir('/', async () => ({ origem: 'rede', catalogo: catalogoComUmPerfume(), obtidoEm: OBTIDO }))
+    expect(await screen.findByText('1 perfume no catálogo')).toBeInTheDocument()
+    expect(screen.queryByText('Ainda não há perfumes no catálogo.')).toBeNull()
+  })
+
+  it('não mostra o catálogo como vazio enquanto ainda está a carregar', () => {
+    abrir('/', () => new Promise(() => {}))
+    expect(screen.getByText('A carregar o catálogo…')).toBeInTheDocument()
+    expect(screen.queryByText('Ainda não há perfumes no catálogo.')).toBeNull()
+  })
+
+  it('na primeira abertura sem rede mostra o aviso e não um catálogo vazio', async () => {
+    abrir('/', async () => ({ origem: 'nenhuma', motivo: 'sem_ligacao' }))
+    expect(await screen.findByRole('status')).toHaveTextContent('Ainda não há dados guardados neste aparelho.')
+    expect(screen.queryByText('Ainda não há perfumes no catálogo.')).toBeNull()
   })
 })
