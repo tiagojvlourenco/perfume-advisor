@@ -1,0 +1,84 @@
+{
+  "id": "versace-dylan-blue-edt",
+  "marcaId": "versace",
+  "linhaId": "dylan-blue",
+  "nome": "Dylan Blue Pour Homme",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Aromático com uma forte componente aquática, aberto por bergamota, toranja e folha de figueira. Passa por folha de violeta, pimenta-preta e patchouli e termina em almíscar, fava-tonka, açafrão e incenso.",
+    "fonte": {
+      "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-100-ml/R721010-R100MLS_RNUL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "aromatica",
+    "fonte": {
+      "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-100-ml/R721010-R100MLS_RNUL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "notas-aquaticas",
+      "folha-de-figueira",
+      "bergamota",
+      "toranja"
+    ],
+    "coracao": [
+      "folha-de-violeta",
+      "patchouli",
+      "papiro",
+      "pimenta-preta",
+      "ambroxan"
+    ],
+    "fundo": [
+      "almiscar",
+      "fava-tonka",
+      "acafrao",
+      "incenso"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-100-ml/R721010-R100MLS_RNUL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "versace-dylan-blue-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-50-ml/R721008-R050MLS_RNUL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "versace-dylan-blue-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-100-ml/R721010-R100MLS_RNUL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "versace-dylan-blue-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-200-ml/R721011-R200MLS_RNUL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

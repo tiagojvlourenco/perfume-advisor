@@ -1,0 +1,83 @@
+{
+  "id": "versace-eros-edt",
+  "marcaId": "versace",
+  "linhaId": "eros",
+  "nome": "Eros",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre fresco, com limão, tangerina, hortelã e maçã, e aquece com gerânio e salva-esclareia. O fundo junta cedro, vetiver, patchouli, sândalo e baunilha.",
+    "fonte": {
+      "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/eros/eros-edt-100-ml/R740010-R100MLS_RNUL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/eros/eros-edt-100-ml/R740010-R100MLS_RNUL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "limao",
+      "tangerina",
+      "hortela",
+      "maca"
+    ],
+    "coracao": [
+      "geranio",
+      "salva-esclareia",
+      "ambermax"
+    ],
+    "fundo": [
+      "cedro",
+      "vetiver",
+      "patchouli",
+      "sandalo",
+      "baunilha"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/eros/eros-edt-100-ml/R740010-R100MLS_RNUL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "versace-eros-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/eros/eros-edt-50-ml/R740008-R050MLS_RNUL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "versace-eros-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/eros/eros-edt-100-ml/R740010-R100MLS_RNUL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "versace-eros-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.versace.com/it/it/uomo/accessori/profumi-e-cura-del-corpo/eros/eros-edt-200-ml/R740011-R200MLS_RNUL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

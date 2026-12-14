@@ -1,0 +1,89 @@
+{
+  "id": "rabanne-1-million-edt",
+  "marcaId": "rabanne",
+  "linhaId": "1-million",
+  "nome": "1 Million",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Amadeirado e especiado. Abre com tangerina sanguínea, toranja e hortelã, passa pela canela e pela rosa e termina em âmbar com faceta de couro, madeiras fumadas e patchouli.",
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "anoLancamento": {
+    "valor": 2008,
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Christophe Raynaud",
+      "Olivier Pescheux",
+      "Michel Girard"
+    ],
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "tangerina-sanguinea",
+      "toranja",
+      "hortela"
+    ],
+    "coracao": [
+      "canela",
+      "rosa"
+    ],
+    "fundo": [
+      "ambar",
+      "madeiras",
+      "patchouli"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "rabanne-1-million-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "rabanne-1-million-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/1-million--000000000065051844",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

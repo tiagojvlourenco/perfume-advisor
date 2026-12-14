@@ -1,0 +1,64 @@
+{
+  "id": "chanel-bleu-de-chanel-edp",
+  "marcaId": "chanel",
+  "linhaId": "bleu-de-chanel",
+  "nome": "Bleu de Chanel",
+  "concentracao": "eau_de_parfum",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Aromático e amadeirado, centrado no cedro e no sândalo. O âmbar e o almíscar dão-lhe um fundo mais quente e envolvente.",
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/107360/bleu-de-chanel-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/107360/bleu-de-chanel-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "cedro",
+      "sandalo",
+      "madeiras",
+      "ambar",
+      "almiscar"
+    ],
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/107360/bleu-de-chanel-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "chanel-bleu-de-chanel-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.chanel.com/pt/perfumes/p/107350/bleu-de-chanel-eau-de-parfum-vaporizador/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "chanel-bleu-de-chanel-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.chanel.com/pt/perfumes/p/107360/bleu-de-chanel-eau-de-parfum-vaporizador/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "jean-paul-gaultier-le-male-edt",
+  "marcaId": "jean-paul-gaultier",
+  "linhaId": "le-male",
+  "nome": "Le Male",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Assenta no contraste entre a frescura da hortelã e da lavanda, que lembra sabão de barbear, e a doçura quente da baunilha no fundo.",
+    "fonte": {
+      "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "aromatica",
+    "fonte": {
+      "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "hortela"
+    ],
+    "coracao": [
+      "lavanda"
+    ],
+    "fundo": [
+      "baunilha"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "jean-paul-gaultier-le-male-edt-40",
+      "volumeMl": 40,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jean-paul-gaultier-le-male-edt-75",
+      "volumeMl": 75,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jean-paul-gaultier-le-male-edt-125",
+      "volumeMl": 125,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jean-paul-gaultier-le-male-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jeanpaulgaultier.com/ww/en/p/range-le-male/le-male-eau-de-toilette-000000000065120122",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

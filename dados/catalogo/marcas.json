@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "id": "armani",
+    "nome": "Armani",
+    "site": "https://www.armanibeauty.fr"
+  },
+  {
+    "id": "boss",
+    "nome": "BOSS",
+    "site": "https://www.hugoboss.com"
+  },
+  {
+    "id": "calvin-klein",
+    "nome": "Calvin Klein",
+    "site": "https://www.calvinklein.es"
+  },
+  {
+    "id": "carolina-herrera",
+    "nome": "Carolina Herrera",
+    "site": "https://www.carolinaherrera.com"
+  },
+  {
+    "id": "chanel",
+    "nome": "Chanel",
+    "site": "https://www.chanel.com/pt/"
+  },
+  {
+    "id": "davidoff",
+    "nome": "Davidoff",
+    "site": "https://www.zinodavidoff.com"
+  },
+  {
+    "id": "dior",
+    "nome": "Dior",
+    "site": "https://www.dior.com"
+  },
+  {
+    "id": "jean-paul-gaultier",
+    "nome": "Jean Paul Gaultier",
+    "site": "https://www.jeanpaulgaultier.com"
+  },
+  {
+    "id": "prada",
+    "nome": "Prada",
+    "site": "https://www.prada-beauty.com"
+  },
+  {
+    "id": "rabanne",
+    "nome": "Rabanne",
+    "site": "https://www.rabanne.com"
+  },
+  {
+    "id": "tous",
+    "nome": "Tous",
+    "site": "https://www.tous.com"
+  },
+  {
+    "id": "valentino",
+    "nome": "Valentino",
+    "site": "https://www.valentino-beauty.com"
+  },
+  {
+    "id": "versace",
+    "nome": "Versace",
+    "site": "https://www.versace.com"
+  },
+  {
+    "id": "ysl",
+    "nome": "Yves Saint Laurent",
+    "site": "https://www.yslbeauty.fr"
+  }
+]

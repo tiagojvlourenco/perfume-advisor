@@ -1,0 +1,87 @@
+{
+  "id": "armani-stronger-with-you-intensely-edp",
+  "marcaId": "armani",
+  "linhaId": "stronger-with-you",
+  "nome": "Stronger With You Intensely",
+  "concentracao": "eau_de_parfum",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Ambarado e amadeirado. A pimenta-rosa e um acorde de castanha abrem caminho a um coração de lavanda e salva, sobre um fundo de madeiras ambaradas e baunilha.",
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "pimenta-rosa",
+      "castanha"
+    ],
+    "coracao": [
+      "lavanda",
+      "salva"
+    ],
+    "fundo": [
+      "madeiras-ambaradas",
+      "baunilha"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "armani-stronger-with-you-intensely-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-stronger-with-you-intensely-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-stronger-with-you-intensely-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-stronger-with-you-intensely-edp-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/stronger-with-you/emporio-armani-stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

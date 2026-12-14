@@ -1,0 +1,97 @@
+{
+  "id": "rabanne-invictus-edt",
+  "marcaId": "rabanne",
+  "linhaId": "invictus",
+  "nome": "Invictus",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Contraste entre frescura marinha e madeiras quentes. Abre com toranja, tem um coração de acorde marinho salgado e assenta em madeira de guaiaco, patchouli e âmbar cinzento.",
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "anoLancamento": {
+    "valor": 2013,
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Véronique Nyberg",
+      "Anne Flipo",
+      "Olivier Polge",
+      "Dominique Ropion"
+    ],
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "toranja"
+    ],
+    "coracao": [
+      "notas-marinhas"
+    ],
+    "fundo": [
+      "madeira-de-guaiaco",
+      "patchouli",
+      "ambar-cinzento"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "rabanne-invictus-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "rabanne-invictus-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "rabanne-invictus-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/invictus--000000000065055742",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

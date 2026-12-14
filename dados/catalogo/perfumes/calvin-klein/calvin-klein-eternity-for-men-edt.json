@@ -1,0 +1,90 @@
+{
+  "id": "calvin-klein-eternity-for-men-edt",
+  "marcaId": "calvin-klein",
+  "linhaId": "eternity",
+  "nome": "Eternity for Men",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com lavanda, tangerina, limão e bergamota. O coração é aromático e floral, com manjericão, salva, jasmim e gerânio, e o fundo junta sândalo, vetiver, âmbar e almíscar.",
+    "fonte": {
+      "url": "https://www.notino.pt/calvin-klein/eternity-for-men-eau-de-toilette-para-homens/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "retalhista"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [
+      "lavanda",
+      "tangerina",
+      "notas-verdes",
+      "limao",
+      "bergamota"
+    ],
+    "coracao": [
+      "manjericao",
+      "jasmim",
+      "salva",
+      "geranio",
+      "lirio",
+      "lirio-do-vale",
+      "bagas-de-zimbro",
+      "flor-de-laranjeira",
+      "coentro"
+    ],
+    "fundo": [
+      "sandalo",
+      "vetiver",
+      "ambar",
+      "pau-rosa",
+      "almiscar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.notino.pt/calvin-klein/eternity-for-men-eau-de-toilette-para-homens/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "retalhista"
+    }
+  },
+  "variantes": [
+    {
+      "id": "calvin-klein-eternity-for-men-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.notino.pt/calvin-klein/eternity-for-men-eau-de-toilette-para-homens/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "retalhista"
+      }
+    },
+    {
+      "id": "calvin-klein-eternity-for-men-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.notino.pt/calvin-klein/eternity-for-men-eau-de-toilette-para-homens/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "retalhista"
+      }
+    },
+    {
+      "id": "calvin-klein-eternity-for-men-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.calvinklein.es/eternity-men-100-ml-eau-de-toilette-5605510000000",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

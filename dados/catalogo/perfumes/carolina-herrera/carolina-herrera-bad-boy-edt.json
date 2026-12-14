@@ -1,0 +1,89 @@
+{
+  "id": "carolina-herrera-bad-boy-edt",
+  "marcaId": "carolina-herrera",
+  "linhaId": "bad-boy",
+  "nome": "Bad Boy",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Contraste entre a frescura aromática da salva e o calor da fava-tonka e do cacau. A bergamota e as pimentas abrem; o cedro e o vetiver dão estrutura amadeirada.",
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "bergamota",
+      "pimenta-rosa",
+      "pimenta-branca"
+    ],
+    "coracao": [
+      "cedro",
+      "salva-esclareia"
+    ],
+    "fundo": [
+      "fava-tonka",
+      "cacau",
+      "vetiver"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "carolina-herrera-bad-boy-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-bad-boy-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-bad-boy-edt-recarregavel-150",
+      "volumeMl": 150,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-bad-boy-edt-recarga-200",
+      "volumeMl": 200,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/bad-boy",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

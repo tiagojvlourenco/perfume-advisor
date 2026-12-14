@@ -1,0 +1,87 @@
+{
+  "id": "valentino-born-in-roma-uomo-edt",
+  "marcaId": "valentino",
+  "linhaId": "born-in-roma",
+  "nome": "Born in Roma Uomo",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Aromático e amadeirado: folha de violeta na abertura, salva no coração e vetiver fumado no fundo, com uma faceta de sal mineral e gengibre.",
+    "fonte": {
+      "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "aromatica",
+    "fonte": {
+      "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "folha-de-violeta"
+    ],
+    "coracao": [
+      "salva"
+    ],
+    "fundo": [
+      "vetiver"
+    ],
+    "semPiramide": [
+      "sal-mineral",
+      "gengibre"
+    ],
+    "fonte": {
+      "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "valentino-born-in-roma-uomo-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "valentino-born-in-roma-uomo-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "valentino-born-in-roma-uomo-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "valentino-born-in-roma-uomo-edt-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

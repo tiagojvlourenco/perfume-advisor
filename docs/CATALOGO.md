@@ -36,7 +36,7 @@ Cada bloco guarda a fonte: `url`, `consultadaEm` (AAAA-MM-DD) e `tipo`. A ficha 
 
 Lista fixa (`familias.json`): Cítrica, Aromática, Aquática, Verde, Floral, Frutada, Chipre, Amadeirada, Âmbar (oriental), Gourmand, Couro. Cada perfume tem **uma** família principal; as nuances vêm das notas.
 
-**Quando a marca diz a família**, usa-se a correspondente e a fonte é a página da marca (`marca_oficial`). Nas designações compostas, conta o elemento principal, normalmente o substantivo:
+**Quando a marca diz a família**, usa-se a correspondente e a fonte é a página da marca (`marca_oficial`). Conta tanto um campo «família olfativa» como uma descrição explícita do carácter do perfume na página (ex.: «notes hespéridées et poivrées», «the fresh aquatic character»). Nas designações compostas, conta o elemento principal: em inglês é a última palavra («amber aromatic» → Aromática; «ambery aromatic woody» → Amadeirada); em francês e italiano é a primeira («ambré boisé» → Âmbar; «legnosa, orientale e fresca» → Amadeirada); numa lista de adjetivos («hespéridées et vanillées») conta o primeiro.
 
 | A marca diz | Família |
 |---|---|
@@ -46,7 +46,7 @@ Lista fixa (`familias.json`): Cítrica, Aromática, Aquática, Verde, Floral, Fr
 | «oriental», «ambré», «amber», «floral oriental», «oriental épicé» | Âmbar |
 | «gourmand», «oriental gourmand», «floral gourmand» | Gourmand |
 | «chypre», «chypre floral» | Chipre |
-| «hespéridé», «citrus», «cítrico», «eau de cologne» | Cítrica |
+| «hespéridé», «agrumes», «citrus», «cítrico», «eau de cologne» | Cítrica |
 | «aquatic», «marine», «aquático» | Aquática |
 | «fruity», «frutado» | Frutada |
 | «green», «vert», «verde» | Verde |
@@ -117,4 +117,7 @@ Para tirar um perfume da app sem o apagar, muda `"estado"` para `"rascunho"`.
 
 Perfumes da lista inicial que ainda não puderam ser verificados (e por isso não estão na app):
 
-_Nenhum por agora._
+| Perfume | Motivo (consulta de 14/12/2026) |
+|---|---|
+| Dolce&Gabbana K by Dolce&Gabbana Eau de Toilette | A página da marca (Itália) tem a pirâmide e os perfumistas, mas nenhum tamanho; a página da Douglas também não mostra tamanhos e a Notino não tem o produto. Falta pelo menos um tamanho confirmado. |
+| Cartier Pasha de Cartier Édition Noire Sport | As páginas da marca (EUA e Lituânia) só falam em «notas cítricas, marinhas e frutadas» e num acorde de feto, sem notas concretas nem tamanhos; as perfumarias portuguesas consultadas não têm o produto. |

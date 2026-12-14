@@ -1,0 +1,88 @@
+{
+  "id": "armani-acqua-di-gio-edt",
+  "marcaId": "armani",
+  "linhaId": "acqua-di-gio",
+  "nome": "Acqua di Giò",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Fresco e mediterrânico: notas marinhas e bergamota na abertura, jasmim, cedro e alecrim no coração. O fundo é de almíscar e patchouli.",
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "citrica",
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "notas-marinhas",
+      "bergamota"
+    ],
+    "coracao": [
+      "jasmim",
+      "cedro",
+      "alecrim"
+    ],
+    "fundo": [
+      "almiscar",
+      "patchouli"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "armani-acqua-di-gio-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-acqua-di-gio-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-acqua-di-gio-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-acqua-di-gio-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-homme/acqua-di-gio/acqua-di-gio-eau-de-toilette/ww-00843-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

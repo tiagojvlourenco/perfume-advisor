@@ -1,1 +1,87 @@
-[]
+[
+  {
+    "id": "1-million",
+    "marcaId": "rabanne",
+    "nome": "1 Million"
+  },
+  {
+    "id": "acqua-di-gio",
+    "marcaId": "armani",
+    "nome": "Acqua di Giò"
+  },
+  {
+    "id": "bad-boy",
+    "marcaId": "carolina-herrera",
+    "nome": "Bad Boy"
+  },
+  {
+    "id": "bleu-de-chanel",
+    "marcaId": "chanel",
+    "nome": "Bleu de Chanel"
+  },
+  {
+    "id": "born-in-roma",
+    "marcaId": "valentino",
+    "nome": "Born in Roma"
+  },
+  {
+    "id": "bottled",
+    "marcaId": "boss",
+    "nome": "Bottled"
+  },
+  {
+    "id": "cool-water",
+    "marcaId": "davidoff",
+    "nome": "Cool Water"
+  },
+  {
+    "id": "dylan-blue",
+    "marcaId": "versace",
+    "nome": "Dylan Blue"
+  },
+  {
+    "id": "eros",
+    "marcaId": "versace",
+    "nome": "Eros"
+  },
+  {
+    "id": "eternity",
+    "marcaId": "calvin-klein",
+    "nome": "Eternity"
+  },
+  {
+    "id": "invictus",
+    "marcaId": "rabanne",
+    "nome": "Invictus"
+  },
+  {
+    "id": "l-homme-prada",
+    "marcaId": "prada",
+    "nome": "L'Homme Prada"
+  },
+  {
+    "id": "le-male",
+    "marcaId": "jean-paul-gaultier",
+    "nome": "Le Male"
+  },
+  {
+    "id": "sauvage",
+    "marcaId": "dior",
+    "nome": "Sauvage"
+  },
+  {
+    "id": "stronger-with-you",
+    "marcaId": "armani",
+    "nome": "Stronger With You"
+  },
+  {
+    "id": "tous-man",
+    "marcaId": "tous",
+    "nome": "Man"
+  },
+  {
+    "id": "y",
+    "marcaId": "ysl",
+    "nome": "Y"
+  }
+]

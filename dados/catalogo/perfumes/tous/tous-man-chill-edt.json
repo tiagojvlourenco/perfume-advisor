@@ -1,0 +1,61 @@
+{
+  "id": "tous-man-chill-edt",
+  "marcaId": "tous",
+  "linhaId": "tous-man",
+  "nome": "Man Chill",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com lima, cardamomo e pimenta-preta, segue com lavanda, alecrim e noz-moscada e termina em patchouli, vetiver, madeiras e âmbar.",
+    "fonte": {
+      "url": "https://www.tous.com/us-en/tous-man-chill-eau-de-toilette-100%C2%A0ml/p/20017427-C.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [
+      "lima",
+      "cardamomo",
+      "pimenta-preta"
+    ],
+    "coracao": [
+      "lavanda",
+      "alecrim",
+      "noz-moscada"
+    ],
+    "fundo": [
+      "patchouli",
+      "vetiver",
+      "madeiras",
+      "ambar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.tous.com/us-en/tous-man-chill-eau-de-toilette-100%C2%A0ml/p/20017427-C.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "tous-man-chill-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.tous.com/us-en/tous-man-chill-eau-de-toilette-100%C2%A0ml/p/20017427-C.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

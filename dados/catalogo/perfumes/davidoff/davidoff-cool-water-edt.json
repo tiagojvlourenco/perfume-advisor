@@ -1,0 +1,88 @@
+{
+  "id": "davidoff-cool-water-edt",
+  "marcaId": "davidoff",
+  "linhaId": "cool-water",
+  "nome": "Cool Water",
+  "concentracao": "eau_de_toilette",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Fresco e aquático: hortelã-pimenta e lavanda na abertura, musgo de carvalho, gerânio e sândalo no coração e um fundo de âmbar e almíscar.",
+    "fonte": {
+      "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "aquatica",
+    "fonte": {
+      "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "hortela-pimenta",
+      "lavanda"
+    ],
+    "coracao": [
+      "musgo-de-carvalho",
+      "geranio",
+      "sandalo"
+    ],
+    "fundo": [
+      "ambar",
+      "almiscar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "davidoff-cool-water-edt-40",
+      "volumeMl": 40,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "davidoff-cool-water-edt-75",
+      "volumeMl": 75,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "davidoff-cool-water-edt-125",
+      "volumeMl": 125,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "davidoff-cool-water-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}
