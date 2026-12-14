@@ -6,6 +6,7 @@ import Consultor from './ecras/Consultor'
 import Definicoes from './ecras/Definicoes'
 import Explorar from './ecras/Explorar'
 import Favoritos from './ecras/Favoritos'
+import Ficha from './ecras/Ficha'
 import Inicio from './ecras/Inicio'
 import NaoEncontrado from './ecras/NaoEncontrado'
 
@@ -15,6 +16,7 @@ export const rotas: RouteObject[] = [
     children: [
       { index: true, element: <Inicio /> },
       { path: 'explorar', element: <Explorar /> },
+      { path: 'perfume/:id', element: <Ficha /> },
       { path: 'comparar', element: <Comparar /> },
       { path: 'favoritos', element: <Favoritos /> },
       { path: 'colecao', element: <Colecao /> },

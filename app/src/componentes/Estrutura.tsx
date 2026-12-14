@@ -1,5 +1,5 @@
-import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router'
-import { SECOES } from '../navegacao'
+import { Link, NavLink, Outlet, ScrollRestoration, useMatch } from 'react-router'
+import { SECOES, type Secao } from '../navegacao'
 import { AvisoNovaVersao } from './AvisoNovaVersao'
 import { FaixaLigacao } from './FaixaLigacao'
 import { Icone } from './Icones'
@@ -46,16 +46,7 @@ export function Estrutura() {
             <ul className="flex md:-ml-3 md:flex-col md:gap-1">
               {SECOES.map((secao) => (
                 <li key={secao.rota} className="flex-1 md:flex-none">
-                  <NavLink
-                    to={secao.rota}
-                    end={secao.rota === '/'}
-                    className="flex flex-col items-center gap-0.5 py-2 text-texto-suave transition-colors duration-200 hover:text-texto aria-[current=page]:text-texto md:flex-row md:gap-3 md:rounded-xl md:px-3 md:py-2.5 md:aria-[current=page]:bg-areia"
-                  >
-                    <Icone nome={secao.icone} className="size-6 md:size-5" />
-                    <span className="text-[11px] tracking-wide md:text-[15px] md:tracking-normal">
-                      {secao.rotulo}
-                    </span>
-                  </NavLink>
+                  <ItemNavegacao secao={secao} />
                 </li>
               ))}
             </ul>
@@ -72,5 +63,20 @@ export function Estrutura() {
       <AvisoNovaVersao />
       <ScrollRestoration />
     </div>
+  )
+}
+
+function ItemNavegacao({ secao }: { secao: Secao }) {
+  const ativa = useMatch({ path: secao.rota, end: secao.rota === '/' })
+  const tambem = useMatch(secao.tambem ?? '/__nenhuma__')
+  return (
+    <Link
+      to={secao.rota}
+      aria-current={ativa || tambem ? 'page' : undefined}
+      className="flex flex-col items-center gap-0.5 py-2 text-texto-suave transition-colors duration-200 hover:text-texto aria-[current=page]:text-texto md:flex-row md:gap-3 md:rounded-xl md:px-3 md:py-2.5 md:aria-[current=page]:bg-areia"
+    >
+      <Icone nome={secao.icone} className="size-6 md:size-5" />
+      <span className="text-[11px] tracking-wide md:text-[15px] md:tracking-normal">{secao.rotulo}</span>
+    </Link>
   )
 }

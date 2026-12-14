@@ -36,3 +36,13 @@ export const ROTULO_FONTE: Record<Fonte['tipo'], string> = {
   classificacao_propria: 'Classificação do Perfume Advisor',
   outra: 'Outra fonte',
 }
+
+/** Formato do frasco; o normal não se escreve. */
+export const ROTULO_FORMATO: Record<Perfume['variantes'][number]['formato'], string | undefined> = {
+  normal: undefined,
+  recarga: 'recarga',
+  recarregavel: 'recarregável',
+  coffret: 'coffret',
+  tester: 'tester',
+  miniatura: 'miniatura',
+}
