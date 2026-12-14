@@ -9,6 +9,8 @@ import { Ecra } from '../componentes/Ecra'
 import { useCatalogo } from '../dados/ContextoCatalogo'
 
 const NAO_DISPONIVEL = 'Informação não disponível'
+const LISTA = 'grid gap-4 sm:grid-cols-[10rem_1fr] sm:gap-x-6 sm:gap-y-3'
+const ROTULO = 'text-sm text-texto-suave sm:text-base'
 
 export default function Ficha() {
   const { id } = useParams()
@@ -111,10 +113,10 @@ function FichaPerfume({ vista }: { vista: PerfumeVista }) {
           {camadas.length === 0 ? (
             <p>{NAO_DISPONIVEL}</p>
           ) : (
-            <dl className="grid gap-3 sm:grid-cols-[10rem_1fr]">
+            <dl className={LISTA}>
               {camadas.map(([rotulo, ids]) => (
-                <div key={rotulo} className="contents">
-                  <dt className="text-texto-suave">{rotulo}</dt>
+                <div key={rotulo} className="sm:contents">
+                  <dt className={ROTULO}>{rotulo}</dt>
                   <dd>{nomes(ids, notasPorId)}</dd>
                 </div>
               ))}
@@ -136,13 +138,19 @@ function FichaPerfume({ vista }: { vista: PerfumeVista }) {
         </Seccao>
 
         <Seccao id="ficha-tecnica" titulo="Ficha técnica">
-          <dl className="grid gap-3 sm:grid-cols-[10rem_1fr]">
-            <dt className="text-texto-suave">Família olfativa</dt>
-            <dd>{familia?.nome ?? NAO_DISPONIVEL}</dd>
-            <dt className="text-texto-suave">Ano de lançamento</dt>
-            <dd>{perfume.anoLancamento?.valor ?? NAO_DISPONIVEL}</dd>
-            <dt className="text-texto-suave">{perfumistas.length > 1 ? 'Perfumistas' : 'Perfumista'}</dt>
-            <dd>{perfumistas.length > 0 ? perfumistas.join(', ') : NAO_DISPONIVEL}</dd>
+          <dl className={LISTA}>
+            <div className="sm:contents">
+              <dt className={ROTULO}>Família olfativa</dt>
+              <dd>{familia?.nome ?? NAO_DISPONIVEL}</dd>
+            </div>
+            <div className="sm:contents">
+              <dt className={ROTULO}>Ano de lançamento</dt>
+              <dd>{perfume.anoLancamento?.valor ?? NAO_DISPONIVEL}</dd>
+            </div>
+            <div className="sm:contents">
+              <dt className={ROTULO}>{perfumistas.length > 1 ? 'Perfumistas' : 'Perfumista'}</dt>
+              <dd>{perfumistas.length > 0 ? perfumistas.join(', ') : NAO_DISPONIVEL}</dd>
+            </div>
           </dl>
         </Seccao>
 

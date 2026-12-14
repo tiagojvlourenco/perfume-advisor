@@ -13,7 +13,7 @@ export function CartaoPerfume({ vista, nivel = 'lista' }: { vista: PerfumeVista;
       <span className="text-[11px] font-medium tracking-[0.18em] text-texto-suave uppercase">{marca.nome}</span>
       <span
         className={`font-titulo leading-[1.05] font-semibold [overflow-wrap:anywhere] hyphens-auto ${
-          nivel === 'destaque' ? 'text-4xl' : 'text-2xl'
+          nivel === 'destaque' ? 'text-2xl md:text-4xl' : 'text-2xl'
         }`}
       >
         {perfume.nome}
@@ -29,7 +29,7 @@ export function CartaoPerfume({ vista, nivel = 'lista' }: { vista: PerfumeVista;
 
   if (nivel === 'destaque') {
     return (
-      <div aria-hidden="true" className={`${forma} w-full max-w-64 p-6`}>
+      <div aria-hidden="true" className={`${forma} w-36 md:w-full md:max-w-64 md:p-6`}>
         {conteudo}
       </div>
     )
