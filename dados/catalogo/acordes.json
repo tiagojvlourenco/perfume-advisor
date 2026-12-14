@@ -1,1 +1,16 @@
-[]
+[
+  { "id": "citrico", "nome": "Cítricos" },
+  { "id": "aromatico", "nome": "Aromáticos" },
+  { "id": "aquatico", "nome": "Aquáticos" },
+  { "id": "verde", "nome": "Verdes" },
+  { "id": "floral", "nome": "Florais" },
+  { "id": "frutado", "nome": "Frutados" },
+  { "id": "especiado", "nome": "Especiados" },
+  { "id": "amadeirado", "nome": "Amadeirados" },
+  { "id": "ambarado", "nome": "Ambarados" },
+  { "id": "resinoso", "nome": "Resinosos e balsâmicos" },
+  { "id": "gourmand", "nome": "Gourmand" },
+  { "id": "almiscarado", "nome": "Almiscarados" },
+  { "id": "couro", "nome": "Couro e fumados" },
+  { "id": "terroso", "nome": "Terrosos e musgos" }
+]

@@ -1,1 +1,13 @@
-[]
+[
+  { "id": "citrica", "nome": "Cítrica", "descricao": "Domínio de citrinos como bergamota, limão, laranja ou toranja: fresca, luminosa e leve." },
+  { "id": "aromatica", "nome": "Aromática", "descricao": "Ervas e plantas aromáticas, como lavanda, alecrim, salva ou menta, muitas vezes com fundo amadeirado (a tradicional fougère)." },
+  { "id": "aquatica", "nome": "Aquática", "descricao": "Acordes marinhos e de ar livre: sensação de água, sal e brisa." },
+  { "id": "verde", "nome": "Verde", "descricao": "Folhas, caules e relva cortada: fresca e vegetal." },
+  { "id": "floral", "nome": "Floral", "descricao": "Uma ou várias flores no centro, como rosa, jasmim, flor de laranjeira, tuberosa ou íris." },
+  { "id": "frutada", "nome": "Frutada", "descricao": "Frutos não cítricos em destaque, como pera, maçã, frutos vermelhos ou pêssego." },
+  { "id": "chipre", "nome": "Chipre", "descricao": "Contraste entre a frescura dos citrinos e um fundo de musgo de carvalho e patchouli." },
+  { "id": "amadeirada", "nome": "Amadeirada", "descricao": "Madeiras em destaque, como cedro, sândalo, vetiver ou patchouli: seca ou cremosa." },
+  { "id": "ambar", "nome": "Âmbar (oriental)", "descricao": "Quente e envolvente: resinas, especiarias, baunilha e notas ambaradas." },
+  { "id": "gourmand", "nome": "Gourmand", "descricao": "Notas que lembram doces e bebidas, como baunilha, caramelo, café, cacau ou praliné." },
+  { "id": "couro", "nome": "Couro", "descricao": "Couro e notas fumadas ou de tabaco, secas e intensas." }
+]

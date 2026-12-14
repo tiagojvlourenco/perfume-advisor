@@ -1,6 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { LojaEsquema, PerfumeEsquema, PrecoManualEsquema } from './esquemas'
+import { LojaEsquema, PerfumeEsquema, PrecoManualEsquema, problemasDoEsquema } from './esquemas'
 import { dadosExemplo, perfumeExemplo } from './testes/exemplo'
+
+const fonte = { url: 'https://exemplo.pt/fonte', consultadaEm: '2026-12-13', tipo: 'outra' } as const
+function mensagens(r: ReturnType<typeof PerfumeEsquema.safeParse>): string[] {
+  return r.success ? [] : problemasDoEsquema('x.json', r.error).map((p) => p.mensagem)
+}
 
 describe('PerfumeEsquema', () => {
   it('aceita o perfume de exemplo', () => {
@@ -35,6 +40,30 @@ describe('PerfumeEsquema', () => {
   })
   it('recusa ids com maiúsculas ou espaços', () => {
     expect(PerfumeEsquema.safeParse(perfumeExemplo({ id: 'Dior Sauvage' })).success).toBe(false)
+  })
+  it('aceita classificação própria na família', () => {
+    const p = perfumeExemplo({ familia: { id: 'amadeirada', fonte: { ...fonte, tipo: 'classificacao_propria' } } })
+    expect(PerfumeEsquema.safeParse(p).success).toBe(true)
+  })
+  it('recusa classificação própria nas notas', () => {
+    const p = perfumeExemplo()
+    p.notas!.fonte = { ...p.notas!.fonte, tipo: 'classificacao_propria' }
+    expect(mensagens(PerfumeEsquema.safeParse(p))).toContain('notas.fonte: a classificação própria só se usa na família')
+  })
+  it('recusa classificação própria num tamanho', () => {
+    const p = perfumeExemplo()
+    p.variantes[0]!.fonte = { ...fonte, tipo: 'classificacao_propria' }
+    expect(mensagens(PerfumeEsquema.safeParse(p))).toContain(
+      'variantes[0].fonte: a classificação própria só se usa na família',
+    )
+  })
+  it('recusa perfume verificado sem tamanhos', () => {
+    expect(mensagens(PerfumeEsquema.safeParse(perfumeExemplo({ variantes: [] })))).toContain(
+      'variantes: um perfume verificado tem de ter pelo menos um tamanho',
+    )
+  })
+  it('aceita rascunho sem tamanhos', () => {
+    expect(PerfumeEsquema.safeParse(perfumeExemplo({ estado: 'rascunho', variantes: [] })).success).toBe(true)
   })
 })
 

@@ -15,7 +15,14 @@ const Disponibilidade = z.enum(['disponivel', 'esgotado', 'desconhecido'])
 export const FonteEsquema = z.strictObject({
   url: Url,
   consultadaEm: Data,
-  tipo: z.enum(['marca_oficial', 'retalhista', 'api_terceiros', 'avaliacao_pessoal', 'outra']),
+  tipo: z.enum([
+    'marca_oficial',
+    'retalhista',
+    'api_terceiros',
+    'avaliacao_pessoal',
+    'classificacao_propria',
+    'outra',
+  ]),
 })
 
 export const MarcaEsquema = z.strictObject({
@@ -83,7 +90,27 @@ export const PerfumeEsquema = z
     variantes: z.array(VarianteEsquema),
   })
   .superRefine((p, ctx) => {
+    // A classificação própria (docs/CATALOGO.md) só serve para a família; os outros dados vêm de fontes externas.
+    const outrasFontes: Array<[Array<string | number>, Fonte | undefined]> = [
+      [['descricao', 'fonte'], p.descricao?.fonte],
+      [['anoLancamento', 'fonte'], p.anoLancamento?.fonte],
+      [['perfumistas', 'fonte'], p.perfumistas?.fonte],
+      [['notas', 'fonte'], p.notas?.fonte],
+      ...p.variantes.map((v, i): [Array<string | number>, Fonte] => [['variantes', i, 'fonte'], v.fonte]),
+    ]
+    for (const [caminho, f] of outrasFontes) {
+      if (f?.tipo === 'classificacao_propria') {
+        ctx.addIssue({ code: 'custom', path: caminho, message: 'a classificação própria só se usa na família' })
+      }
+    }
     if (p.estado !== 'verificado') return
+    if (p.variantes.length === 0) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['variantes'],
+        message: 'um perfume verificado tem de ter pelo menos um tamanho',
+      })
+    }
     if (!p.descricao) {
       ctx.addIssue({ code: 'custom', path: ['descricao'], message: 'um perfume verificado tem de ter descrição' })
     }

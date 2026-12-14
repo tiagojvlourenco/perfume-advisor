@@ -1,0 +1,120 @@
+# Catálogo: regras e guia de manutenção
+
+O catálogo é a parte da app em que mais facilmente se infiltram erros. Estas regras existem para que cada informação mostrada tenha uma fonte que a diga de facto. Princípio: **menos perfumes e menos campos, mas verdadeiros.** O que não tiver fonte aparece como «Informação não disponível».
+
+## Onde estão os dados
+
+| Ficheiro | Conteúdo |
+|---|---|
+| `dados/catalogo/marcas.json` | Marcas (id, nome, site oficial) |
+| `dados/catalogo/linhas.json` | Linhas que agrupam concentrações do mesmo perfume (ex.: «Sauvage») |
+| `dados/catalogo/familias.json` | Famílias olfativas (lista fixa, abaixo) |
+| `dados/catalogo/acordes.json` | Categorias das notas (cítricos, florais, amadeirados…) |
+| `dados/catalogo/notas.json` | Notas olfativas, com a categoria e sinónimos para a pesquisa |
+| `dados/catalogo/perfumes/<marca>/<perfume>.json` | Um ficheiro por perfume (uma concentração) |
+
+Só os perfumes com `"estado": "verificado"` chegam à app. O contrato completo está em `core/dados/esquemas.ts`; `npm run dados:validar` aponta qualquer erro com o ficheiro e o campo.
+
+## Fontes por campo
+
+| Campo | Fonte aceite | Sem fonte |
+|---|---|---|
+| Notas | página oficial da marca | o perfume não é publicado |
+| Tamanhos (ml) | site da marca para Portugal ou UE | o perfume não é publicado |
+| Resumo | escrito por nós a partir da página da marca (a fonte é essa página) | o perfume não é publicado |
+| Família | a da marca, quando a publica; senão, classificação nossa (abaixo) | — |
+| Género | a secção em que a marca o vende (homem, mulher, unissexo) | — |
+| Ano de lançamento, perfumista | só se a marca os publicar | «Informação não disponível» |
+
+Cada bloco guarda a fonte: `url`, `consultadaEm` (AAAA-MM-DD) e `tipo`. A ficha mostra todas as fontes, com a data.
+
+**Fonte de recurso.** Quando a página da marca não se consegue ler ou não indica as notas ou os tamanhos, aceita-se a página de produto de uma perfumaria portuguesa (Primor, Douglas, Notino, Perfumes & Companhia), com `"tipo": "retalhista"`. A ficha mostra-a como «Perfumaria», por isso nunca passa por oficial. A Fragrantica e a Parfumo não se usam (os termos não o permitem), e a API da Scento serve só de rascunho, nunca de fonte.
+
+**Proibido:** copiar texto ou fotografias das marcas (o site é público), e completar dados «de memória».
+
+## Famílias olfativas
+
+Lista fixa (`familias.json`): Cítrica, Aromática, Aquática, Verde, Floral, Frutada, Chipre, Amadeirada, Âmbar (oriental), Gourmand, Couro. Cada perfume tem **uma** família principal; as nuances vêm das notas.
+
+**Quando a marca diz a família**, usa-se a correspondente e a fonte é a página da marca (`marca_oficial`). Nas designações compostas, conta o elemento principal, normalmente o substantivo:
+
+| A marca diz | Família |
+|---|---|
+| «boisé aromatique», «aromatic woody», «amadeirado aromático», «woody» | Amadeirada |
+| «fougère», «aromatic fougère», «aromático» | Aromática |
+| «floral», «floral fruité», «white floral», «floral boisé» | Floral |
+| «oriental», «ambré», «amber», «floral oriental», «oriental épicé» | Âmbar |
+| «gourmand», «oriental gourmand», «floral gourmand» | Gourmand |
+| «chypre», «chypre floral» | Chipre |
+| «hespéridé», «citrus», «cítrico», «eau de cologne» | Cítrica |
+| «aquatic», «marine», «aquático» | Aquática |
+| «fruity», «frutado» | Frutada |
+| «green», «vert», «verde» | Verde |
+| «leather», «cuir», «couro» | Couro |
+
+**Quando a marca não diz a família**, atribuímo-la pelas notas oficiais e a fonte fica `"tipo": "classificacao_propria"`, com o URL desta secção. A app mostra-a como «Classificação do Perfume Advisor». Regra:
+
+1. Juntar as notas oficiais por categoria (`acordes.json`).
+2. A família é a da categoria com mais peso no **coração e fundo** (ou nas notas principais, se não houver pirâmide). As notas de saída só decidem se forem quase todas da mesma categoria (perfumes cítricos ou aquáticos).
+3. Correspondência das categorias: cítricos → Cítrica; aromáticos → Aromática; aquáticos → Aquática; verdes → Verde; florais → Floral; frutados → Frutada; musgo de carvalho com citrinos e patchouli → Chipre; amadeirados e terrosos → Amadeirada; ambarados, resinosos e especiados quentes → Âmbar; gourmand → Gourmand; couro e fumados → Couro.
+4. Em caso de empate, decide a nota de fundo mais marcada e regista-se a escolha na mensagem do commit.
+
+A classificação própria só se aceita na família: o contrato recusa-a em qualquer outro campo.
+
+## Notas
+
+- Usar o nome em português europeu quando existe (bergamota, flor de laranjeira, fava-tonka, patchouli, vetiver, ambroxan). Os sinónimos noutras línguas («bergamote», «tonka bean») vão em `sinonimos`, para a pesquisa os encontrar.
+- Cada nota tem uma categoria (`acordeId`), atribuída por nós segundo a lista de `acordes.json`: ex. pimenta de Sichuan → especiados; ambroxan → ambarados; almíscar → almiscarados; musgo de carvalho → terrosos.
+- **Pirâmide:** só se a marca separar saída, coração e fundo. Se der apenas «notas principais» ou uma lista, vão para `semPiramide` e a ficha mostra «Notas principais». Nunca se reparte por camadas o que a marca não repartiu.
+- As notas com origem («bergamota da Calábria») ficam com o nome genérico; a origem pode ir para o resumo.
+
+## Resumo
+
+Duas a três frases nossas sobre o perfil olfativo, a partir das notas oficiais. Sem slogans, superlativos nem frases da marca. A fonte do resumo é a página da marca lida.
+
+## Ids
+
+- Marca: `dior`; linha: `sauvage`; perfume: `dior-sauvage-edt`; tamanho: `dior-sauvage-edt-100`, `dior-sauvage-edt-recarga-300`.
+- Concentrações diferentes da mesma linha são perfumes diferentes (`dior-sauvage-edt`, `dior-sauvage-edp`).
+- Só minúsculas, algarismos e hífenes.
+
+## Exemplo de ficheiro de perfume
+
+```json
+{
+  "id": "marca-linha-edp",
+  "marcaId": "marca",
+  "linhaId": "linha",
+  "nome": "Linha",
+  "concentracao": "eau_de_parfum",
+  "genero": "masculino",
+  "estado": "verificado",
+  "descricao": { "texto": "Resumo nosso.", "fonte": { "url": "https://marca.example/produto", "consultadaEm": "2026-12-14", "tipo": "marca_oficial" } },
+  "familia": { "id": "amadeirada", "fonte": { "url": "https://marca.example/produto", "consultadaEm": "2026-12-14", "tipo": "marca_oficial" } },
+  "notas": { "saida": ["bergamota"], "coracao": ["lavanda"], "fundo": ["ambroxan"], "semPiramide": [], "fonte": { "url": "https://marca.example/produto", "consultadaEm": "2026-12-14", "tipo": "marca_oficial" } },
+  "variantes": [
+    { "id": "marca-linha-edp-100", "volumeMl": 100, "formato": "normal", "fonte": { "url": "https://marca.example/produto", "consultadaEm": "2026-12-14", "tipo": "marca_oficial" } }
+  ]
+}
+```
+
+(Os valores acima são ilustrativos; um perfume real tem os dados da sua fonte.)
+
+## Acrescentar ou corrigir um perfume
+
+**Pelo GitHub (site ou app):**
+1. Abre o repositório `perfume-advisor` e entra em `dados/catalogo/perfumes/<marca>/`.
+2. Para corrigir, abre o ficheiro e escolhe editar (ícone do lápis). Para acrescentar, «Add file → Create new file», com o nome `<id>.json`, seguindo o exemplo acima.
+3. Se usares uma nota, marca ou linha nova, acrescenta-a também ao ficheiro respetivo.
+4. Grava («Commit changes») diretamente no ramo `main`. A verificação automática valida os dados: se algo estiver errado, a publicação não acontece e o erro aparece no separador «Actions», com o ficheiro e o campo.
+5. Se tudo estiver certo, o site atualiza-se sozinho em poucos minutos.
+
+**Ou pede-me:** diz-me o perfume e, se tiveres, a página oficial. Eu leio a fonte, preencho o ficheiro e valido.
+
+Para tirar um perfume da app sem o apagar, muda `"estado"` para `"rascunho"`.
+
+## Por verificar
+
+Perfumes da lista inicial que ainda não puderam ser verificados (e por isso não estão na app):
+
+_Nenhum por agora._
