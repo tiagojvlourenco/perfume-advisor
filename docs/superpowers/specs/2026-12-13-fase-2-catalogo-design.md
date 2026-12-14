@@ -74,8 +74,8 @@ Se a marca dá saída, coração e fundo, a ficha mostra a pirâmide. Se dá só
 ### 5.6 Pesquisa
 
 - Normaliza o texto: minúsculas, sem acentos, apóstrofos e hífenes tratados como separadores ou removidos («J’adore» = «jadore» = «j adore»).
-- Procura no nome, na linha, na marca e nas notas (incluindo sinónimos).
-- Tolera erros: para palavras com 5 ou mais letras aceita 1 erro (troca, falta, a mais ou duas letras trocadas); com 9 ou mais, 2 erros. Aceita prefixos («sauv»).
+- Procura no nome, na linha, na marca, na concentração (por extenso ou abreviada: «edp») e nas notas (incluindo sinónimos).
+- Tolera erros: até 4 letras, nenhum; com 5 letras, 1 erro (troca, falta, a mais ou duas letras trocadas); com 6 ou mais, 2 erros (é o que permite «sovage» → Sauvage). Aceita prefixos («sauv»).
 - Ordena por relevância: correspondência no nome antes da marca, e a marca antes das notas; exata antes de aproximada.
 
 ### 5.7 Filtros
