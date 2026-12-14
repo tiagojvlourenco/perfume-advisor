@@ -1,0 +1,107 @@
+{
+  "id": "lancome-la-vie-est-belle-edp",
+  "marcaId": "lancome",
+  "linhaId": "la-vie-est-belle",
+  "nome": "La Vie Est Belle",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Construído em torno da íris, com um acorde gourmand logo na saída. O coração junta flor de laranjeira e jasmim, e o fundo assenta em baunilha e patchouli.",
+    "fonte": {
+      "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "gourmand",
+    "fonte": {
+      "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "iris",
+      "acorde-gourmand"
+    ],
+    "coracao": [
+      "flor-de-laranjeira",
+      "jasmim"
+    ],
+    "fundo": [
+      "baunilha",
+      "patchouli"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "lancome-la-vie-est-belle-edp-15",
+      "volumeMl": 15,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-la-vie-est-belle-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-la-vie-est-belle-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-la-vie-est-belle-edp-75",
+      "volumeMl": 75,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-la-vie-est-belle-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-la-vie-est-belle-edp-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle/313013-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

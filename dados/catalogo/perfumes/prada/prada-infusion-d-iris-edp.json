@@ -1,0 +1,75 @@
+{
+  "id": "prada-infusion-d-iris-edp",
+  "marcaId": "prada",
+  "linhaId": "infusion-d-iris",
+  "nome": "Infusion d'Iris",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Centrado na íris, com neroli e tangerina na saída e um fundo de benjoim.",
+    "fonte": {
+      "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Daniela Andrier"
+    ],
+    "fonte": {
+      "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "neroli",
+      "tangerina"
+    ],
+    "coracao": [],
+    "fundo": [
+      "benjoim"
+    ],
+    "semPiramide": [
+      "iris"
+    ],
+    "fonte": {
+      "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "prada-infusion-d-iris-edp-10",
+      "volumeMl": 10,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "prada-infusion-d-iris-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

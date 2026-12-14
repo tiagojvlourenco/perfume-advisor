@@ -1,0 +1,102 @@
+{
+  "id": "ysl-libre-edp",
+  "marcaId": "ysl",
+  "linhaId": "libre",
+  "nome": "Libre",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Junta a flor de laranjeira à lavanda, sobre um fundo de baunilha.",
+    "fonte": {
+      "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "flor-de-laranjeira",
+      "lavanda",
+      "baunilha"
+    ],
+    "fonte": {
+      "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "ysl-libre-edp-10",
+      "volumeMl": 10,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-libre-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-libre-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-libre-edp-90",
+      "volumeMl": 90,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-libre-edp-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-libre-edp-recarga-100",
+      "volumeMl": 100,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.yslbeauty.fr/parfums/parfum-femme/libre/libre-eau-de-parfum/WW-50424YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

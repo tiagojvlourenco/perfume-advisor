@@ -1,0 +1,84 @@
+{
+  "id": "dior-jadore-edp",
+  "marcaId": "dior",
+  "linhaId": "jadore",
+  "nome": "J'adore",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Floral de ylang-ylang, rosa e jasmim, com violeta e lírio-do-vale.",
+    "fonte": {
+      "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "ylang-ylang",
+      "rosa",
+      "jasmim",
+      "violeta",
+      "lirio-do-vale"
+    ],
+    "fonte": {
+      "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "dior-jadore-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "dior-jadore-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "dior-jadore-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "dior-jadore-edp-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

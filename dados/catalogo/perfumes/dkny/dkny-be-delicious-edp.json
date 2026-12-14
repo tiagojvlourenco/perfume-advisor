@@ -1,0 +1,63 @@
+{
+  "id": "dkny-be-delicious-edp",
+  "marcaId": "dkny",
+  "linhaId": "be-delicious",
+  "nome": "Be Delicious",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com maçã, pepino e toranja. O coração é floral — magnólia, tuberosa, lírio-do-vale, rosa e violeta — e o fundo junta sândalo, madeiras claras, âmbar branco e almíscar.",
+    "fonte": {
+      "url": "https://www.dkny.com/products/95001c000",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [
+      "maca",
+      "pepino",
+      "toranja"
+    ],
+    "coracao": [
+      "magnolia",
+      "tuberosa",
+      "lirio-do-vale",
+      "rosa",
+      "violeta"
+    ],
+    "fundo": [
+      "sandalo",
+      "madeiras",
+      "ambar",
+      "almiscar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.dkny.com/products/95001c000",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "dkny-be-delicious-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dkny.com/products/95001c000",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

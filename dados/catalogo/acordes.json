@@ -11,6 +11,7 @@
   { "id": "resinoso", "nome": "Resinosos e balsâmicos" },
   { "id": "gourmand", "nome": "Gourmand" },
   { "id": "almiscarado", "nome": "Almiscarados" },
+  { "id": "aldeidico", "nome": "Aldeídicos" },
   { "id": "couro", "nome": "Couro e fumados" },
   { "id": "terroso", "nome": "Terrosos e musgos" }
 ]

@@ -10,6 +10,11 @@
     "site": "https://www.hugoboss.com"
   },
   {
+    "id": "cacharel",
+    "nome": "Cacharel",
+    "site": "https://cacharel.fr"
+  },
+  {
     "id": "calvin-klein",
     "nome": "Calvin Klein",
     "site": "https://www.calvinklein.es"
@@ -35,9 +40,29 @@
     "site": "https://www.dior.com"
   },
   {
+    "id": "dkny",
+    "nome": "DKNY",
+    "site": "https://www.dkny.com"
+  },
+  {
+    "id": "dolce-gabbana",
+    "nome": "Dolce&Gabbana",
+    "site": "https://www.dolcegabbana.com"
+  },
+  {
     "id": "jean-paul-gaultier",
     "nome": "Jean Paul Gaultier",
     "site": "https://www.jeanpaulgaultier.com"
+  },
+  {
+    "id": "lancome",
+    "nome": "Lancôme",
+    "site": "https://www.lancome.fr"
+  },
+  {
+    "id": "mugler",
+    "nome": "Mugler",
+    "site": "https://www.mugler.com"
   },
   {
     "id": "prada",
@@ -48,6 +73,11 @@
     "id": "rabanne",
     "nome": "Rabanne",
     "site": "https://www.rabanne.com"
+  },
+  {
+    "id": "rochas",
+    "nome": "Rochas",
+    "site": "https://www.rochas.com"
   },
   {
     "id": "tous",
@@ -63,6 +93,11 @@
     "id": "versace",
     "nome": "Versace",
     "site": "https://www.versace.com"
+  },
+  {
+    "id": "viktor-rolf",
+    "nome": "Viktor&Rolf",
+    "site": "https://www.viktor-rolf.com"
   },
   {
     "id": "ysl",

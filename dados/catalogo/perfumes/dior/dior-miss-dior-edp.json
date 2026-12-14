@@ -1,0 +1,85 @@
+{
+  "id": "dior-miss-dior-edp",
+  "marcaId": "dior",
+  "linhaId": "miss-dior",
+  "nome": "Miss Dior",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "A rosa ao centro, com sândalo, pau-rosa e patchouli. A baunilha e a fava-tonka completam o fundo.",
+    "fonte": {
+      "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "rosa",
+      "sandalo",
+      "patchouli",
+      "pau-rosa",
+      "baunilha",
+      "fava-tonka"
+    ],
+    "fonte": {
+      "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "dior-miss-dior-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "dior-miss-dior-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "dior-miss-dior-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "dior-miss-dior-edp-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

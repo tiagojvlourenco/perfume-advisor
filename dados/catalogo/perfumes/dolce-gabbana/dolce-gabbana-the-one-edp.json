@@ -1,0 +1,63 @@
+{
+  "id": "dolce-gabbana-the-one-edp",
+  "marcaId": "dolce-gabbana",
+  "linhaId": "the-one",
+  "nome": "The One",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com bergamota, tangerina, líchia e pêssego branco. O coração é floral — lírio, rosa, lírio-do-vale e jasmim — e o fundo junta baunilha, vetiver, âmbar e almíscar.",
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/en-cy/beauty/perfumes-for-her/the-one/the-one-eau-de-parfum---VP7117VP1039V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/en-cy/beauty/perfumes-for-her/the-one/the-one-eau-de-parfum---VP7117VP1039V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "bergamota",
+      "tangerina",
+      "lichia",
+      "pessego"
+    ],
+    "coracao": [
+      "lirio",
+      "rosa",
+      "lirio-do-vale",
+      "jasmim"
+    ],
+    "fundo": [
+      "baunilha",
+      "vetiver",
+      "ambar",
+      "almiscar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/en-cy/beauty/perfumes-for-her/the-one/the-one-eau-de-parfum---VP7117VP1039V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "dolce-gabbana-the-one-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://pt.primor.eu/pt_pt/dolce-gabbana-the-one-eau-de-parfum-para-mulher-111353.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

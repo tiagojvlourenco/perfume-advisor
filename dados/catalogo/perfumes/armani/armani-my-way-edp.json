@@ -1,0 +1,88 @@
+{
+  "id": "armani-my-way-edp",
+  "marcaId": "armani",
+  "linhaId": "my-way",
+  "nome": "My Way",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Flores brancas — tuberosa, jasmim e flor de laranjeira — abertas pela bergamota. O fundo junta cedro, baunilha e almíscar branco.",
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "bergamota",
+      "flor-de-laranjeira"
+    ],
+    "coracao": [
+      "tuberosa",
+      "jasmim"
+    ],
+    "fundo": [
+      "cedro",
+      "baunilha",
+      "almiscar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "armani-my-way-edp-recarregavel-30",
+      "volumeMl": 30,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-my-way-edp-recarregavel-50",
+      "volumeMl": 50,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-my-way-edp-recarregavel-90",
+      "volumeMl": 90,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-my-way-edp-recarga-100",
+      "volumeMl": 100,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/my-way/my-way-eau-de-parfum---rechargeable/ww-00343-arm.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

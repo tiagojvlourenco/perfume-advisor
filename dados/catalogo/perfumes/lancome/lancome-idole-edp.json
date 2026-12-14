@@ -1,0 +1,84 @@
+{
+  "id": "lancome-idole-edp",
+  "marcaId": "lancome",
+  "linhaId": "idole",
+  "nome": "Idôle",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Um floral centrado na rosa, aberto por jasmim. O fundo é um acorde chipre.",
+    "fonte": {
+      "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "jasmim"
+    ],
+    "coracao": [
+      "rosa"
+    ],
+    "fundo": [
+      "acorde-chipre"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "lancome-idole-edp-10",
+      "volumeMl": 10,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-idole-edp-25",
+      "volumeMl": 25,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-idole-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "lancome-idole-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.lancome.fr/parfum/parfum-femme/idole/idole/A01707-LAC.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

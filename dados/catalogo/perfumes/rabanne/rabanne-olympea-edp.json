@@ -1,0 +1,66 @@
+{
+  "id": "rabanne-olympea-edp",
+  "marcaId": "rabanne",
+  "linhaId": "olympea",
+  "nome": "Olympéa",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Âmbar construído sobre uma baunilha salgada. Jasmim, flor de gengibre e tangerina verde dão-lhe o lado floral e fresco.",
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/olympea--000000000065187140",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/olympea--000000000065187140",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "jasmim"
+    ],
+    "coracao": [
+      "flor-de-gengibre"
+    ],
+    "fundo": [
+      "baunilha"
+    ],
+    "semPiramide": [
+      "tangerina"
+    ],
+    "fonte": {
+      "url": "https://www.rabanne.com/nl/en/fragrance/p/olympea--000000000065187140",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "rabanne-olympea-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/olympea--000000000065187140",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "rabanne-olympea-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rabanne.com/nl/en/fragrance/p/olympea--000000000065187140",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

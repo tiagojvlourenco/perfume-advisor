@@ -1,0 +1,89 @@
+{
+  "id": "rochas-eau-de-rochas-edt",
+  "marcaId": "rochas",
+  "linhaId": "eau-de-rochas",
+  "nome": "Eau de Rochas",
+  "concentracao": "eau_de_toilette",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com bergamota, tangerina, limão e verbena. O coração é floral — narciso, jasmim e lírio-do-vale — e o fundo chipre junta musgo de carvalho, mirra e patchouli.",
+    "fonte": {
+      "url": "https://www.rochas.com/en/perfumes/eau-de-rochas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "chipre",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "anoLancamento": {
+    "valor": 1970,
+    "fonte": {
+      "url": "https://www.rochas.com/en/perfumes/eau-de-rochas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "bergamota",
+      "tangerina",
+      "limao",
+      "verbena"
+    ],
+    "coracao": [
+      "narciso",
+      "jasmim",
+      "lirio-do-vale"
+    ],
+    "fundo": [
+      "musgo-de-carvalho",
+      "mirra",
+      "patchouli"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.rochas.com/en/perfumes/eau-de-rochas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "rochas-eau-de-rochas-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rochas.com/en/perfumes/eau-de-rochas",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "rochas-eau-de-rochas-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rochas.com/en/perfumes/eau-de-rochas",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "rochas-eau-de-rochas-edt-220",
+      "volumeMl": 220,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.rochas.com/en/perfumes/eau-de-rochas",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

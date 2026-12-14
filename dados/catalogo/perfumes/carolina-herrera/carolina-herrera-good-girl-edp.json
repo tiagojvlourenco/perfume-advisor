@@ -1,0 +1,116 @@
+{
+  "id": "carolina-herrera-good-girl-edp",
+  "marcaId": "carolina-herrera",
+  "linhaId": "good-girl",
+  "nome": "Good Girl",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Contrasta flores brancas — jasmim sambac e tuberosa — com fava-tonka e cacau. Abre com amêndoa amarga, e a marca refere também café.",
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "anoLancamento": {
+    "valor": 2016,
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "amendoa"
+    ],
+    "coracao": [
+      "jasmim",
+      "tuberosa"
+    ],
+    "fundo": [
+      "fava-tonka",
+      "cacau"
+    ],
+    "semPiramide": [
+      "cafe"
+    ],
+    "fonte": {
+      "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "carolina-herrera-good-girl-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-good-girl-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-good-girl-edp-80",
+      "volumeMl": 80,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-good-girl-edp-recarregavel-100",
+      "volumeMl": 100,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-good-girl-edp-150",
+      "volumeMl": 150,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "carolina-herrera-good-girl-edp-recarga-200",
+      "volumeMl": 200,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

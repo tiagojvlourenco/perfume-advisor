@@ -1,0 +1,88 @@
+{
+  "id": "armani-si-edp",
+  "marcaId": "armani",
+  "linhaId": "si",
+  "nome": "Sì",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Chipre frutado que abre com groselha-preta. O coração junta rosa, frésia e um toque de patchouli; o fundo, almíscar, madeiras claras e âmbar.",
+    "fonte": {
+      "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "chipre",
+    "fonte": {
+      "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "groselha-preta"
+    ],
+    "coracao": [
+      "rosa",
+      "fresia",
+      "patchouli"
+    ],
+    "fundo": [
+      "almiscar",
+      "madeiras",
+      "ambar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "armani-si-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-si-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-si-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "armani-si-edp-recarga-100",
+      "volumeMl": 100,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.armanibeauty.es/perfumes/perfumes-femeninos/si/si-eau-de-parfum/AP35200.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

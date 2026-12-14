@@ -1,0 +1,82 @@
+{
+  "id": "ysl-black-opium-edp",
+  "marcaId": "ysl",
+  "linhaId": "black-opium",
+  "nome": "Black Opium",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Junta café e baunilha a um coração de jasmim.",
+    "fonte": {
+      "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "gourmand",
+    "fonte": {
+      "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "cafe",
+      "jasmim",
+      "baunilha"
+    ],
+    "fonte": {
+      "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "ysl-black-opium-edp-recarregavel-30",
+      "volumeMl": 30,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-black-opium-edp-recarregavel-50",
+      "volumeMl": 50,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-black-opium-edp-recarregavel-90",
+      "volumeMl": 90,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "ysl-black-opium-edp-recarga-100",
+      "volumeMl": 100,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.yslbeauty.es/perfumes/perfumes-para-ella/black-opium/black-opium-eau-de-parfum/WW-40701YSL.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

@@ -10,6 +10,36 @@
     ]
   },
   {
+    "id": "acorde-chipre",
+    "nome": "acorde chipre",
+    "acordeId": "terroso",
+    "sinonimos": [
+      "accord chypré",
+      "chypre accord",
+      "acorde chipre"
+    ]
+  },
+  {
+    "id": "acorde-gourmand",
+    "nome": "acorde gourmand",
+    "acordeId": "gourmand",
+    "sinonimos": [
+      "accord gourmand",
+      "gourmand accord"
+    ]
+  },
+  {
+    "id": "aldeidos",
+    "nome": "aldeídos",
+    "acordeId": "aldeidico",
+    "sinonimos": [
+      "aldéhydes",
+      "aldehydes",
+      "aldeídos",
+      "aldeidi"
+    ]
+  },
+  {
     "id": "alecrim",
     "nome": "alecrim",
     "acordeId": "aromatico",
@@ -63,6 +93,18 @@
     "sinonimos": []
   },
   {
+    "id": "amendoa",
+    "nome": "amêndoa",
+    "acordeId": "gourmand",
+    "sinonimos": [
+      "amande",
+      "almond",
+      "bitter almond",
+      "almendra",
+      "mandorla"
+    ]
+  },
+  {
     "id": "bagas-de-zimbro",
     "nome": "bagas de zimbro",
     "acordeId": "aromatico",
@@ -81,6 +123,16 @@
       "vanille",
       "vanilla",
       "vaniglia"
+    ]
+  },
+  {
+    "id": "benjoim",
+    "nome": "benjoim",
+    "acordeId": "resinoso",
+    "sinonimos": [
+      "benjoin",
+      "benzoin",
+      "benjuí"
     ]
   },
   {
@@ -103,6 +155,15 @@
     ]
   },
   {
+    "id": "cafe",
+    "nome": "café",
+    "acordeId": "gourmand",
+    "sinonimos": [
+      "coffee",
+      "caffè"
+    ]
+  },
+  {
     "id": "canela",
     "nome": "canela",
     "acordeId": "especiado",
@@ -119,6 +180,14 @@
     "sinonimos": [
       "cardamome",
       "cardamom"
+    ]
+  },
+  {
+    "id": "cashmeran",
+    "nome": "cashmeran",
+    "acordeId": "amadeirado",
+    "sinonimos": [
+      "cashmeran wood"
     ]
   },
   {
@@ -171,6 +240,16 @@
     ]
   },
   {
+    "id": "flor-de-gengibre",
+    "nome": "flor de gengibre",
+    "acordeId": "floral",
+    "sinonimos": [
+      "fleur de gingembre",
+      "ginger flower",
+      "flor de jengibre"
+    ]
+  },
+  {
     "id": "flor-de-laranjeira",
     "nome": "flor de laranjeira",
     "acordeId": "floral",
@@ -201,6 +280,35 @@
     ]
   },
   {
+    "id": "framboesa",
+    "nome": "framboesa",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "framboise",
+      "raspberry",
+      "frambuesa",
+      "lampone"
+    ]
+  },
+  {
+    "id": "fresia",
+    "nome": "frésia",
+    "acordeId": "floral",
+    "sinonimos": [
+      "freesia",
+      "fresia"
+    ]
+  },
+  {
+    "id": "gardenia",
+    "nome": "gardénia",
+    "acordeId": "floral",
+    "sinonimos": [
+      "gardenia",
+      "gardênia"
+    ]
+  },
+  {
     "id": "gengibre",
     "nome": "gengibre",
     "acordeId": "especiado",
@@ -218,6 +326,17 @@
       "géranium",
       "geranium",
       "geranio"
+    ]
+  },
+  {
+    "id": "groselha-preta",
+    "nome": "groselha-preta",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "cassis",
+      "blackcurrant",
+      "grosella negra",
+      "ribes nero"
     ]
   },
   {
@@ -269,6 +388,16 @@
     ]
   },
   {
+    "id": "laranja",
+    "nome": "laranja",
+    "acordeId": "citrico",
+    "sinonimos": [
+      "orange",
+      "naranja",
+      "arancia"
+    ]
+  },
+  {
     "id": "lavanda",
     "nome": "lavanda",
     "acordeId": "aromatico",
@@ -276,6 +405,16 @@
       "lavande",
       "lavender",
       "alfazema"
+    ]
+  },
+  {
+    "id": "lichia",
+    "nome": "líchia",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "litchi",
+      "lychee",
+      "lichi"
     ]
   },
   {
@@ -303,7 +442,10 @@
     "acordeId": "floral",
     "sinonimos": [
       "lys",
-      "lily"
+      "lily",
+      "açucena",
+      "madonna lily",
+      "azucena"
     ]
   },
   {
@@ -359,6 +501,14 @@
     ]
   },
   {
+    "id": "magnolia",
+    "nome": "magnólia",
+    "acordeId": "floral",
+    "sinonimos": [
+      "magnolia"
+    ]
+  },
+  {
     "id": "manjericao",
     "nome": "manjericão",
     "acordeId": "aromatico",
@@ -369,6 +519,15 @@
     ]
   },
   {
+    "id": "mirra",
+    "nome": "mirra",
+    "acordeId": "resinoso",
+    "sinonimos": [
+      "myrrhe",
+      "myrrh"
+    ]
+  },
+  {
     "id": "musgo-de-carvalho",
     "nome": "musgo de carvalho",
     "acordeId": "terroso",
@@ -376,6 +535,15 @@
       "mousse de chêne",
       "oakmoss",
       "muschio di quercia"
+    ]
+  },
+  {
+    "id": "narciso",
+    "nome": "narciso",
+    "acordeId": "floral",
+    "sinonimos": [
+      "narcisse",
+      "narcissus"
     ]
   },
   {
@@ -394,6 +562,17 @@
       "notes aquatiques",
       "aquatic notes",
       "note acquatiche"
+    ]
+  },
+  {
+    "id": "notas-citricas",
+    "nome": "notas cítricas",
+    "acordeId": "citrico",
+    "sinonimos": [
+      "notes hespéridées",
+      "notas hesperídeas",
+      "citrus notes",
+      "agrumes"
     ]
   },
   {
@@ -428,6 +607,15 @@
     ]
   },
   {
+    "id": "orquidea",
+    "nome": "orquídea",
+    "acordeId": "floral",
+    "sinonimos": [
+      "orchidée",
+      "orchid"
+    ]
+  },
+  {
     "id": "papiro",
     "nome": "papiro",
     "acordeId": "amadeirado",
@@ -452,6 +640,37 @@
       "bois de rose",
       "rosewood",
       "madeira rosa do brasil"
+    ]
+  },
+  {
+    "id": "peonia",
+    "nome": "peónia",
+    "acordeId": "floral",
+    "sinonimos": [
+      "pivoine",
+      "peony",
+      "peonía"
+    ]
+  },
+  {
+    "id": "pepino",
+    "nome": "pepino",
+    "acordeId": "verde",
+    "sinonimos": [
+      "concombre",
+      "cucumber"
+    ]
+  },
+  {
+    "id": "pessego",
+    "nome": "pêssego",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "pêche",
+      "peach",
+      "white peach",
+      "melocotón",
+      "pesca"
     ]
   },
   {
@@ -571,12 +790,49 @@
     ]
   },
   {
+    "id": "tuberosa",
+    "nome": "tuberosa",
+    "acordeId": "floral",
+    "sinonimos": [
+      "tubéreuse",
+      "tuberose",
+      "nardo"
+    ]
+  },
+  {
+    "id": "verbena",
+    "nome": "verbena",
+    "acordeId": "citrico",
+    "sinonimos": [
+      "verveine",
+      "lemon verbena"
+    ]
+  },
+  {
     "id": "vetiver",
     "nome": "vetiver",
     "acordeId": "amadeirado",
     "sinonimos": [
       "vétiver",
       "vetivéria"
+    ]
+  },
+  {
+    "id": "violeta",
+    "nome": "violeta",
+    "acordeId": "floral",
+    "sinonimos": [
+      "violette",
+      "violet",
+      "viola"
+    ]
+  },
+  {
+    "id": "ylang-ylang",
+    "nome": "ylang-ylang",
+    "acordeId": "floral",
+    "sinonimos": [
+      "ylang ylang"
     ]
   }
 ]

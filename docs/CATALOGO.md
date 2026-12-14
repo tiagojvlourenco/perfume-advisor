@@ -20,7 +20,7 @@ Só os perfumes com `"estado": "verificado"` chegam à app. O contrato completo 
 | Campo | Fonte aceite | Sem fonte |
 |---|---|---|
 | Notas | página oficial da marca | o perfume não é publicado |
-| Tamanhos (ml) | site da marca para Portugal ou UE | o perfume não é publicado |
+| Tamanhos (ml) | site da marca, de Portugal ou da UE sempre que possível (senão o internacional ou o dos EUA; a fonte diz qual) | o perfume não é publicado |
 | Resumo | escrito por nós a partir da página da marca (a fonte é essa página) | o perfume não é publicado |
 | Família | a da marca, quando a publica; senão, classificação nossa (abaixo) | — |
 | Género | a secção em que a marca o vende (homem, mulher, unissexo) | — |
@@ -28,7 +28,7 @@ Só os perfumes com `"estado": "verificado"` chegam à app. O contrato completo 
 
 Cada bloco guarda a fonte: `url`, `consultadaEm` (AAAA-MM-DD) e `tipo`. A ficha mostra todas as fontes, com a data.
 
-**Fonte de recurso.** Quando a página da marca não se consegue ler ou não indica as notas ou os tamanhos, aceita-se a página de produto de uma perfumaria portuguesa (Primor, Douglas, Notino, Perfumes & Companhia), com `"tipo": "retalhista"`. A ficha mostra-a como «Perfumaria», por isso nunca passa por oficial. A Fragrantica e a Parfumo não se usam (os termos não o permitem), e a API da Scento serve só de rascunho, nunca de fonte.
+**Fonte de recurso.** Quando a página da marca não se consegue ler ou não indica as notas ou os tamanhos, aceita-se a página de produto de uma perfumaria portuguesa (Primor, Douglas, Notino, Perfumes & Companhia), ou a lista da gama nessa perfumaria quando mostra o volume do produto,, com `"tipo": "retalhista"`. A ficha mostra-a como «Perfumaria», por isso nunca passa por oficial. A Fragrantica e a Parfumo não se usam (os termos não o permitem), e a API da Scento serve só de rascunho, nunca de fonte.
 
 **Proibido:** copiar texto ou fotografias das marcas (o site é público), e completar dados «de memória».
 
@@ -36,16 +36,16 @@ Cada bloco guarda a fonte: `url`, `consultadaEm` (AAAA-MM-DD) e `tipo`. A ficha 
 
 Lista fixa (`familias.json`): Cítrica, Aromática, Aquática, Verde, Floral, Frutada, Chipre, Amadeirada, Âmbar (oriental), Gourmand, Couro. Cada perfume tem **uma** família principal; as nuances vêm das notas.
 
-**Quando a marca diz a família**, usa-se a correspondente e a fonte é a página da marca (`marca_oficial`). Conta tanto um campo «família olfativa» como uma descrição explícita do carácter do perfume na página (ex.: «notes hespéridées et poivrées», «the fresh aquatic character»). Nas designações compostas, conta o elemento principal: em inglês é a última palavra («amber aromatic» → Aromática; «ambery aromatic woody» → Amadeirada); em francês e italiano é a primeira («ambré boisé» → Âmbar; «legnosa, orientale e fresca» → Amadeirada); numa lista de adjetivos («hespéridées et vanillées») conta o primeiro.
+**Quando a marca diz a família**, usa-se a correspondente e a fonte é a página da marca (`marca_oficial`). Conta tanto um campo «família olfativa» como uma descrição explícita do carácter do perfume na página (ex.: «notes hespéridées et poivrées», «the fresh aquatic character»). Nas designações compostas, conta o elemento principal: em inglês é a última palavra («amber aromatic» → Aromática; «ambery aromatic woody» → Amadeirada); em francês e italiano é a primeira («ambré boisé» → Âmbar; «legnosa, orientale e fresca» → Amadeirada); numa lista de adjetivos («hespéridées et vanillées») conta o primeiro. Em espanhol, como em francês, conta a primeira («chipre frutal» → Chipre). Se a página tiver um campo de família, esse campo prevalece sobre frases soltas da descrição. «Fresh» ou «frais» sozinhos não são família da lista: nesse caso aplica-se a classificação própria.
 
 | A marca diz | Família |
 |---|---|
-| «boisé aromatique», «aromatic woody», «amadeirado aromático», «woody» | Amadeirada |
+| «boisé aromatique», «aromatic woody», «amadeirado aromático», «woody», «floral woody», «amber woody», «note legnose e fruttate» | Amadeirada |
 | «fougère», «aromatic fougère», «aromático» | Aromática |
-| «floral», «floral fruité», «white floral», «floral boisé» | Floral |
-| «oriental», «ambré», «amber», «floral oriental», «oriental épicé» | Âmbar |
-| «gourmand», «oriental gourmand», «floral gourmand» | Gourmand |
-| «chypre», «chypre floral» | Chipre |
+| «floral», «floral fruité», «white floral», «floral boisé», «ambery floral», «floral-aldeído», «floral lavande» | Floral |
+| «oriental», «ambré», «amber», «floral oriental», «oriental épicé», «floral amber», «fragrância ambarada» | Âmbar |
+| «gourmand», «oriental gourmand», «floral gourmand», «iris gourmand» | Gourmand |
+| «chypre», «chypre floral», «chipre frutal» | Chipre |
 | «hespéridé», «agrumes», «citrus», «cítrico», «eau de cologne» | Cítrica |
 | «aquatic», «marine», «aquático» | Aquática |
 | «fruity», «frutado» | Frutada |
@@ -56,7 +56,7 @@ Lista fixa (`familias.json`): Cítrica, Aromática, Aquática, Verde, Floral, Fr
 
 1. Juntar as notas oficiais por categoria (`acordes.json`).
 2. A família é a da categoria com mais peso no **coração e fundo** (ou nas notas principais, se não houver pirâmide). As notas de saída só decidem se forem quase todas da mesma categoria (perfumes cítricos ou aquáticos).
-3. Correspondência das categorias: cítricos → Cítrica; aromáticos → Aromática; aquáticos → Aquática; verdes → Verde; florais → Floral; frutados → Frutada; musgo de carvalho com citrinos e patchouli → Chipre; amadeirados e terrosos → Amadeirada; ambarados, resinosos e especiados quentes → Âmbar; gourmand → Gourmand; couro e fumados → Couro.
+3. Correspondência das categorias: cítricos → Cítrica; aromáticos → Aromática; aquáticos → Aquática; verdes → Verde; florais → Floral; frutados → Frutada; musgo de carvalho com citrinos e patchouli → Chipre; amadeirados e terrosos → Amadeirada; ambarados, resinosos e especiados quentes → Âmbar; gourmand → Gourmand; couro e fumados → Couro. Os almiscarados e os aldeídicos não decidem família.
 4. Em caso de empate, decide a nota de fundo mais marcada e regista-se a escolha na mensagem do commit.
 
 A classificação própria só se aceita na família: o contrato recusa-a em qualquer outro campo.
@@ -77,6 +77,7 @@ Duas a três frases nossas sobre o perfil olfativo, a partir das notas oficiais.
 - Marca: `dior`; linha: `sauvage`; perfume: `dior-sauvage-edt`; tamanho: `dior-sauvage-edt-100`, `dior-sauvage-edt-recarga-300`.
 - Concentrações diferentes da mesma linha são perfumes diferentes (`dior-sauvage-edt`, `dior-sauvage-edp`).
 - Só minúsculas, algarismos e hífenes.
+- Formato do tamanho: `recarregavel` só quando a página diz que aquele frasco é recarregável; `recarga` para a recarga; nos outros casos `normal`. Coffrets, produtos de corpo e tamanhos que só aparecem em texto solto (sem estarem à venda na página) não entram.
 
 ## Exemplo de ficheiro de perfume
 

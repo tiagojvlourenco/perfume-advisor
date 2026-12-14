@@ -1,0 +1,54 @@
+{
+  "id": "chanel-n5-edp",
+  "marcaId": "chanel",
+  "linhaId": "n5",
+  "nome": "N°5",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Floral de rosa e jasmim marcado pelos aldeídos, com notas cítricas e baunilha.",
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/125530/n5-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/125530/n5-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "rosa",
+      "jasmim",
+      "notas-citricas",
+      "aldeidos",
+      "baunilha"
+    ],
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/125530/n5-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "chanel-n5-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.chanel.com/pt/perfumes/p/125530/n5-eau-de-parfum-vaporizador/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

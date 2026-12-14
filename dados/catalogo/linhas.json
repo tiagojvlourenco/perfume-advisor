@@ -10,9 +10,24 @@
     "nome": "Acqua di Giò"
   },
   {
+    "id": "alien",
+    "marcaId": "mugler",
+    "nome": "Alien"
+  },
+  {
     "id": "bad-boy",
     "marcaId": "carolina-herrera",
     "nome": "Bad Boy"
+  },
+  {
+    "id": "be-delicious",
+    "marcaId": "dkny",
+    "nome": "Be Delicious"
+  },
+  {
+    "id": "black-opium",
+    "marcaId": "ysl",
+    "nome": "Black Opium"
   },
   {
     "id": "bleu-de-chanel",
@@ -30,6 +45,11 @@
     "nome": "Bottled"
   },
   {
+    "id": "coco-mademoiselle",
+    "marcaId": "chanel",
+    "nome": "Coco Mademoiselle"
+  },
+  {
     "id": "cool-water",
     "marcaId": "davidoff",
     "nome": "Cool Water"
@@ -38,6 +58,11 @@
     "id": "dylan-blue",
     "marcaId": "versace",
     "nome": "Dylan Blue"
+  },
+  {
+    "id": "eau-de-rochas",
+    "marcaId": "rochas",
+    "nome": "Eau de Rochas"
   },
   {
     "id": "eros",
@@ -50,9 +75,34 @@
     "nome": "Eternity"
   },
   {
+    "id": "flowerbomb",
+    "marcaId": "viktor-rolf",
+    "nome": "Flowerbomb"
+  },
+  {
+    "id": "good-girl",
+    "marcaId": "carolina-herrera",
+    "nome": "Good Girl"
+  },
+  {
+    "id": "idole",
+    "marcaId": "lancome",
+    "nome": "Idôle"
+  },
+  {
+    "id": "infusion-d-iris",
+    "marcaId": "prada",
+    "nome": "Infusion d'Iris"
+  },
+  {
     "id": "invictus",
     "marcaId": "rabanne",
     "nome": "Invictus"
+  },
+  {
+    "id": "jadore",
+    "marcaId": "dior",
+    "nome": "J'adore"
   },
   {
     "id": "l-homme-prada",
@@ -60,9 +110,44 @@
     "nome": "L'Homme Prada"
   },
   {
+    "id": "la-vie-est-belle",
+    "marcaId": "lancome",
+    "nome": "La Vie Est Belle"
+  },
+  {
     "id": "le-male",
     "marcaId": "jean-paul-gaultier",
     "nome": "Le Male"
+  },
+  {
+    "id": "libre",
+    "marcaId": "ysl",
+    "nome": "Libre"
+  },
+  {
+    "id": "light-blue",
+    "marcaId": "dolce-gabbana",
+    "nome": "Light Blue"
+  },
+  {
+    "id": "miss-dior",
+    "marcaId": "dior",
+    "nome": "Miss Dior"
+  },
+  {
+    "id": "my-way",
+    "marcaId": "armani",
+    "nome": "My Way"
+  },
+  {
+    "id": "n5",
+    "marcaId": "chanel",
+    "nome": "N°5"
+  },
+  {
+    "id": "olympea",
+    "marcaId": "rabanne",
+    "nome": "Olympéa"
   },
   {
     "id": "sauvage",
@@ -70,9 +155,19 @@
     "nome": "Sauvage"
   },
   {
+    "id": "si",
+    "marcaId": "armani",
+    "nome": "Sì"
+  },
+  {
     "id": "stronger-with-you",
     "marcaId": "armani",
     "nome": "Stronger With You"
+  },
+  {
+    "id": "the-one",
+    "marcaId": "dolce-gabbana",
+    "nome": "The One"
   },
   {
     "id": "tous-man",
@@ -83,5 +178,10 @@
     "id": "y",
     "marcaId": "ysl",
     "nome": "Y"
+  },
+  {
+    "id": "yes-i-am",
+    "marcaId": "cacharel",
+    "nome": "Yes I Am"
   }
 ]

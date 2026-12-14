@@ -1,0 +1,64 @@
+{
+  "id": "dolce-gabbana-light-blue-edt",
+  "marcaId": "dolce-gabbana",
+  "linhaId": "light-blue",
+  "nome": "Light Blue",
+  "concentracao": "eau_de_toilette",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com limão da Sicília, tem um coração frutado de maçã Granny Smith e assenta em cedro.",
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/it-it/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/it-it/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Olivier Cresp"
+    ],
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/it-it/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "limao"
+    ],
+    "coracao": [
+      "maca"
+    ],
+    "fundo": [
+      "cedro"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.dolcegabbana.com/it-it/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "dolce-gabbana-light-blue-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.douglas.pt/b/dolce-gabbana/light-blue/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cacharel-yes-i-am-edp",
+  "marcaId": "cacharel",
+  "linhaId": "yes-i-am",
+  "nome": "Yes I Am",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com framboesa e passa a um coração de jasmim, gardénia, gengibre e âmbar. O fundo junta sândalo e cardamomo.",
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/cacharel-yes-i-am-eau-de-parfum-111765.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "retalhista"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/cacharel-yes-i-am-eau-de-parfum-111765.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "retalhista"
+    }
+  },
+  "notas": {
+    "saida": [
+      "framboesa"
+    ],
+    "coracao": [
+      "ambar",
+      "jasmim",
+      "gengibre",
+      "gardenia"
+    ],
+    "fundo": [
+      "sandalo",
+      "cardamomo"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/cacharel-yes-i-am-eau-de-parfum-111765.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "retalhista"
+    }
+  },
+  "variantes": [
+    {
+      "id": "cacharel-yes-i-am-edp-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://pt.primor.eu/pt_pt/cacharel-yes-i-am-eau-de-parfum-111765.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

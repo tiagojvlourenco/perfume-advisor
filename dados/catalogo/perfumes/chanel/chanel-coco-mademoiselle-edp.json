@@ -1,0 +1,56 @@
+{
+  "id": "chanel-coco-mademoiselle-edp",
+  "marcaId": "chanel",
+  "linhaId": "coco-mademoiselle",
+  "nome": "Coco Mademoiselle",
+  "concentracao": "eau_de_parfum",
+  "genero": "feminino",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com laranja, tem um coração de jasmim e rosa e um fundo de patchouli e vetiver.",
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/116520/coco-mademoiselle-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/116520/coco-mademoiselle-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "laranja"
+    ],
+    "coracao": [
+      "jasmim",
+      "rosa"
+    ],
+    "fundo": [
+      "patchouli",
+      "vetiver"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.chanel.com/pt/perfumes/p/116520/coco-mademoiselle-eau-de-parfum-vaporizador/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "chanel-coco-mademoiselle-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.chanel.com/pt/perfumes/p/116520/coco-mademoiselle-eau-de-parfum-vaporizador/",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}
