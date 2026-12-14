@@ -9,7 +9,7 @@ export interface EstadoExplorar {
   ordem: Ordem
 }
 
-const ordemPorOmissao = (termo: string): Ordem => (termo.trim() ? 'relevancia' : 'nome')
+export const ordemPorOmissao = (termo: string): Ordem => (termo.trim() ? 'relevancia' : 'nome')
 
 function valoresValidos(c: CatalogoPublicado): Record<Faceta, Set<string>> {
   return {

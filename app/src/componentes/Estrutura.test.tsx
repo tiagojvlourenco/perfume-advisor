@@ -80,7 +80,7 @@ describe('Estrutura', () => {
   it('mostra o estado vazio honesto de cada secção', async () => {
     const casos: Array<[string, string]> = [
       ['/', 'Ainda não há perfumes no catálogo.'],
-      ['/explorar', 'A pesquisa e os filtros chegam com o catálogo.'],
+      ['/explorar', 'Ainda não há perfumes no catálogo.'],
       ['/comparar', 'A comparação de preços chega com as primeiras lojas.'],
       ['/favoritos', 'Ainda não tens favoritos.'],
     ]

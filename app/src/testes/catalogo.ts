@@ -16,3 +16,5 @@ export function catalogoVazio(): CatalogoPublicado {
 export function catalogoComUmPerfume(): CatalogoPublicado {
   return construirCatalogo(dadosExemplo(), GERADO)
 }
+
+export { catalogoExemplo } from '@core/catalogo/testes/exemplo'
