@@ -1,0 +1,90 @@
+{
+  "id": "maison-margiela-replica-by-the-fireplace-edt",
+  "marcaId": "maison-margiela",
+  "linhaId": "replica-by-the-fireplace",
+  "nome": "Replica By the Fireplace",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Uma lareira em pleno inverno: um acorde de castanhas assadas, o calor do cashmeran e um acorde de baunilha.",
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "anoLancamento": {
+    "valor": 2015,
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "castanha",
+      "cashmeran",
+      "baunilha"
+    ],
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "maison-margiela-replica-by-the-fireplace-edt-10",
+      "volumeMl": 10,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-margiela-replica-by-the-fireplace-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-margiela-replica-by-the-fireplace-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-margiela-replica-by-the-fireplace-edt-recarga-100",
+      "volumeMl": 100,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-by-the-fireplace/MM005.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

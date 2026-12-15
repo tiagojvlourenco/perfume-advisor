@@ -1,0 +1,52 @@
+{
+  "id": "diptyque-tam-dao-edp",
+  "marcaId": "diptyque",
+  "linhaId": "tam-dao",
+  "nome": "Tam Dao",
+  "concentracao": "eau_de_parfum",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Sândalo cremoso, realçado por especiarias e refrescado por cipreste e murta.",
+    "fonte": {
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "sandalo",
+      "cipreste",
+      "murta"
+    ],
+    "fonte": {
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "diptyque-tam-dao-edp-75",
+      "volumeMl": 75,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

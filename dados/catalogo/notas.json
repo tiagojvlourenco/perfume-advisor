@@ -29,6 +29,31 @@
     ]
   },
   {
+    "id": "acorde-ozonico",
+    "nome": "acorde ozónico",
+    "acordeId": "aquatico",
+    "sinonimos": [
+      "ozonic accord",
+      "accord ozonique"
+    ]
+  },
+  {
+    "id": "agulhas-de-pinheiro",
+    "nome": "agulhas de pinheiro",
+    "acordeId": "aromatico",
+    "sinonimos": [
+      "pine needle",
+      "pine needles",
+      "aiguilles de pin"
+    ]
+  },
+  {
+    "id": "akigalawood",
+    "nome": "Akigalawood",
+    "acordeId": "amadeirado",
+    "sinonimos": []
+  },
+  {
     "id": "aldeidos",
     "nome": "aldeídos",
     "acordeId": "aldeidico",
@@ -87,6 +112,16 @@
     "sinonimos": []
   },
   {
+    "id": "ambreta",
+    "nome": "sementes de ambreta",
+    "acordeId": "almiscarado",
+    "sinonimos": [
+      "ambrette",
+      "ambrette seeds",
+      "graines d'ambrette"
+    ]
+  },
+  {
     "id": "ambroxan",
     "nome": "ambroxan",
     "acordeId": "ambarado",
@@ -102,6 +137,15 @@
       "bitter almond",
       "almendra",
       "mandorla"
+    ]
+  },
+  {
+    "id": "ananas",
+    "nome": "ananás",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "abacaxi",
+      "pineapple"
     ]
   },
   {
@@ -132,7 +176,8 @@
     "sinonimos": [
       "benjoin",
       "benzoin",
-      "benjuí"
+      "benjuí",
+      "benzoína"
     ]
   },
   {
@@ -212,6 +257,24 @@
     ]
   },
   {
+    "id": "cha",
+    "nome": "chá",
+    "acordeId": "verde",
+    "sinonimos": [
+      "tea",
+      "thé"
+    ]
+  },
+  {
+    "id": "cipreste",
+    "nome": "cipreste",
+    "acordeId": "amadeirado",
+    "sinonimos": [
+      "cypress",
+      "cyprès"
+    ]
+  },
+  {
     "id": "coentro",
     "nome": "coentro",
     "acordeId": "especiado",
@@ -229,6 +292,32 @@
     ]
   },
   {
+    "id": "erva-verde",
+    "nome": "erva verde",
+    "acordeId": "verde",
+    "sinonimos": [
+      "green grass",
+      "grass"
+    ]
+  },
+  {
+    "id": "especiarias",
+    "nome": "especiarias",
+    "acordeId": "especiado",
+    "sinonimos": [
+      "spices",
+      "épices"
+    ]
+  },
+  {
+    "id": "etil-maltol",
+    "nome": "etil-maltol",
+    "acordeId": "gourmand",
+    "sinonimos": [
+      "ethyl maltol"
+    ]
+  },
+  {
     "id": "fava-tonka",
     "nome": "fava-tonka",
     "acordeId": "gourmand",
@@ -236,7 +325,8 @@
       "fève tonka",
       "tonka bean",
       "fava tonka",
-      "tonka"
+      "tonka",
+      "cumaru"
     ]
   },
   {
@@ -297,6 +387,14 @@
     "sinonimos": [
       "freesia",
       "fresia"
+    ]
+  },
+  {
+    "id": "galbano",
+    "nome": "gálbano",
+    "acordeId": "verde",
+    "sinonimos": [
+      "galbanum"
     ]
   },
   {
@@ -376,6 +474,12 @@
     "sinonimos": [
       "iris"
     ]
+  },
+  {
+    "id": "iso-e-super",
+    "nome": "Iso E Super",
+    "acordeId": "amadeirado",
+    "sinonimos": []
   },
   {
     "id": "jasmim",
@@ -459,6 +563,14 @@
     ]
   },
   {
+    "id": "lotus",
+    "nome": "lótus",
+    "acordeId": "floral",
+    "sinonimos": [
+      "lotus"
+    ]
+  },
+  {
     "id": "maca",
     "nome": "maçã",
     "acordeId": "frutado",
@@ -466,6 +578,15 @@
       "pomme",
       "apple",
       "mela"
+    ]
+  },
+  {
+    "id": "madeira-de-figueira",
+    "nome": "madeira de figueira",
+    "acordeId": "amadeirado",
+    "sinonimos": [
+      "fig tree wood",
+      "bois de figuier"
     ]
   },
   {
@@ -509,6 +630,22 @@
     ]
   },
   {
+    "id": "mahonia",
+    "nome": "mahonia",
+    "acordeId": "floral",
+    "sinonimos": [
+      "mahonial"
+    ]
+  },
+  {
+    "id": "manga-verde",
+    "nome": "manga verde",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "green mango"
+    ]
+  },
+  {
     "id": "manjericao",
     "nome": "manjericão",
     "acordeId": "aromatico",
@@ -519,12 +656,30 @@
     ]
   },
   {
+    "id": "menta",
+    "nome": "menta",
+    "acordeId": "aromatico",
+    "sinonimos": [
+      "mint",
+      "hortelã"
+    ]
+  },
+  {
     "id": "mirra",
     "nome": "mirra",
     "acordeId": "resinoso",
     "sinonimos": [
       "myrrhe",
       "myrrh"
+    ]
+  },
+  {
+    "id": "murta",
+    "nome": "murta",
+    "acordeId": "aromatico",
+    "sinonimos": [
+      "myrtle",
+      "myrte"
     ]
   },
   {
@@ -607,12 +762,39 @@
     ]
   },
   {
+    "id": "opoponax",
+    "nome": "opopónaco",
+    "acordeId": "resinoso",
+    "sinonimos": [
+      "opoponax",
+      "opopanax"
+    ]
+  },
+  {
     "id": "orquidea",
     "nome": "orquídea",
     "acordeId": "floral",
     "sinonimos": [
       "orchidée",
       "orchid"
+    ]
+  },
+  {
+    "id": "oud",
+    "nome": "oud",
+    "acordeId": "amadeirado",
+    "sinonimos": [
+      "agarwood",
+      "bois de oud"
+    ]
+  },
+  {
+    "id": "papaia",
+    "nome": "papaia",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "mamão",
+      "papaya"
     ]
   },
   {
@@ -662,6 +844,16 @@
     ]
   },
   {
+    "id": "pera",
+    "nome": "pera",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "pear",
+      "williams pear",
+      "poire"
+    ]
+  },
+  {
     "id": "pessego",
     "nome": "pêssego",
     "acordeId": "frutado",
@@ -671,6 +863,15 @@
       "white peach",
       "melocotón",
       "pesca"
+    ]
+  },
+  {
+    "id": "pimenta",
+    "nome": "pimenta",
+    "acordeId": "especiado",
+    "sinonimos": [
+      "pepper",
+      "poivre"
     ]
   },
   {
@@ -712,11 +913,38 @@
     ]
   },
   {
+    "id": "praline",
+    "nome": "praliné",
+    "acordeId": "gourmand",
+    "sinonimos": [
+      "praline"
+    ]
+  },
+  {
     "id": "rosa",
     "nome": "rosa",
     "acordeId": "floral",
     "sinonimos": [
       "rose"
+    ]
+  },
+  {
+    "id": "rum",
+    "nome": "acorde de rum",
+    "acordeId": "gourmand",
+    "sinonimos": [
+      "rum",
+      "rum accord",
+      "rhum"
+    ]
+  },
+  {
+    "id": "sal-marinho",
+    "nome": "sal marinho",
+    "acordeId": "aquatico",
+    "sinonimos": [
+      "sea salt",
+      "sel marin"
     ]
   },
   {
@@ -758,6 +986,43 @@
       "bois de santal",
       "sandalwood",
       "sandalo"
+    ]
+  },
+  {
+    "id": "seiva-de-figueira",
+    "nome": "seiva de figueira",
+    "acordeId": "verde",
+    "sinonimos": [
+      "fig tree sap",
+      "sève de figuier"
+    ]
+  },
+  {
+    "id": "sicomoro",
+    "nome": "sicómoro",
+    "acordeId": "amadeirado",
+    "sinonimos": [
+      "sycamore",
+      "sycamore wood"
+    ]
+  },
+  {
+    "id": "tabaco",
+    "nome": "folha de tabaco",
+    "acordeId": "couro",
+    "sinonimos": [
+      "tobacco",
+      "tobacco leaf",
+      "tabac"
+    ]
+  },
+  {
+    "id": "tamaras",
+    "nome": "tâmaras",
+    "acordeId": "frutado",
+    "sinonimos": [
+      "dates",
+      "dattes"
     ]
   },
   {

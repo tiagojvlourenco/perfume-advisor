@@ -1,0 +1,67 @@
+{
+  "id": "calvin-klein-ck-one-edt",
+  "marcaId": "calvin-klein",
+  "linhaId": "ck-one",
+  "nome": "CK One",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Cítrico e verde: tangerina, limão, bergamota, cardamomo, ananás e papaia à saída; jasmim, lírio-do-vale, violeta, noz-moscada e rosa no coração; cedro, almíscar, âmbar e sândalo no fundo.",
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-one-colonia-unisex-111565.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "familia": {
+    "id": "citrica",
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-one-colonia-unisex-111565.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "notas": {
+    "saida": [
+      "tangerina",
+      "limao",
+      "bergamota",
+      "cardamomo",
+      "ananas",
+      "notas-verdes",
+      "papaia"
+    ],
+    "coracao": [
+      "jasmim",
+      "lirio-do-vale",
+      "violeta",
+      "noz-moscada",
+      "rosa"
+    ],
+    "fundo": [
+      "cedro",
+      "almiscar",
+      "ambar",
+      "sandalo"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-one-colonia-unisex-111565.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "variantes": [
+    {
+      "id": "calvin-klein-ck-one-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-one-colonia-unisex-111565.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

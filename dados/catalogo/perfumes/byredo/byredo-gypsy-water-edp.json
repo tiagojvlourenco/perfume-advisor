@@ -1,0 +1,81 @@
+{
+  "id": "byredo-gypsy-water-edp",
+  "marcaId": "byredo",
+  "linhaId": "gypsy-water",
+  "nome": "Gypsy Water",
+  "concentracao": "eau_de_parfum",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com bergamota, bagas de zimbro, limão e pimenta. O coração junta incenso, íris e agulhas de pinheiro, e o fundo âmbar, sândalo e baunilha.",
+    "fonte": {
+      "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "bergamota",
+      "bagas-de-zimbro",
+      "limao",
+      "pimenta"
+    ],
+    "coracao": [
+      "incenso",
+      "iris",
+      "agulhas-de-pinheiro"
+    ],
+    "fundo": [
+      "ambar",
+      "sandalo",
+      "baunilha"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "byredo-gypsy-water-edp-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "byredo-gypsy-water-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "byredo-gypsy-water-edp-250",
+      "volumeMl": 250,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.byredo.com/us_en/p/gypsy-water-eau-de-parfum",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

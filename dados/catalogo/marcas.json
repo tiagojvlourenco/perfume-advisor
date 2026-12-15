@@ -1,5 +1,10 @@
 [
   {
+    "id": "acqua-di-parma",
+    "nome": "Acqua di Parma",
+    "site": "https://www.acquadiparma.com"
+  },
+  {
     "id": "armani",
     "nome": "Armani",
     "site": "https://www.armanibeauty.fr"
@@ -8,6 +13,11 @@
     "id": "boss",
     "nome": "BOSS",
     "site": "https://www.hugoboss.com"
+  },
+  {
+    "id": "byredo",
+    "nome": "Byredo",
+    "site": "https://www.byredo.com"
   },
   {
     "id": "cacharel",
@@ -30,6 +40,11 @@
     "site": "https://www.chanel.com/pt/"
   },
   {
+    "id": "creed",
+    "nome": "Creed",
+    "site": "https://creedboutique.com"
+  },
+  {
     "id": "davidoff",
     "nome": "Davidoff",
     "site": "https://www.zinodavidoff.com"
@@ -38,6 +53,11 @@
     "id": "dior",
     "nome": "Dior",
     "site": "https://www.dior.com"
+  },
+  {
+    "id": "diptyque",
+    "nome": "Diptyque",
+    "site": "https://us.diptyqueparis.com"
   },
   {
     "id": "dkny",
@@ -50,14 +70,43 @@
     "site": "https://www.dolcegabbana.com"
   },
   {
+    "id": "escentric-molecules",
+    "nome": "Escentric Molecules",
+    "site": "https://www.escentric.com"
+  },
+  {
+    "id": "hermes",
+    "nome": "Hermès",
+    "site": "https://www.hermes.com"
+  },
+  {
     "id": "jean-paul-gaultier",
     "nome": "Jean Paul Gaultier",
     "site": "https://www.jeanpaulgaultier.com"
   },
   {
+    "id": "jo-malone",
+    "nome": "Jo Malone London",
+    "site": "https://www.jomalone.com"
+  },
+  {
     "id": "lancome",
     "nome": "Lancôme",
     "site": "https://www.lancome.fr"
+  },
+  {
+    "id": "lattafa",
+    "nome": "Lattafa"
+  },
+  {
+    "id": "maison-francis-kurkdjian",
+    "nome": "Maison Francis Kurkdjian",
+    "site": "https://www.franciskurkdjian.com"
+  },
+  {
+    "id": "maison-margiela",
+    "nome": "Maison Margiela",
+    "site": "https://www.maisonmargiela-fragrances.com"
   },
   {
     "id": "mugler",
@@ -78,6 +127,11 @@
     "id": "rochas",
     "nome": "Rochas",
     "site": "https://www.rochas.com"
+  },
+  {
+    "id": "tom-ford",
+    "nome": "Tom Ford",
+    "site": "https://www.tomfordbeauty.com"
   },
   {
     "id": "tous",

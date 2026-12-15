@@ -1,0 +1,84 @@
+{
+  "id": "jo-malone-wood-sage-sea-salt-edc",
+  "marcaId": "jo-malone",
+  "linhaId": "wood-sage-sea-salt",
+  "nome": "Wood Sage & Sea Salt",
+  "concentracao": "eau_de_cologne",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "A costa britânica, com o ar salgado e o cheiro mineral das falésias: sementes de ambreta à saída, sal marinho no coração e salva, amadeirada e terrosa, no fundo.",
+    "fonte": {
+      "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "aromatica",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [
+      "ambreta"
+    ],
+    "coracao": [
+      "sal-marinho"
+    ],
+    "fundo": [
+      "salva"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "jo-malone-wood-sage-sea-salt-edc-9",
+      "volumeMl": 9,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jo-malone-wood-sage-sea-salt-edc-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jo-malone-wood-sage-sea-salt-edc-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jo-malone-wood-sage-sea-salt-edc-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

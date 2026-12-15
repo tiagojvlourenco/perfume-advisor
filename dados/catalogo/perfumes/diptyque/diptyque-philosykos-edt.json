@@ -1,0 +1,63 @@
+{
+  "id": "diptyque-philosykos-edt",
+  "marcaId": "diptyque",
+  "linhaId": "philosykos",
+  "nome": "Philosykos",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Uma homenagem à figueira inteira: a frescura das folhas, a seiva e a densidade da madeira, com pimenta-preta.",
+    "fonte": {
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-philosykos-philo100v2",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "verde",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "folha-de-figueira",
+      "seiva-de-figueira",
+      "madeira-de-figueira",
+      "pimenta-preta"
+    ],
+    "fonte": {
+      "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-philosykos-philo100v2",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "diptyque-philosykos-edt-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-philosykos-philo100v2",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "diptyque-philosykos-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://us.diptyqueparis.com/en-us/products/eau-de-toilette-philosykos-philo100v2",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "hermes-un-jardin-sur-le-nil-edt",
+  "marcaId": "hermes",
+  "linhaId": "un-jardin-sur-le-nil",
+  "nome": "Un Jardin sur le Nil",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Um passeio pelos jardins das ilhas do Nilo, em Assuão: manga verde acidulada, lótus delicado e madeira de sicómoro.",
+    "fonte": {
+      "url": "https://www.hermes.com/us/en/product/un-jardin-sur-le-nil-eau-de-toilette-V20396/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "verde",
+    "fonte": {
+      "url": "https://www.hermes.com/us/en/product/un-jardin-sur-le-nil-eau-de-toilette-V20396/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "anoLancamento": {
+    "valor": 2005,
+    "fonte": {
+      "url": "https://www.hermes.com/us/en/product/un-jardin-sur-le-nil-eau-de-toilette-V20396/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Jean-Claude Ellena"
+    ],
+    "fonte": {
+      "url": "https://www.hermes.com/us/en/product/un-jardin-sur-le-nil-eau-de-toilette-V20396/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "manga-verde",
+      "lotus",
+      "sicomoro"
+    ],
+    "fonte": {
+      "url": "https://www.hermes.com/us/en/product/un-jardin-sur-le-nil-eau-de-toilette-V20396/",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "hermes-un-jardin-sur-le-nil-edt-recarregavel-30",
+      "volumeMl": 30,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.notino.pt/hermes/un-jardin-sur-le-nil-eau-de-toilette-unissexo/p-80857/",
+        "consultadaEm": "2026-12-15",
+        "tipo": "retalhista"
+      }
+    },
+    {
+      "id": "hermes-un-jardin-sur-le-nil-edt-recarregavel-50",
+      "volumeMl": 50,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.notino.pt/hermes/un-jardin-sur-le-nil-eau-de-toilette-unissexo/p-80857/",
+        "consultadaEm": "2026-12-15",
+        "tipo": "retalhista"
+      }
+    },
+    {
+      "id": "hermes-un-jardin-sur-le-nil-edt-recarregavel-100",
+      "volumeMl": 100,
+      "formato": "recarregavel",
+      "fonte": {
+        "url": "https://www.notino.pt/hermes/un-jardin-sur-le-nil-eau-de-toilette-unissexo/p-80857/",
+        "consultadaEm": "2026-12-15",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

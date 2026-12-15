@@ -20,7 +20,7 @@ Requer Node 22 ou mais recente.
 
 ## Dados
 
-`dados/` é a fonte de verdade do catálogo, das lojas e dos preços. Nesta fase todos os ficheiros estão vazios: o catálogo começa na Fase 2.
+`dados/` é a fonte de verdade do catálogo, das lojas e dos preços. O catálogo tem 55 perfumes verificados (Fase 2); as lojas e os preços chegam na Fase 3. As regras do catálogo (fontes aceites, famílias, como acrescentar ou corrigir um perfume) estão em [`docs/CATALOGO.md`](CATALOGO.md).
 
 Regras que a validação garante:
 

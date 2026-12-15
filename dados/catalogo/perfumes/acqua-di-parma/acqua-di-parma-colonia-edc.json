@@ -1,0 +1,99 @@
+{
+  "id": "acqua-di-parma-colonia-edc",
+  "marcaId": "acqua-di-parma",
+  "linhaId": "colonia",
+  "nome": "Colonia",
+  "concentracao": "eau_de_cologne",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com limão, laranja doce e bergamota da Calábria. O coração é aromático — lavanda, rosa, verbena e alecrim — e o fundo junta vetiver, sândalo e patchouli.",
+    "fonte": {
+      "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "citrica",
+    "fonte": {
+      "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "anoLancamento": {
+    "valor": 1916,
+    "fonte": {
+      "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "limao",
+      "laranja",
+      "bergamota"
+    ],
+    "coracao": [
+      "lavanda",
+      "rosa",
+      "verbena",
+      "alecrim"
+    ],
+    "fundo": [
+      "vetiver",
+      "sandalo",
+      "patchouli"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "acqua-di-parma-colonia-edc-12",
+      "volumeMl": 12,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "acqua-di-parma-colonia-edc-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "acqua-di-parma-colonia-edc-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "acqua-di-parma-colonia-edc-180",
+      "volumeMl": 180,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.acquadiparma.com/en/us/colonia/COLONIAEDCRP.html",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

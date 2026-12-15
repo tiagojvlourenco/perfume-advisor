@@ -1,0 +1,82 @@
+{
+  "id": "maison-margiela-replica-jazz-club-edt",
+  "marcaId": "maison-margiela",
+  "linhaId": "replica-jazz-club",
+  "nome": "Replica Jazz Club",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "O ambiente de um clube de jazz privado: folha de tabaco a lembrar charutos, um acorde de rum e baunilha.",
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "baunilha",
+      "rum",
+      "tabaco"
+    ],
+    "fonte": {
+      "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "maison-margiela-replica-jazz-club-edt-10",
+      "volumeMl": 10,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-margiela-replica-jazz-club-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-margiela-replica-jazz-club-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-margiela-replica-jazz-club-edt-recarga-100",
+      "volumeMl": 100,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-toilette/replica-jazz-club/MM008.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

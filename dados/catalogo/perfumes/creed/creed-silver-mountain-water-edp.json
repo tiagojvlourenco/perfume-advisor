@@ -1,0 +1,59 @@
+{
+  "id": "creed-silver-mountain-water-edp",
+  "marcaId": "creed",
+  "linhaId": "silver-mountain-water",
+  "nome": "Silver Mountain Water",
+  "concentracao": "eau_de_parfum",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Inspirado nos Alpes suíços: abre com bergamota, groselha-preta, gálbano e laranja; no coração, chá e um acorde ozónico; no fundo, almíscar e sândalo.",
+    "fonte": {
+      "url": "https://creedboutique.com/products/silver-mountain-water",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "citrica",
+    "fonte": {
+      "url": "https://creedboutique.com/products/silver-mountain-water",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [
+      "bergamota",
+      "groselha-preta",
+      "galbano",
+      "laranja"
+    ],
+    "coracao": [
+      "cha",
+      "acorde-ozonico"
+    ],
+    "fundo": [
+      "almiscar",
+      "sandalo"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://creedboutique.com/products/silver-mountain-water",
+      "consultadaEm": "2026-12-14",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "creed-silver-mountain-water-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://creedboutique.com/products/silver-mountain-water",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

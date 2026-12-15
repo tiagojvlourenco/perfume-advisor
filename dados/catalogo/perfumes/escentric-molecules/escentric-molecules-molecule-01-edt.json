@@ -1,0 +1,90 @@
+{
+  "id": "escentric-molecules-molecule-01-edt",
+  "marcaId": "escentric-molecules",
+  "linhaId": "molecule-01",
+  "nome": "Molecule 01",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Feito de uma só molécula, o Iso E Super: um amadeirado suave e aveludado que se funde com a pele e parece desaparecer e voltar.",
+    "fonte": {
+      "url": "https://www.escentric.com/products/molecule-01-100ml",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "amadeirada",
+    "fonte": {
+      "url": "https://www.escentric.com/products/molecule-01-100ml",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Geza Schoen"
+    ],
+    "fonte": {
+      "url": "https://www.escentric.com/products/molecule-01-100ml",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "iso-e-super"
+    ],
+    "fonte": {
+      "url": "https://www.escentric.com/products/molecule-01-100ml",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "escentric-molecules-molecule-01-edt-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.escentric.com/collections/molecule-01",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "escentric-molecules-molecule-01-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.escentric.com/collections/molecule-01",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "escentric-molecules-molecule-01-edt-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.escentric.com/collections/molecule-01",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "escentric-molecules-molecule-01-edt-recarga-30",
+      "volumeMl": 30,
+      "formato": "recarga",
+      "fonte": {
+        "url": "https://www.escentric.com/collections/molecule-01",
+        "consultadaEm": "2026-12-14",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

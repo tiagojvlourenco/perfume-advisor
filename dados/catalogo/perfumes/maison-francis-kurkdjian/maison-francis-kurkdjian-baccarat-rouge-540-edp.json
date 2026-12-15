@@ -1,0 +1,84 @@
+{
+  "id": "maison-francis-kurkdjian-baccarat-rouge-540-edp",
+  "marcaId": "maison-francis-kurkdjian",
+  "linhaId": "baccarat-rouge-540",
+  "nome": "Baccarat Rouge 540",
+  "concentracao": "eau_de_parfum",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Jasmim e açafrão à saída, um acorde de âmbar cinzento com madeiras secas e o etil-maltol, de faceta gourmand, num rasto longo e muito concentrado.",
+    "fonte": {
+      "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "floral",
+    "fonte": {
+      "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "perfumistas": {
+    "nomes": [
+      "Francis Kurkdjian"
+    ],
+    "fonte": {
+      "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "notas": {
+    "saida": [],
+    "coracao": [],
+    "fundo": [],
+    "semPiramide": [
+      "jasmim",
+      "acafrao",
+      "ambar-cinzento",
+      "madeiras",
+      "etil-maltol"
+    ],
+    "fonte": {
+      "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "maison-francis-kurkdjian-baccarat-rouge-540-edp-35",
+      "volumeMl": 35,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-francis-kurkdjian-baccarat-rouge-540-edp-70",
+      "volumeMl": 70,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "maison-francis-kurkdjian-baccarat-rouge-540-edp-200",
+      "volumeMl": 200,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.franciskurkdjian.com/fr-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "jo-malone-english-pear-freesia-edc",
+  "marcaId": "jo-malone",
+  "linhaId": "english-pear-freesia",
+  "nome": "English Pear & Freesia",
+  "concentracao": "eau_de_cologne",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Pera Williams madura e sumarenta à saída, frésias brancas no coração e um fundo de patchouli.",
+    "fonte": {
+      "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "familia": {
+    "id": "frutada",
+    "fonte": {
+      "url": "https://github.com/tiagojvlourenco/perfume-advisor/blob/main/docs/CATALOGO.md#fam%C3%ADlias-olfativas",
+      "consultadaEm": "2026-12-14",
+      "tipo": "classificacao_propria"
+    }
+  },
+  "notas": {
+    "saida": [
+      "pera"
+    ],
+    "coracao": [
+      "fresia"
+    ],
+    "fundo": [
+      "patchouli"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+      "consultadaEm": "2026-12-15",
+      "tipo": "marca_oficial"
+    }
+  },
+  "variantes": [
+    {
+      "id": "jo-malone-english-pear-freesia-edc-9",
+      "volumeMl": 9,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jo-malone-english-pear-freesia-edc-30",
+      "volumeMl": 30,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jo-malone-english-pear-freesia-edc-50",
+      "volumeMl": 50,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    },
+    {
+      "id": "jo-malone-english-pear-freesia-edc-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
+        "consultadaEm": "2026-12-15",
+        "tipo": "marca_oficial"
+      }
+    }
+  ]
+}

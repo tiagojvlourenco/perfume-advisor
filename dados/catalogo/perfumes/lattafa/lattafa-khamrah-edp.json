@@ -1,0 +1,64 @@
+{
+  "id": "lattafa-khamrah-edp",
+  "marcaId": "lattafa",
+  "linhaId": "khamrah",
+  "nome": "Khamrah",
+  "concentracao": "eau_de_parfum",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com canela, noz-moscada e bergamota. O coração junta praliné, tâmaras, tuberosa e mahonia, e o fundo baunilha, fava-tonka, mirra, benjoim, Akigalawood e âmbar.",
+    "fonte": {
+      "url": "https://www.notino.pt/lattafa/khamrah-eau-de-parfum-unissexo/",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "familia": {
+    "id": "ambar",
+    "fonte": {
+      "url": "https://www.notino.pt/lattafa/khamrah-eau-de-parfum-unissexo/",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "notas": {
+    "saida": [
+      "canela",
+      "noz-moscada",
+      "bergamota"
+    ],
+    "coracao": [
+      "praline",
+      "tamaras",
+      "tuberosa",
+      "mahonia"
+    ],
+    "fundo": [
+      "baunilha",
+      "fava-tonka",
+      "mirra",
+      "benjoim",
+      "akigalawood",
+      "ambar"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://www.notino.pt/lattafa/khamrah-eau-de-parfum-unissexo/",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "variantes": [
+    {
+      "id": "lattafa-khamrah-edp-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://pt.primor.eu/pt_pt/lattafa-khamrah-eau-de-parfum-unissexo-126179.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

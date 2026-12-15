@@ -1,0 +1,70 @@
+{
+  "id": "calvin-klein-ck-be-edt",
+  "marcaId": "calvin-klein",
+  "linhaId": "ck-be",
+  "nome": "CK Be",
+  "concentracao": "eau_de_toilette",
+  "genero": "unissexo",
+  "estado": "verificado",
+  "descricao": {
+    "texto": "Abre com tangerina, bergamota, menta, lavanda e zimbro. O coração é floral e especiado — jasmim, frésia, orquídea, magnólia, pêssego e lavanda — e o fundo junta almíscar, âmbar, sândalo, fava-tonka e opopónaco.",
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-be-eau-de-toilette-111568.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "familia": {
+    "id": "citrica",
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-be-eau-de-toilette-111568.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "notas": {
+    "saida": [
+      "tangerina",
+      "bergamota",
+      "menta",
+      "lavanda",
+      "bagas-de-zimbro",
+      "notas-verdes"
+    ],
+    "coracao": [
+      "jasmim",
+      "especiarias",
+      "lavanda",
+      "fresia",
+      "orquidea",
+      "pessego",
+      "magnolia",
+      "erva-verde"
+    ],
+    "fundo": [
+      "almiscar",
+      "ambar",
+      "sandalo",
+      "fava-tonka",
+      "opoponax"
+    ],
+    "semPiramide": [],
+    "fonte": {
+      "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-be-eau-de-toilette-111568.html",
+      "consultadaEm": "2026-12-15",
+      "tipo": "retalhista"
+    }
+  },
+  "variantes": [
+    {
+      "id": "calvin-klein-ck-be-edt-100",
+      "volumeMl": 100,
+      "formato": "normal",
+      "fonte": {
+        "url": "https://pt.primor.eu/pt_pt/calvin-klein-ck-be-eau-de-toilette-111568.html",
+        "consultadaEm": "2026-12-15",
+        "tipo": "retalhista"
+      }
+    }
+  ]
+}

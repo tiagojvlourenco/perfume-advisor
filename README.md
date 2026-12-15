@@ -16,6 +16,7 @@ Este repositório é público: contém só código e dados públicos por naturez
 - [Arquitetura](docs/ARQUITETURA.md): a arquitetura em vigor
 - [Fase 0](docs/FASE-0.md): investigação de fontes de dados, lojas, motores de recomendação, design e riscos
 - [Operação](docs/OPERACAO.md): comandos, dados, publicação automática, os dois passos manuais e instalação no iPhone
+- [Catálogo](docs/CATALOGO.md): fontes aceites para cada dado, famílias olfativas, como acrescentar ou corrigir um perfume e o que ficou por verificar
 
 ## Estado
 
@@ -25,7 +26,7 @@ Site: <https://tiagojvlourenco.github.io/perfume-advisor/> (disponível depois d
 |---|---|
 | 0. Investigação e arquitetura | Concluída |
 | 1. Fundação | Concluída: PWA instalável, navegação, tema claro e escuro, contrato de dados validado, funcionamento offline e publicação automática |
-| 2. Catálogo | A aguardar aprovação |
+| 2. Catálogo | Concluída: 55 perfumes verificados com fonte para cada dado, pesquisa tolerante a acentos e pequenos erros, filtros combináveis, ordenação e ficha de cada perfume |
 | 3. Preços | — |
 | 4. Inteligência | — |
 | 5. Personalização | — |
