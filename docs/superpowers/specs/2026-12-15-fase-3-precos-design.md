@@ -1,6 +1,6 @@
 # Fase 3 — Preços: desenho
 
-Data: 15/12/2026. Por aprovar. Abordagem escolhida pelo utilizador a 15/12: custo zero («Quero algo que seja gratuito»), mantendo a recolha no Cloudflare (opção B da arquitetura, escolhida a 13/12).
+Data: 15/12/2026. Aprovado pelo utilizador a 15/12/2026 («Sim aprovo»). Abordagem escolhida a 15/12: custo zero («Quero algo que seja gratuito»), mantendo a recolha no Cloudflare (opção B da arquitetura, escolhida a 13/12).
 
 ## 1. Intenção
 
