@@ -6,6 +6,8 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-12-16",
   "triggers": { "crons": ["* * * * *"] },
+  // Registos de cada execução no painel (Observability), 7 dias, incluídos no plano gratuito.
+  "observability": { "enabled": true },
   "d1_databases": [{ "binding": "BD", "database_name": "perfume-advisor", "database_id": "POR_PREENCHER" }],
   "vars": {
     "REPOSITORIO": "tiagojvlourenco/perfume-advisor",
