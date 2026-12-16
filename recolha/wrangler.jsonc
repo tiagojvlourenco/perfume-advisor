@@ -1,0 +1,16 @@
+{
+  // Serviço de recolha de preços: corre a cada minuto (plano gratuito do Cloudflare Workers).
+  // Segredos (nunca aqui): GITHUB_TOKEN e CHAVE_ATUALIZACAO, definidos no painel do Cloudflare.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "perfume-advisor-recolha",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-16",
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [{ "binding": "BD", "database_name": "perfume-advisor", "database_id": "POR_PREENCHER" }],
+  "vars": {
+    "REPOSITORIO": "tiagojvlourenco/perfume-advisor",
+    "ORIGEM_SITE": "https://tiagojvlourenco.github.io",
+    "CATALOGO_URL": "https://tiagojvlourenco.github.io/perfume-advisor/dados/catalogo.json",
+    "MODO": "sonda"
+  }
+}

@@ -13,7 +13,7 @@ export default defineConfig({
   },
   test: {
     root: '.',
-    include: ['core/**/*.test.ts', 'scripts/**/*.test.ts', 'app/src/**/*.test.{ts,tsx}'],
+    include: ['core/**/*.test.ts', 'scripts/**/*.test.ts', 'app/src/**/*.test.{ts,tsx}', 'recolha/src/**/*.test.ts'],
     environment: 'node',
     setupFiles: ['./app/src/testes/preparar.ts'],
   },
