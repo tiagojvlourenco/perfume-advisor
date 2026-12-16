@@ -5,6 +5,7 @@ import { criarVistas, type PerfumeVista } from '@core/catalogo/vista'
 import type { CatalogoPublicado, Fonte, Nota } from '@core/dados/esquemas'
 import { formatarData } from '@core/formatacao'
 import { CartaoPerfume } from '../componentes/CartaoPerfume'
+import { AvisoPrecosParados } from '../componentes/AvisoPrecosParados'
 import { Ecra } from '../componentes/Ecra'
 import { PrecosPerfume } from '../componentes/PrecosPerfume'
 import { useCatalogo } from '../dados/ContextoCatalogo'
@@ -93,6 +94,9 @@ function FichaPerfume({ vista, catalogo }: { vista: PerfumeVista; catalogo: Cata
     .filter(Boolean)
     .join(' · ')
   const perfumistas = perfume.perfumistas?.nomes ?? []
+  const agora = new Date()
+  const idsVariantes = new Set(perfume.variantes.map((v) => v.id))
+  const temOfertas = catalogo.ofertas.some((o) => idsVariantes.has(o.varianteId))
 
   return (
     <article>
@@ -162,7 +166,8 @@ function FichaPerfume({ vista, catalogo }: { vista: PerfumeVista; catalogo: Cata
           <p>{NAO_DISPONIVEL}</p>
         </Seccao>
         <Seccao id="ficha-precos" titulo="Preços">
-          <PrecosPerfume catalogo={catalogo} perfume={perfume} agora={new Date()} />
+          {temOfertas && <AvisoPrecosParados catalogo={catalogo} agora={agora} />}
+          <PrecosPerfume catalogo={catalogo} perfume={perfume} agora={agora} />
         </Seccao>
         <Seccao id="ficha-semelhantes" titulo="Perfumes semelhantes">
           <p>{NAO_DISPONIVEL}</p>

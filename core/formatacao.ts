@@ -45,3 +45,10 @@ export function formatarPreco(centimos: number): string {
 export function formatarPrecoMl(centimosPorMl: number): string {
   return `${euros(centimosPorMl)} €/ml`
 }
+
+/** «−17 %» ou «+5 %», arredondado à unidade; nada quando arredonda a zero. */
+export function formatarVariacao(percentagem: number): string | undefined {
+  const r = Math.round(percentagem)
+  if (r === 0) return undefined
+  return `${r < 0 ? '−' : '+'}${Math.abs(r)} %`
+}

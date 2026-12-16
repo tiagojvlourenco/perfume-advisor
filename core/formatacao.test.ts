@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatarData, formatarDataHora, formatarPreco, formatarPrecoMl } from './formatacao'
+import { formatarData, formatarDataHora, formatarPreco, formatarPrecoMl, formatarVariacao } from './formatacao'
 
 describe('formatarDataHora', () => {
   it('usa a hora de Lisboa no inverno (UTC+0)', () => {
@@ -28,5 +28,17 @@ describe('formatarPreco e formatarPrecoMl', () => {
   it('mostra o preço por ml com duas casas decimais', () => {
     expect(formatarPrecoMl(69.3)).toBe('0,69\u00a0€/ml')
     expect(formatarPrecoMl(161.5)).toBe('1,62\u00a0€/ml')
+  })
+})
+
+describe('formatarVariacao', () => {
+  it('arredonda à unidade, com o sinal menos tipográfico e espaço inquebrável antes do %', () => {
+    expect(formatarVariacao(-16.67)).toBe('−17 %')
+    expect(formatarVariacao(4.6)).toBe('+5 %')
+  })
+
+  it('não mostra variações que arredondam a zero', () => {
+    expect(formatarVariacao(-0.3)).toBeUndefined()
+    expect(formatarVariacao(0.4)).toBeUndefined()
   })
 })

@@ -140,7 +140,7 @@ function Linha({ linha }: { linha: LinhaPreco }) {
       </span>
       <div className="text-sm sm:order-2">
         <p className={esbatida ? '' : 'text-texto-suave'}>{textoDoEstado(linha)}</p>
-        {motivo && (linha.estado === 'erro' || linha.estado === 'nao_verificada') && <p className="text-xs">{motivo}</p>}
+        {motivo && (linha.estado === 'erro' || linha.estado === 'nao_verificada') && <p className="text-xs text-texto-suave">{motivo}</p>}
       </div>
       <a
         href={oferta.url}
