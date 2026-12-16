@@ -90,6 +90,12 @@ describe('pedirPagina', () => {
     })
   })
 
+  it('um robots.txt em texto simples que fala de captcha não é um desafio', async () => {
+    const texto = 'User-agent: *\nDisallow: /captcha\nDisallow: /access denied\n'
+    const { buscar } = buscarFalso([new Response(texto)])
+    expect(await pedirPagina('https://loja.exemplo/robots.txt', undefined, buscar)).toMatchObject({ tipo: 'pagina', texto })
+  })
+
   it('sem leitor, uma página de desafio também é um bloqueio', async () => {
     const { buscar } = buscarFalso([new Response('<html>Just a moment...</html>')])
     expect(await pedirPagina('https://loja.exemplo/robots.txt', undefined, buscar)).toEqual({ tipo: 'bloqueio' })

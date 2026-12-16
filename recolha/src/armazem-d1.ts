@@ -142,15 +142,15 @@ export function criarArmazemD1(bd: D1Database): ArmazemRecolha {
         .run()
     },
 
-    async paraPublicar(ano) {
+    async paraPublicar(episodiosDesde = '') {
       const controlo = await lerControlo()
       const [estadosR, episodiosR, todasLojas] = await Promise.all([
         bd
           .prepare('SELECT e.dados, o.loja_id FROM estados e JOIN ofertas o ON o.oferta_id = e.oferta_id ORDER BY e.oferta_id')
           .all<{ dados: string; loja_id: string }>(),
         bd
-          .prepare('SELECT dados FROM episodios WHERE desde >= ? AND desde < ? ORDER BY oferta_id, desde')
-          .bind(`${ano}-01-01T00:00:00.000Z`, `${ano + 1}-01-01T00:00:00.000Z`)
+          .prepare('SELECT dados FROM episodios WHERE desde >= ? ORDER BY oferta_id, desde')
+          .bind(episodiosDesde)
           .all<{ dados: string }>(),
         lojas(),
       ])
@@ -185,6 +185,29 @@ export function criarArmazemD1(bd: D1Database): ArmazemRecolha {
       if (!perfumeId) return guardarControlo({ pedidoManualEm: agora.toISOString() })
       const { pedidoManualPerfumeEm } = await lerControlo()
       await guardarControlo({ pedidoManualPerfumeEm: { ...pedidoManualPerfumeEm, [perfumeId]: agora.toISOString() } })
+    },
+
+    async precosPorMl(alvoIds) {
+      const { results } = await bd
+        .prepare(
+          `SELECT o.oferta_id, json_extract(o.alvo, '$.id') AS alvo_id, json_extract(o.alvo, '$.volumeMl') AS volume,
+                  json_extract(e.dados, '$.precoCentimos') AS preco
+           FROM ofertas o JOIN estados e ON e.oferta_id = o.oferta_id
+           WHERE json_extract(o.alvo, '$.id') IN (SELECT value FROM json_each(?))
+             AND json_extract(e.dados, '$.ultimaVerificacaoOkEm') IS NOT NULL
+             AND json_extract(e.dados, '$.precoCentimos') IS NOT NULL
+           ORDER BY o.oferta_id`,
+        )
+        .bind(JSON.stringify(alvoIds))
+        .all<{ oferta_id: string; alvo_id: string; volume: number; preco: number }>()
+      return results.map((r) => ({ ofertaId: r.oferta_id, alvoId: r.alvo_id, porMl: r.preco / r.volume }))
+    },
+
+    async contarOfertas(perfumeId) {
+      const r = perfumeId
+        ? await bd.prepare('SELECT COUNT(*) AS n FROM ofertas WHERE perfume_id = ?').bind(perfumeId).first<{ n: number }>()
+        : await bd.prepare('SELECT COUNT(*) AS n FROM ofertas').first<{ n: number }>()
+      return r?.n ?? 0
     },
 
     async substituirCandidatos(c) {

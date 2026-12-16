@@ -318,7 +318,7 @@ export const FICHEIROS = {
   resultadosDescoberta: 'descoberta/resultado.json',
 } as const
 export const PASTA_PERFUMES = 'catalogo/perfumes'
-/** Episódios de preço, um ficheiro `AAAA.jsonl` por ano. */
+/** Episódios de preço, um ficheiro `AAAA-MM.jsonl` por mês (pequeno, para caber no CPU do serviço). */
 export const PASTA_HISTORICO = 'precos/historico'
 /** Resumo de cada publicação automática, um ficheiro `AAAA-MM.jsonl` por mês. */
 export const PASTA_EXECUCOES = 'execucoes'

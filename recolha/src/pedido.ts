@@ -5,6 +5,7 @@ import type { LeitorLoja } from '../../core/precos/tipos'
 
 export const AGENTE = 'PerfumeAdvisor/1.0 (verificação diária de preços para uso pessoal)'
 const MAX_REDIRECIONAMENTOS = 3
+const pareceHtml = (texto: string) => /<(!doctype|html|head|body|script|title|div)\b/i.test(texto.slice(0, 4096))
 
 export type ResultadoPedido =
   | { tipo: 'pagina'; texto: string; bytes: number; completo: boolean }
@@ -45,8 +46,9 @@ export async function pedirPagina(
       }
       if (!r.body) return { tipo: 'pagina', texto: '', bytes: 0, completo: false }
       const lido = await lerCorpoAte(r.body, leitor ? (t, d) => leitor.completo(t, d) : () => false)
-      // Uma página de desafio sem os dados é um bloqueio; a palavra «captcha» numa página com os dados não é.
-      if (pareceDesafio(lido.texto) && !lido.completo) return { tipo: 'bloqueio' }
+      // Uma página de desafio (HTML) sem os dados é um bloqueio; a palavra «captcha» numa página com os
+      // dados, ou num robots.txt em texto simples, não é.
+      if (!lido.completo && pareceHtml(lido.texto) && pareceDesafio(lido.texto)) return { tipo: 'bloqueio' }
       return { tipo: 'pagina', texto: lido.texto, bytes: lido.bytes, completo: lido.completo }
     }
   } catch (e) {

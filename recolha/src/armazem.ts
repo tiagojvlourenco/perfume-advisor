@@ -15,8 +15,10 @@ export interface LojaRecolha {
   lojaId: string
   ativa: boolean
   intervaloHoras: number
-  /** Em pausa (bloqueio) até esta data. */
+  /** Em pausa (bloqueio, robots.txt ilegível ou pausa marcada em lojas.json) até esta data. */
   pausadaAte?: string
+  /** Porque está em pausa, para a gestão («bloqueado (HTTP 403)», «robots.txt indisponível (HTTP 503)»). */
+  motivoPausa?: string
   /** «Precisa de revisão»: três erros de leitura seguidos. */
   revisao: boolean
   errosLeituraSeguidos: number
@@ -32,6 +34,13 @@ export interface Controlo {
   ultimaObservacaoEm?: string
   pedidoManualEm?: string
   pedidoManualPerfumeEm?: Record<string, string>
+  /** Assinatura das lojas e ofertas sincronizadas: só se reescreve a configuração quando muda. */
+  configuracaoAssinatura?: string
+  /** Páginas pedidas às lojas desde `cicloIniciadoEm`. */
+  paginasNoCiclo?: number
+  /** Modo de teste: lote em curso (se a execução for interrompida, fica registado como interrompido). */
+  sondaEmCurso?: { lote: number; inicio: string }
+  sondaPublicadaEm?: string
 }
 
 export interface CopiaRobots {
@@ -60,13 +69,17 @@ export interface ArmazemRecolha {
   guardarLoja(l: LojaRecolha): Promise<void>
   robots(lojaId: string): Promise<CopiaRobots | undefined>
   guardarRobots(lojaId: string, r: CopiaRobots): Promise<void>
-  paraPublicar(ano: number): Promise<{
+  /** Estados, lojas e contagens do ciclo, e os episódios com `desde` a partir de `episodiosDesde` (todos, sem data). */
+  paraPublicar(episodiosDesde?: string): Promise<{
     estados: EstadoInterno[]
     episodios: Episodio[]
     lojas: LojaRecolha[]
     contagens: Record<string, ContagemLoja>
   }>
   marcarPedidoManual(agora: Date, perfumeId?: string): Promise<void>
+  /** Preço por ml (cêntimos) das ofertas destas variantes com um preço válido, para detetar anomalias. */
+  precosPorMl(alvoIds: string[]): Promise<Array<{ ofertaId: string; alvoId: string; porMl: number }>>
+  contarOfertas(perfumeId?: string): Promise<number>
   substituirCandidatos(c: Candidato[]): Promise<void>
   candidatoDevido(agora: Date): Promise<Candidato | undefined>
   guardarResultadoCandidato(r: ResultadoDescoberta): Promise<void>

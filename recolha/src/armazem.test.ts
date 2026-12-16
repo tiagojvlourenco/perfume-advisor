@@ -129,11 +129,11 @@ describe('armazém D1: configuração e publicação', () => {
     await a.guardarTentativa('a-1', estado('a-1', ha(30)))
     await a.guardarTentativa('a-2', estado('a-2', ha(30)))
     await a.substituirConfiguracao([loja('a')], [oferta('a', 1), oferta('a', 3)])
-    expect((await a.paraPublicar(2026)).estados.map((e) => e.ofertaId)).toEqual(['a-1'])
+    expect((await a.paraPublicar()).estados.map((e) => e.ofertaId)).toEqual(['a-1'])
     expect(ids(await a.ofertasDevidas(agora, 1))).toEqual(['a-3'])
   })
 
-  it('paraPublicar devolve só os episódios do ano, as lojas e as contagens do ciclo', async () => {
+  it('paraPublicar devolve os episódios desde a data pedida (ou todos), as lojas e as contagens do ciclo', async () => {
     const { a } = await armazemCom([loja('a'), loja('b')], [oferta('a', 1), oferta('a', 2), oferta('b', 3)])
     await a.guardarControlo({ cicloIniciadoEm: ha(120) })
     const ep = (desde: string, preco: number): Episodio => ({ ofertaId: 'a-1', desde, precoCentimos: preco, disponibilidade: 'disponivel' })
@@ -142,8 +142,9 @@ describe('armazém D1: configuração e publicação', () => {
     await a.guardarTentativa('a-1', estado('a-1', ha(30)), ep(ha(30), 1000))
     await a.guardarTentativa('a-2', estado('a-2', ha(20), { ultimoEstado: 'bloqueado', codigoHttp: 403, ultimoErro: 'HTTP 403' }))
     await a.guardarTentativa('b-3', estado('b-3', ha(60 * 30)))
-    const p = await a.paraPublicar(2026)
+    const p = await a.paraPublicar('2026-01-01T00:00:00.000Z')
     expect(p.episodios.map((e) => e.desde)).toEqual(['2026-01-01T00:00:00.000Z', ha(30)])
+    expect((await a.paraPublicar()).episodios).toHaveLength(3)
     expect(p.lojas.map((l) => l.lojaId)).toEqual(['a', 'b'])
     expect(p.contagens).toEqual({
       a: { ok: 1, erros: 0, bloqueios: 1, ultimoErro: 'HTTP 403' },
@@ -185,5 +186,30 @@ describe('armazém D1: candidatos e sonda', () => {
     await a.guardarSonda({ lote: 1 })
     await a.guardarSonda({ lote: 2 })
     expect(await a.lerSonda()).toEqual([{ lote: 1 }, { lote: 2 }])
+  })
+})
+
+describe('armazém D1: consultas para o ciclo e os pedidos manuais', () => {
+  it('precosPorMl dá o preço por ml de cada oferta com preço válido das variantes pedidas', async () => {
+    const alvo60 = { id: 'variante-60', volumeMl: 60, formato: 'normal' as const, concentracao: 'eau_de_parfum' as const }
+    const { a } = await armazemCom(
+      [loja('a'), loja('b'), loja('c')],
+      [oferta('a', 1, { alvo: alvo60 }), oferta('b', 2, { alvo: alvo60 }), oferta('c', 3, { alvo: alvo60 }), oferta('a', 4)],
+    )
+    await a.guardarTentativa('a-1', estado('a-1', ha(30), { precoCentimos: 6000 }))
+    await a.guardarTentativa('b-2', estado('b-2', ha(30), { precoCentimos: 4800, ultimoEstado: 'erro_http' }))
+    await a.guardarTentativa('c-3', estado('c-3', ha(30), { precoCentimos: undefined, ultimaVerificacaoOkEm: undefined, ultimoEstado: 'erro_leitura' }))
+    await a.guardarTentativa('a-4', estado('a-4', ha(30), { precoCentimos: 9000 }))
+    expect(await a.precosPorMl(['variante-60'])).toEqual([
+      { ofertaId: 'a-1', alvoId: 'variante-60', porMl: 100 },
+      { ofertaId: 'b-2', alvoId: 'variante-60', porMl: 80 },
+    ])
+  })
+
+  it('contarOfertas conta todas ou só as de um perfume', async () => {
+    const { a } = await armazemCom([loja('a'), loja('b')], [oferta('a', 1), oferta('b', 1), oferta('a', 2)])
+    expect(await a.contarOfertas()).toBe(3)
+    expect(await a.contarOfertas('perfume-1')).toBe(2)
+    expect(await a.contarOfertas('perfume-9')).toBe(0)
   })
 })
