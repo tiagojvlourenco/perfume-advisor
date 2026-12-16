@@ -2,10 +2,11 @@ import { useMemo, type ReactNode } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router'
 import { ROTULO_CONCENTRACAO, ROTULO_FONTE, ROTULO_FORMATO, ROTULO_GENERO } from '@core/catalogo/rotulos'
 import { criarVistas, type PerfumeVista } from '@core/catalogo/vista'
-import type { Fonte, Nota } from '@core/dados/esquemas'
+import type { CatalogoPublicado, Fonte, Nota } from '@core/dados/esquemas'
 import { formatarData } from '@core/formatacao'
 import { CartaoPerfume } from '../componentes/CartaoPerfume'
 import { Ecra } from '../componentes/Ecra'
+import { PrecosPerfume } from '../componentes/PrecosPerfume'
 import { useCatalogo } from '../dados/ContextoCatalogo'
 
 const NAO_DISPONIVEL = 'Informação não disponível'
@@ -38,7 +39,7 @@ export default function Ficha() {
       </Ecra>
     )
   }
-  return <FichaPerfume vista={vista} />
+  return <FichaPerfume vista={vista} catalogo={c.catalogo} />
 }
 
 function Voltar() {
@@ -74,7 +75,7 @@ function Seccao({ id, titulo, children }: { id: string; titulo: string; children
 const nomes = (ids: string[], notas: Map<string, Nota>) =>
   ids.flatMap((i) => notas.get(i)?.nome ?? []).join(', ')
 
-function FichaPerfume({ vista }: { vista: PerfumeVista }) {
+function FichaPerfume({ vista, catalogo }: { vista: PerfumeVista; catalogo: CatalogoPublicado }) {
   const { perfume, marca, familia } = vista
   const notasPorId = new Map(vista.notas.map((n) => [n.id, n]))
   const piramide = perfume.notas
@@ -161,7 +162,7 @@ function FichaPerfume({ vista }: { vista: PerfumeVista }) {
           <p>{NAO_DISPONIVEL}</p>
         </Seccao>
         <Seccao id="ficha-precos" titulo="Preços">
-          <p>Ainda não há preços para este perfume.</p>
+          <PrecosPerfume catalogo={catalogo} perfume={perfume} agora={new Date()} />
         </Seccao>
         <Seccao id="ficha-semelhantes" titulo="Perfumes semelhantes">
           <p>{NAO_DISPONIVEL}</p>

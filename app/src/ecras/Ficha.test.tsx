@@ -7,6 +7,7 @@ import type { CatalogoPublicado } from '@core/dados/esquemas'
 import { ProvedorCatalogo } from '../dados/ContextoCatalogo'
 import type { ResultadoCarga } from '../dados/repositorio'
 import { rotas } from '../rotas'
+import { catalogoComPrecos } from '@core/precos/testes/exemplo'
 import { catalogoExemplo } from '../testes/catalogo'
 
 function abrir(caminhos: string[], catalogo: CatalogoPublicado | null = catalogoExemplo()) {
@@ -78,6 +79,16 @@ describe('Ficha do perfume', () => {
     }
     expect(seccao('Preços')).toHaveTextContent('Ainda não há preços para este perfume.')
     expect(document.body.textContent).not.toMatch(/undefined|null/)
+  })
+
+  it('a secção Preços mostra os preços por tamanho, com a ligação para cada loja', async () => {
+    abrir(['/perfume/dior-sauvage-edp'], catalogoComPrecos(new Date()))
+    await screen.findByRole('heading', { level: 1, name: 'Sauvage' })
+    const precos = seccao('Preços')
+    expect(within(precos).getByRole('group', { name: 'Eau de Parfum · 100 ml' })).toHaveTextContent('Melhor preço 89,90 €')
+    expect(within(precos).getByRole('group', { name: 'Eau de Parfum · 60 ml' })).toBeInTheDocument()
+    expect(within(precos).getAllByRole('link', { name: /Ver na loja/ }).length).toBeGreaterThan(0)
+    expect(precos).not.toHaveTextContent('Ainda não há preços para este perfume.')
   })
 
   it('mostra o ano e os perfumistas quando existem', async () => {
