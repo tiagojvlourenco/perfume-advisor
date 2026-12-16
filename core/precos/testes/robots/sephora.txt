@@ -1,0 +1,84 @@
+# https://www.sephora.pt/robots.txt (lido a 15/12/2026)
+User-agent: * 
+
+#Product
+Disallow: /*Product-Variation?pid=
+Disallow: /*Wishlist-Add?pid=
+Disallow: /*?source=quickview
+Disallow: /*bvrrp=
+Disallow: /*bvstate=
+Disallow: /checkout/*
+Disallow: /*productId=
+Disallow: /*randomJsCount=“ 
+Disallow: /p/n°5---eau-de-parfum-P96315.html
+
+#Search
+Disallow: /*buscar?cgid=
+Disallow: /*procurar?cgid=
+
+
+#Parameters
+Disallow: /*isPrefSite=true
+Disallow: /*link=
+Disallow: /*listview=true
+Disallow: /*redirect=true
+Disallow: /*cid=
+Disallow: /*prefn*=
+Disallow: /*prefv*=
+Disallow: /*pmin
+Disallow: /*pmax
+Disallow: /*srule
+Disallow: /*cart?dwcont
+Disallow: /*crefn*=
+Disallow: /*crefv*=
+Disallow: /*Product-Show
+Disallow: /*Page-Show
+Disallow: /*?sz= 
+Disallow: /*?listview=true&page=
+Disallow: /*listview=true
+Disallow: /*isPrefSite=*
+Disallow: /*?question=
+Disallow: /*city=
+Disallow: /*country=
+Disallow: /*null
+Disallow: /*mc=
+Disallow: /*?awc=
+Disallow: /*%252525*
+Disallow: */*cgid=*
+
+#Demandware
+Disallow: /on/demandware.store/*
+Disallow: /dw/image/v2/BCVW_PRD/on/demandware.static/*
+Disallow: /on/demandware.static/*
+Allow: /on/demandware.store/*/Home-GetFooter
+
+#Brand
+Disallow: */*?scgid=*
+Allow: */*?scgid=C*
+
+#Store
+Disallow: /*serviceid=bar-a-sourcils&storeid=
+Disallow: /*serviceid=make-up-bar&storeid=
+Disallow: /*serviceid=service-atelier-gravure&storeid=
+Disallow: /*serviceid=service-gifting&storeid=
+Disallow: /*BookingServices-Show?storeid=
+Disallow: /*all-stores?storeID=
+Disallow: /tienda-sephora?storeID=
+Disallow: /lojas-sephora?storeID=
+
+#Beautyboard
+Disallow: /beautyboard/*
+Allow: /beautyboard/
+
+#tcimage
+Disallow: /catalogs/mastercatalog_sephora/default/images
+
+#LP Search
+Allow: /buscar/?q=*
+Allow: /procurar/?q=*
+Disallow: */?q=*
+
+#myaccount
+Disallow: /headless/api/v1/user/session
+
+#prd

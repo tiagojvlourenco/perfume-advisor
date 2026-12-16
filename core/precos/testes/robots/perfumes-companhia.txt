@@ -1,0 +1,63 @@
+# https://www.perfumesecompanhia.pt/robots.txt (lido a 15/12/2026)
+# Search engines and AI assistants share the same rules
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+# Account, cart and checkout
+Disallow: /*/conta/
+Disallow: /*/editar-palavra-passe/
+Disallow: /*/editar-preferencias-privacidade/
+Disallow: /*/editar-perfil/
+Disallow: /*/repor-palavra-passe/
+Disallow: /*/definir-palavra-passe/
+Disallow: /*/programa-fidelizacao/
+Disallow: /*/adicionar-morada/
+Disallow: /*/editar-morada/
+Disallow: /*/lista-moradas/
+Disallow: /*/carrinho/
+Disallow: /*/checkout/
+Disallow: /*/login/
+Disallow: /*/detalhe-encomenda/
+Disallow: /*/encomendas-filtradas/
+Disallow: /*/historico-encomendas/
+Disallow: /*/wallet/
+Disallow: /*/favoritos/
+Disallow: /*/pesquisa-favoritos/
+# Technical pages
+Disallow: /*/offline/
+Disallow: /*/erro/
+Disallow: /*/404/
+Disallow: /*/style-guide/
+Disallow: /quickview
+# Internal search, filters and sorting
+Disallow: /*/pesquisa/
+Disallow: /*pmin*
+Disallow: /*pmax*
+Allow: /*apmax/
+Disallow: /*prefn1*
+Disallow: /*prefn2*
+Disallow: /*prefn3*
+Disallow: /*prefn4*
+Disallow: /*prefv1*
+Disallow: /*prefv2*
+Disallow: /*prefv3*
+Disallow: /*prefv4*
+Disallow: /*srule*
+Disallow: /*?*view=grid
+Disallow: /*?*view=list
+
+Sitemap: https://www.perfumesecompanhia.pt/sitemap_index.xml
