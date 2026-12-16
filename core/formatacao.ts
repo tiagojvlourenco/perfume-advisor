@@ -33,3 +33,15 @@ export function formatarData(iso: string): string {
   const p = partes(formatoData, iso)
   return `${p.day}/${p.month}/${p.year}`
 }
+
+const euros = (centimos: number) => (Math.round(centimos) / 100).toFixed(2).replace('.', ',')
+
+/** «69,30 €» (com espaço inquebrável antes do €). */
+export function formatarPreco(centimos: number): string {
+  return `${euros(centimos)} €`
+}
+
+/** «0,69 €/ml», a partir de cêntimos por ml. */
+export function formatarPrecoMl(centimosPorMl: number): string {
+  return `${euros(centimosPorMl)} €/ml`
+}
