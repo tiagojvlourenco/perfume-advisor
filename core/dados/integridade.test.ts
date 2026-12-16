@@ -123,6 +123,19 @@ describe('verificarIntegridade', () => {
     )
   })
 
+  it('assinala candidato com perfume ou loja inexistente', () => {
+    const r = mensagens((d) => d.candidatos.push({ perfumeId: 'x', lojaId: 'y', url: 'https://y.exemplo/p/1' }))
+    expect(r).toContain('descoberta/candidatos.json: candidato «https://y.exemplo/p/1»: perfume «x» não existe')
+    expect(r).toContain('descoberta/candidatos.json: candidato «https://y.exemplo/p/1»: loja «y» não existe')
+  })
+
+  it('não verifica o histórico contra as ofertas atuais', () => {
+    const r = mensagens((d) =>
+      d.historico.push({ ofertaId: 'oferta-que-saiu', desde: '2025-01-01T03:00:00.000Z', disponibilidade: 'esgotado' }),
+    )
+    expect(r).toEqual([])
+  })
+
   it('deteta o ficheiro do perfume fora do sítio', () => {
     const r = mensagens((d) => (d.perfumes[0]!.ficheiro = 'catalogo/perfumes/outra/x.json'))
     expect(r).toContain(

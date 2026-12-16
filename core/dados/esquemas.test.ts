@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest'
-import { LojaEsquema, PerfumeEsquema, PrecoManualEsquema, problemasDoEsquema } from './esquemas'
+import { construirCatalogo } from './catalogo'
+import {
+  CatalogoPublicadoEsquema,
+  EpisodioEsquema,
+  LojaEsquema,
+  PerfumeEsquema,
+  PrecoManualEsquema,
+  problemasDoEsquema,
+  VarianteEsquema,
+} from './esquemas'
 import { dadosExemplo, perfumeExemplo } from './testes/exemplo'
 
 const fonte = { url: 'https://exemplo.pt/fonte', consultadaEm: '2026-12-13', tipo: 'outra' } as const
@@ -88,5 +97,44 @@ describe('PrecoManualEsquema', () => {
   const preco = dadosExemplo().precosManuais[0]!
   it('recusa cêntimos com parte decimal', () => {
     expect(PrecoManualEsquema.safeParse({ ...preco, precoCentimos: 12.5 }).success).toBe(false)
+  })
+})
+
+describe('Preços (catálogo v2)', () => {
+  const variante = perfumeExemplo().variantes[0]!
+  const problemas = (r: { success: boolean; error?: Parameters<typeof problemasDoEsquema>[1] }) =>
+    r.success ? [] : problemasDoEsquema('x.json', r.error!).map((p) => p.mensagem)
+
+  it('exige a fonte do EAN quando a variante tem EAN', () => {
+    const { eanFonte: _f, ...semFonte } = variante
+    const r = VarianteEsquema.safeParse(semFonte)
+    expect(r.success).toBe(false)
+    expect(problemas(r).some((m) => m.startsWith('eanFonte: '))).toBe(true)
+  })
+  it('exige o EAN quando a variante tem a fonte do EAN', () => {
+    const { ean: _e, ...semEan } = variante
+    const r = VarianteEsquema.safeParse(semEan)
+    expect(r.success).toBe(false)
+    expect(problemas(r).some((m) => m.startsWith('ean: '))).toBe(true)
+  })
+  it('recusa classificação própria como fonte do EAN', () => {
+    const p = perfumeExemplo()
+    p.variantes[0]!.eanFonte = { ...fonte, tipo: 'classificacao_propria' }
+    expect(mensagens(PerfumeEsquema.safeParse(p))).toContain(
+      'variantes[0].eanFonte: a classificação própria só se usa na família',
+    )
+  })
+  it('aceita episódio esgotado sem preço', () => {
+    const r = EpisodioEsquema.safeParse({
+      ofertaId: 'loja-a-marca-a-perfume-1-edp-100',
+      desde: '2026-12-15T03:12:00.000Z',
+      disponibilidade: 'esgotado',
+    })
+    expect(r.success).toBe(true)
+  })
+  it('recusa catálogo publicado da versão 1', () => {
+    const c = construirCatalogo(dadosExemplo(), new Date('2026-12-15T08:00:00.000Z'))
+    expect(CatalogoPublicadoEsquema.safeParse(c).success).toBe(true)
+    expect(CatalogoPublicadoEsquema.safeParse({ ...c, versao: 1 }).success).toBe(false)
   })
 })

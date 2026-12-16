@@ -77,6 +77,11 @@ export function dadosExemploCatalogo(): DadosFonte {
     ofertas: [],
     precosAtuais: [],
     precosManuais: [],
+    historico: [],
+    execucoes: [],
+    recolha: { lojas: [] },
+    candidatos: [],
+    resultadosDescoberta: [],
   }
 }
 

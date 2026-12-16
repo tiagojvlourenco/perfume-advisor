@@ -9,6 +9,7 @@ export function catalogoVazio(): CatalogoPublicado {
   const vazio: DadosFonte = {
     marcas: [], linhas: [], familias: [], acordes: [], notas: [], perfumes: [],
     lojas: [], ofertas: [], precosAtuais: [], precosManuais: [],
+    historico: [], execucoes: [], recolha: { lojas: [] }, candidatos: [], resultadosDescoberta: [],
   }
   return construirCatalogo(vazio, GERADO)
 }

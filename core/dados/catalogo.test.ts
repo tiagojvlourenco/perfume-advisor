@@ -43,6 +43,35 @@ describe('construirCatalogo', () => {
     expect(c.geradoEm).toBe(agora.toISOString())
   })
 
+  it('publica só o histórico das ofertas publicadas e dos últimos 400 dias', () => {
+    const d = comRascunho()
+    const of = 'loja-a-marca-a-perfume-1-edp-100'
+    const ep = (ofertaId: string, desde: string) =>
+      ({ ofertaId, desde, precoCentimos: 9990, disponibilidade: 'disponivel' }) as const
+    const ha401Dias = new Date(agora.getTime() - 401 * 86_400_000).toISOString()
+    d.historico = [
+      ep(of, '2026-12-01T03:10:00.000Z'),
+      ep(of, ha401Dias),
+      ep('oferta-rascunho', '2026-12-02T03:10:00.000Z'),
+      ep('oferta-que-saiu', '2026-12-03T03:10:00.000Z'),
+      { ofertaId: of, desde: '2026-11-01T03:10:00.000Z', disponibilidade: 'esgotado' },
+    ]
+    const c = construirCatalogo(d, agora)
+    expect(c.historicoPrecos.map((e) => `${e.ofertaId} ${e.desde}`)).toEqual([
+      `${of} 2026-11-01T03:10:00.000Z`,
+      `${of} 2026-12-01T03:10:00.000Z`,
+    ])
+  })
+
+  it('publica o estado da recolha tal como está', () => {
+    const d = dadosExemplo()
+    d.recolha = {
+      publicadoEm: '2026-12-13T08:30:00.000Z',
+      lojas: [{ lojaId: 'loja-a', estado: 'manual', ok: 0, erros: 0, bloqueios: 0 }],
+    }
+    expect(construirCatalogo(d, agora).recolha).toEqual(d.recolha)
+  })
+
   it('produz um catálogo que passa no esquema publicado', () => {
     const r = CatalogoPublicadoEsquema.safeParse(construirCatalogo(comRascunho(), agora))
     expect(r.error?.issues ?? []).toEqual([])

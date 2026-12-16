@@ -4,6 +4,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { catalogoComUmPerfume, catalogoVazio } from '../testes/catalogo'
 import { criarArmazemIndexedDB, type Armazem } from './armazem'
 import { carregarCatalogo } from './repositorio'
+import { VERSAO_CATALOGO } from '@core/dados/esquemas'
 
 const URL_CATALOGO = '/perfume-advisor/dados/catalogo.json'
 const ONTEM = new Date('2026-12-12T09:12:00.000Z')
@@ -48,7 +49,7 @@ describe('carregarCatalogo', () => {
     const r = await carregarCatalogo({
       url: URL_CATALOGO,
       armazem,
-      buscar: responde({ ...catalogoVazio(), versao: 2 }),
+      buscar: responde({ ...catalogoVazio(), versao: VERSAO_CATALOGO + 1 }),
       agora: () => HOJE,
     })
     expect(r).toMatchObject({ origem: 'copia', motivo: 'dados_invalidos', obtidoEm: ONTEM.toISOString() })

@@ -13,3 +13,14 @@ export function eanValido(codigo: string): boolean {
 export function eanBemFormado(codigo: string): boolean {
   return FORMATO_EAN.test(codigo)
 }
+
+/**
+ * Converte um GTIN lido numa loja para o EAN-13 usado no catálogo: tira o que não é algarismo,
+ * acrescenta um 0 a um GTIN-12 (UPC) e tira o 0 inicial a um GTIN-14. Devolve `undefined` se não for válido.
+ */
+export function normalizarGtin(codigo: string): string | undefined {
+  let d = codigo.replace(/\D/g, '')
+  if (d.length === 12) d = `0${d}`
+  else if (d.length === 14 && d.startsWith('0')) d = d.slice(1)
+  return eanValido(d) ? d : undefined
+}

@@ -94,5 +94,15 @@ export function verificarIntegridade(d: DadosFonte): Problema[] {
     if (!ofertas.has(m.ofertaId)) assinalar(FICHEIROS.precosManuais, `oferta «${m.ofertaId}» não existe`)
   }
 
+  // O histórico (precos/historico/) e as execuções (execucoes/) NÃO são comparados com ofertas.json:
+  // os ficheiros de anos anteriores podem referir ofertas que entretanto saíram, e isso é legítimo.
+  // O mesmo vale para descoberta/resultado.json, escrito pelo serviço a partir de candidatos antigos.
+
+  for (const c of d.candidatos) {
+    const prefixo = `candidato «${c.url}»`
+    if (!perfumes.has(c.perfumeId)) assinalar(FICHEIROS.candidatos, `${prefixo}: perfume «${c.perfumeId}» não existe`)
+    if (!lojas.has(c.lojaId)) assinalar(FICHEIROS.candidatos, `${prefixo}: loja «${c.lojaId}» não existe`)
+  }
+
   return problemas
 }

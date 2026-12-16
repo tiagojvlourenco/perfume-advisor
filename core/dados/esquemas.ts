@@ -49,13 +49,35 @@ const EanEsquema = z
     error: (q) => `«ean» ${String(q.input)} tem o dígito de controlo errado`,
   })
 
-export const VarianteEsquema = z.strictObject({
-  id: IdEsquema,
-  volumeMl: z.number().positive().max(1000),
-  formato: z.enum(['normal', 'recarga', 'recarregavel', 'coffret', 'tester', 'miniatura']),
-  ean: EanEsquema.optional(),
-  fonte: FonteEsquema,
-})
+export const FormatoEsquema = z.enum(['normal', 'recarga', 'recarregavel', 'coffret', 'tester', 'miniatura'])
+export const ConcentracaoEsquema = z.enum([
+  'extrait_de_parfum',
+  'parfum',
+  'eau_de_parfum',
+  'eau_de_toilette',
+  'eau_de_cologne',
+  'eau_fraiche',
+  'outra',
+])
+
+export const VarianteEsquema = z
+  .strictObject({
+    id: IdEsquema,
+    volumeMl: z.number().positive().max(1000),
+    formato: FormatoEsquema,
+    ean: EanEsquema.optional(),
+    /** Onde o EAN foi lido (página de uma loja ou da marca); obrigatório com `ean`. */
+    eanFonte: FonteEsquema.optional(),
+    fonte: FonteEsquema,
+  })
+  .superRefine((v, ctx) => {
+    if (v.ean && !v.eanFonte) {
+      ctx.addIssue({ code: 'custom', path: ['eanFonte'], message: 'um EAN tem de indicar onde foi lido' })
+    }
+    if (v.eanFonte && !v.ean) {
+      ctx.addIssue({ code: 'custom', path: ['ean'], message: 'há fonte do EAN mas não há EAN' })
+    }
+  })
 
 const NotasEsquema = z.strictObject({
   saida: z.array(IdEsquema),
@@ -71,15 +93,7 @@ export const PerfumeEsquema = z
     marcaId: IdEsquema,
     linhaId: IdEsquema.optional(),
     nome: Texto,
-    concentracao: z.enum([
-      'extrait_de_parfum',
-      'parfum',
-      'eau_de_parfum',
-      'eau_de_toilette',
-      'eau_de_cologne',
-      'eau_fraiche',
-      'outra',
-    ]),
+    concentracao: ConcentracaoEsquema,
     genero: z.enum(['masculino', 'feminino', 'unissexo']),
     estado: z.enum(['rascunho', 'verificado']),
     descricao: z.strictObject({ texto: Texto, fonte: FonteEsquema }).optional(),
@@ -97,6 +111,10 @@ export const PerfumeEsquema = z
       [['perfumistas', 'fonte'], p.perfumistas?.fonte],
       [['notas', 'fonte'], p.notas?.fonte],
       ...p.variantes.map((v, i): [Array<string | number>, Fonte] => [['variantes', i, 'fonte'], v.fonte]),
+      ...p.variantes.map((v, i): [Array<string | number>, Fonte | undefined] => [
+        ['variantes', i, 'eanFonte'],
+        v.eanFonte,
+      ]),
     ]
     for (const [caminho, f] of outrasFontes) {
       if (f?.tipo === 'classificacao_propria') {
@@ -165,6 +183,10 @@ export const EstadoOfertaEsquema = z.strictObject({
     .enum(['ok', 'erro_http', 'bloqueado', 'erro_leitura', 'variante_nao_confirmada', 'anomalia'])
     .optional(),
   ultimoErro: Texto.optional(),
+  /** EAN lido na página na última verificação (normalizado para 13 algarismos). */
+  eanLido: EanEsquema.optional(),
+  /** Código HTTP da última resposta com erro. */
+  codigoHttp: z.int().min(100).max(599).optional(),
 })
 
 export const PrecoManualEsquema = z.strictObject({
@@ -173,6 +195,66 @@ export const PrecoManualEsquema = z.strictObject({
   disponibilidade: Disponibilidade,
   registadoEm: DataHora,
   nota: Texto.optional(),
+})
+
+// --- Recolha automática: histórico, estado publicado e descoberta de páginas ---
+
+/** Um período com o mesmo preço e a mesma disponibilidade, a partir de `desde`. */
+export const EpisodioEsquema = z.strictObject({
+  ofertaId: IdEsquema,
+  desde: DataHora,
+  precoCentimos: Centimos.optional(),
+  disponibilidade: Disponibilidade,
+})
+
+const Contagem = z.int().min(0)
+const ContagensLoja = { lojaId: IdEsquema, ok: Contagem, erros: Contagem, bloqueios: Contagem }
+
+export const EstadoRecolhaEsquema = z.strictObject({
+  publicadoEm: DataHora.optional(),
+  cicloIniciadoEm: DataHora.optional(),
+  cicloTerminadoEm: DataHora.optional(),
+  lojas: z.array(
+    z.strictObject({
+      ...ContagensLoja,
+      estado: z.enum(['ativa', 'pausada', 'revisao', 'manual']),
+      pausadaAte: DataHora.optional(),
+      ultimoErro: Texto.optional(),
+    }),
+  ),
+})
+
+export const ExecucaoEsquema = z.strictObject({
+  cicloIniciadoEm: DataHora,
+  publicadoEm: DataHora,
+  paginas: Contagem,
+  lojas: z.array(z.strictObject(ContagensLoja)),
+})
+
+/** Um tamanho tal como foi lido numa página de loja (antes de ser associado a uma variante). */
+export const OfertaLidaEsquema = z.strictObject({
+  nome: Texto.optional(),
+  volumeMl: z.number().positive().optional(),
+  formato: FormatoEsquema,
+  concentracao: ConcentracaoEsquema.optional(),
+  ean: EanEsquema.optional(),
+  sku: Texto.optional(),
+  url: Url.optional(),
+  precoCentimos: Centimos.optional(),
+  disponibilidade: Disponibilidade,
+  /** Verdadeiro para o tamanho a que a ligação pedida corresponde. */
+  daLigacao: z.boolean(),
+})
+
+export const CandidatoEsquema = z.strictObject({ perfumeId: IdEsquema, lojaId: IdEsquema, url: Url })
+
+export const ResultadoDescobertaEsquema = z.strictObject({
+  url: Url,
+  lojaId: IdEsquema,
+  perfumeId: IdEsquema,
+  verificadoEm: DataHora,
+  estado: z.enum(['ok', 'erro_http', 'bloqueado', 'erro_leitura', 'robots']),
+  ofertas: z.array(OfertaLidaEsquema),
 })
 
 export type Fonte = z.infer<typeof FonteEsquema>
@@ -187,6 +269,14 @@ export type Loja = z.infer<typeof LojaEsquema>
 export type Oferta = z.infer<typeof OfertaEsquema>
 export type EstadoOferta = z.infer<typeof EstadoOfertaEsquema>
 export type PrecoManual = z.infer<typeof PrecoManualEsquema>
+export type Formato = z.infer<typeof FormatoEsquema>
+export type Concentracao = z.infer<typeof ConcentracaoEsquema>
+export type Episodio = z.infer<typeof EpisodioEsquema>
+export type EstadoRecolha = z.infer<typeof EstadoRecolhaEsquema>
+export type Execucao = z.infer<typeof ExecucaoEsquema>
+export type OfertaLida = z.infer<typeof OfertaLidaEsquema>
+export type Candidato = z.infer<typeof CandidatoEsquema>
+export type ResultadoDescoberta = z.infer<typeof ResultadoDescobertaEsquema>
 
 /** Tudo o que está em dados/, já validado ficheiro a ficheiro. */
 export interface DadosFonte {
@@ -200,6 +290,11 @@ export interface DadosFonte {
   ofertas: Oferta[]
   precosAtuais: EstadoOferta[]
   precosManuais: PrecoManual[]
+  historico: Episodio[]
+  execucoes: Execucao[]
+  recolha: EstadoRecolha
+  candidatos: Candidato[]
+  resultadosDescoberta: ResultadoDescoberta[]
 }
 
 export interface Problema {
@@ -218,8 +313,15 @@ export const FICHEIROS = {
   ofertas: 'ofertas.json',
   precosAtuais: 'precos/atual.json',
   precosManuais: 'precos/manuais.json',
+  recolha: 'precos/recolha.json',
+  candidatos: 'descoberta/candidatos.json',
+  resultadosDescoberta: 'descoberta/resultado.json',
 } as const
 export const PASTA_PERFUMES = 'catalogo/perfumes'
+/** Episódios de preço, um ficheiro `AAAA.jsonl` por ano. */
+export const PASTA_HISTORICO = 'precos/historico'
+/** Resumo de cada publicação automática, um ficheiro `AAAA-MM.jsonl` por mês. */
+export const PASTA_EXECUCOES = 'execucoes'
 
 export function caminhoPerfume(p: Pick<Perfume, 'marcaId' | 'id'>): string {
   return `${PASTA_PERFUMES}/${p.marcaId}/${p.id}.json`
@@ -237,7 +339,7 @@ export function problemasDoEsquema(ficheiro: string, erro: z.ZodError): Problema
 
 // --- Catálogo publicado (o que a app descarrega) ---
 
-export const VERSAO_CATALOGO = 1
+export const VERSAO_CATALOGO = 2
 
 export const CatalogoPublicadoEsquema = z.strictObject({
   versao: z.literal(VERSAO_CATALOGO),
@@ -252,6 +354,8 @@ export const CatalogoPublicadoEsquema = z.strictObject({
   ofertas: z.array(OfertaEsquema),
   precosAtuais: z.array(EstadoOfertaEsquema),
   precosManuais: z.array(PrecoManualEsquema),
+  historicoPrecos: z.array(EpisodioEsquema),
+  recolha: EstadoRecolhaEsquema,
 })
 
 export type CatalogoPublicado = z.infer<typeof CatalogoPublicadoEsquema>

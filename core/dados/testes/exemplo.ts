@@ -15,7 +15,7 @@ export function perfumeExemplo(alteracoes: Partial<Perfume> = {}): Perfume {
     descricao: { texto: 'Resumo de teste.', fonte },
     notas: { saida: ['bergamota'], coracao: [], fundo: ['ambroxan'], semPiramide: [], fonte },
     variantes: [
-      { id: 'marca-a-perfume-1-edp-100', volumeMl: 100, formato: 'normal', ean: '3348901250153', fonte },
+      { id: 'marca-a-perfume-1-edp-100', volumeMl: 100, formato: 'normal', ean: '3348901250153', eanFonte: fonte, fonte },
     ],
     ...alteracoes,
   }
@@ -44,5 +44,10 @@ export function dadosExemplo(): DadosFonte {
     precosManuais: [
       { ofertaId: 'loja-a-marca-a-perfume-1-edp-100', precoCentimos: 9990, disponibilidade: 'disponivel', registadoEm: '2026-12-13T09:12:00.000Z' },
     ],
+    historico: [],
+    execucoes: [],
+    recolha: { lojas: [] },
+    candidatos: [],
+    resultadosDescoberta: [],
   }
 }
