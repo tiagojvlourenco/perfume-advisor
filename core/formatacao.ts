@@ -28,6 +28,12 @@ export function formatarDataHora(iso: string): string {
   return `${p.day}/${p.month} às ${p.hour}:${p.minute}`
 }
 
+/** «09:12», na hora de Lisboa. */
+export function formatarHora(iso: string): string {
+  const p = partes(formatoDataHora, iso)
+  return `${p.hour}:${p.minute}`
+}
+
 /** «13/12/2026», na data de Lisboa. */
 export function formatarData(iso: string): string {
   const p = partes(formatoData, iso)

@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { MemoryRouter } from 'react-router'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import Definicoes from './Definicoes'
 
@@ -15,7 +16,11 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllGlobals())
 
 it('muda e guarda o tema', async () => {
-  render(<Definicoes />)
+  render(
+    <MemoryRouter>
+      <Definicoes />
+    </MemoryRouter>,
+  )
   const grupo = within(screen.getByRole('group', { name: 'Tema' }))
   expect(grupo.getByRole('radio', { name: 'Automático' })).toBeChecked()
 
@@ -30,6 +35,19 @@ it('muda e guarda o tema', async () => {
 
 it('mostra a escolha guardada ao abrir', () => {
   localStorage.setItem('pa.tema', 'claro')
-  render(<Definicoes />)
+  render(
+    <MemoryRouter>
+      <Definicoes />
+    </MemoryRouter>,
+  )
   expect(screen.getByRole('radio', { name: 'Claro' })).toBeChecked()
+})
+
+it('tem a ligação para a gestão da recolha de preços', () => {
+  render(
+    <MemoryRouter>
+      <Definicoes />
+    </MemoryRouter>,
+  )
+  expect(screen.getByRole('link', { name: 'Gestão da recolha de preços' })).toHaveAttribute('href', '/gestao')
 })

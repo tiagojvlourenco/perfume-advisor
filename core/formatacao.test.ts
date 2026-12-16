@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatarData, formatarDataHora, formatarPreco, formatarPrecoMl, formatarVariacao } from './formatacao'
+import { formatarData, formatarDataHora, formatarHora, formatarPreco, formatarPrecoMl, formatarVariacao } from './formatacao'
 
 describe('formatarDataHora', () => {
   it('usa a hora de Lisboa no inverno (UTC+0)', () => {
@@ -7,6 +7,13 @@ describe('formatarDataHora', () => {
   })
   it('usa a hora de Lisboa no verão (UTC+1)', () => {
     expect(formatarDataHora('2026-07-01T08:05:00Z')).toBe('01/07 às 09:05')
+  })
+})
+
+describe('formatarHora', () => {
+  it('mostra só a hora de Lisboa, no inverno e no verão', () => {
+    expect(formatarHora('2026-12-16T16:00:00Z')).toBe('16:00')
+    expect(formatarHora('2026-07-01T08:05:00Z')).toBe('09:05')
   })
 })
 

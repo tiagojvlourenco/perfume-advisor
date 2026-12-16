@@ -7,6 +7,7 @@ import Definicoes from './ecras/Definicoes'
 import Explorar from './ecras/Explorar'
 import Favoritos from './ecras/Favoritos'
 import Ficha from './ecras/Ficha'
+import Gestao from './ecras/Gestao'
 import Inicio from './ecras/Inicio'
 import NaoEncontrado from './ecras/NaoEncontrado'
 
@@ -22,6 +23,7 @@ export const rotas: RouteObject[] = [
       { path: 'colecao', element: <Colecao /> },
       { path: 'consultor', element: <Consultor /> },
       { path: 'definicoes', element: <Definicoes /> },
+      { path: 'gestao', element: <Gestao /> },
       { path: '*', element: <NaoEncontrado /> },
     ],
   },

@@ -1,17 +1,19 @@
-import { useId } from 'react'
+import { useId, useState } from 'react'
 import { ROTULO_CONCENTRACAO, ROTULO_FORMATO } from '@core/catalogo/rotulos'
 import type { CatalogoPublicado, Episodio, Perfume } from '@core/dados/esquemas'
 import { formatarData, formatarDataHora, formatarPreco, formatarPrecoMl } from '@core/formatacao'
 import { historicoDaVariante, precosDoPerfume, type LinhaPreco, type PrecosVariante } from '@core/precos/vista'
+import { ENDERECO_RECOLHA, lerChave, mensagemDaAtualizacao, pedirAtualizacao, type ServicoRecolha } from '../dados/servicoRecolha'
 
 interface Props {
   catalogo: CatalogoPublicado
   perfume: Perfume
   agora: Date
+  servico?: ServicoRecolha
 }
 
 /** Preços de cada tamanho do perfume, loja a loja, com o estado e a data de cada um. */
-export function PrecosPerfume({ catalogo, perfume, agora }: Props) {
+export function PrecosPerfume({ catalogo, perfume, agora, servico = { endereco: ENDERECO_RECOLHA } }: Props) {
   const variantes = precosDoPerfume(catalogo, perfume.id, agora).sort(
     (a, b) => a.variante.volumeMl - b.variante.volumeMl || a.variante.formato.localeCompare(b.variante.formato),
   )
@@ -20,6 +22,7 @@ export function PrecosPerfume({ catalogo, perfume, agora }: Props) {
   const lojaDaOferta = new Map(
     catalogo.ofertas.map((o) => [o.id, catalogo.lojas.find((l) => l.id === o.lojaId)?.nome ?? o.lojaId]),
   )
+  const automaticas = variantes.some((v) => v.linhas.some((l) => l.oferta.origem === 'automatica'))
   return (
     <div className="space-y-8">
       {variantes.map((v) => (
@@ -31,6 +34,36 @@ export function PrecosPerfume({ catalogo, perfume, agora }: Props) {
           lojaDaOferta={lojaDaOferta}
         />
       ))}
+      {automaticas && <AtualizarPerfume perfumeId={perfume.id} servico={servico} />}
+    </div>
+  )
+}
+
+/** Só aparece com a chave guardada neste aparelho e o serviço de recolha configurado. */
+function AtualizarPerfume({ perfumeId, servico }: { perfumeId: string; servico: ServicoRecolha }) {
+  const [mensagem, setMensagem] = useState<string>()
+  const [aPedir, setAPedir] = useState(false)
+  if (!servico.endereco || !lerChave()) return null
+
+  async function atualizar() {
+    setAPedir(true)
+    const r = await pedirAtualizacao(perfumeId, servico.buscar, servico.endereco)
+    setAPedir(false)
+    setMensagem(mensagemDaAtualizacao(r, true))
+  }
+  return (
+    <div>
+      <button
+        type="button"
+        onClick={atualizar}
+        disabled={aPedir}
+        className="rounded-full border border-dourado px-4 py-2 text-sm text-dourado transition-colors duration-200 disabled:opacity-50"
+      >
+        Atualizar preços deste perfume
+      </button>
+      <p role="status" className="mt-2 text-sm">
+        {mensagem}
+      </p>
     </div>
   )
 }

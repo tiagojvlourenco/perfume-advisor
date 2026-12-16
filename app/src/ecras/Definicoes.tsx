@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router'
 import { Ecra } from '../componentes/Ecra'
 import { escolherTema, lerPreferenciaTema, type PreferenciaTema } from '../tema'
 
@@ -41,6 +42,14 @@ export default function Definicoes() {
           «Automático» segue o modo claro ou escuro do aparelho.
         </p>
       </fieldset>
+      <section aria-labelledby="definicoes-precos" className="mt-10">
+        <h2 id="definicoes-precos" className="text-sm tracking-wide text-texto-suave uppercase">
+          Preços
+        </h2>
+        <Link to="/gestao" className="mt-3 inline-block border-b border-dourado pb-0.5 text-dourado">
+          Gestão da recolha de preços
+        </Link>
+      </section>
     </Ecra>
   )
 }

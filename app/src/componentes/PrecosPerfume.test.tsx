@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import type { CatalogoPublicado } from '@core/dados/esquemas'
 import { catalogoComPrecos } from '@core/precos/testes/exemplo'
 import { PrecosPerfume } from './PrecosPerfume'
@@ -135,5 +135,35 @@ describe('PrecosPerfume: tamanhos, melhor preço, ligações e histórico', () =
     abrir('armani-si-edp')
     expect(screen.getByText('Ainda não há preços para este perfume.')).toBeInTheDocument()
     expect(screen.queryByRole('group')).toBeNull()
+  })
+})
+
+describe('PrecosPerfume: «Atualizar preços deste perfume»', () => {
+  const ENDERECO = 'https://recolha.exemplo'
+  const botao = () => screen.queryByRole('button', { name: 'Atualizar preços deste perfume' })
+  function abrirCom(servico: { endereco?: string; buscar?: typeof fetch }) {
+    const c = catalogoComPrecos(agora)
+    render(<PrecosPerfume catalogo={c} perfume={c.perfumes.find((p) => p.id === 'dior-sauvage-edp')!} agora={agora} servico={servico} />)
+  }
+  beforeEach(() => localStorage.clear())
+
+  it('só aparece com a chave guardada e o serviço configurado', () => {
+    abrirCom({ endereco: ENDERECO })
+    expect(botao()).not.toBeInTheDocument()
+  })
+
+  it('não aparece sem o serviço configurado, mesmo com a chave', () => {
+    localStorage.setItem('pa.chaveAtualizacao', 'abc123')
+    abrirCom({ endereco: undefined })
+    expect(botao()).not.toBeInTheDocument()
+  })
+
+  it('pede a atualização só deste perfume e mostra a resposta', async () => {
+    localStorage.setItem('pa.chaveAtualizacao', 'abc123')
+    const buscar = vi.fn(async () => Response.json({ aceite: true, ofertas: 1 }, { status: 202 }))
+    abrirCom({ endereco: ENDERECO, buscar: buscar as unknown as typeof fetch })
+    await userEvent.click(botao()!)
+    expect(String((buscar.mock.calls[0] as unknown[])[0])).toBe('https://recolha.exemplo/atualizar?perfume=dior-sauvage-edp')
+    expect(await screen.findByRole('status')).toHaveTextContent('Pedido aceite: 1 preço a verificar. A atualização demora poucos minutos.')
   })
 })

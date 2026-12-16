@@ -39,3 +39,14 @@ test('os preços não deslocam na horizontal', async ({ page }) => {
   await expect(page.getByRole('list', { name: 'Melhores preços' })).toBeVisible()
   await semDeslocamentoHorizontal(page)
 })
+
+test('Definições → Gestão mostra as lojas e o estado da recolha', async ({ page }) => {
+  await page.goto('#/definicoes')
+  await page.getByRole('link', { name: 'Gestão da recolha de preços' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Gestão' })).toBeVisible()
+  const lojas = page.getByRole('list', { name: 'Lojas' })
+  await expect(lojas.getByRole('listitem')).toHaveCount(5)
+  await expect(lojas.getByRole('listitem').filter({ hasText: 'Loja D' })).toContainText('Em pausa até')
+  await expect(page.getByRole('button', { name: 'Atualizar agora' })).toBeDisabled()
+  await semDeslocamentoHorizontal(page)
+})
