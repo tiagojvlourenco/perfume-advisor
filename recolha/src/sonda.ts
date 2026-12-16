@@ -2,7 +2,8 @@
 // uma por execução, depois duas e três, e regista o que obteve. O Worker não consegue medir o próprio
 // CPU: um lote que excede o limite não chega ao fim, e fica registado como interrompido na execução
 // seguinte. Essa falta é a medida. No fim publica dados/execucoes/sonda.json e pára.
-// As páginas fixas foram confirmadas como permitidas pelo robots.txt de cada loja (Fase 0 e Tarefa 2).
+// Só lê lojas cujos termos permitem a verificação automática (dados/lojas.json; a Douglas fica de fora,
+// ver docs/LOJAS.md). Cada página fixa é permitida pelo robots.txt guardado em core/precos/testes/robots.
 import { formatarData } from '../../core/formatacao'
 import { LEITORES } from '../../core/precos/lojas'
 import type { DependenciasCiclo } from './ciclo'
@@ -12,18 +13,15 @@ export const PAGINAS_SONDA: Record<string, string> = {
   primor: 'https://pt.primor.eu/pt_pt/calvin-klein-ck-one-colonia-unisex-111565.html',
   notino: 'https://www.notino.pt/hermes/un-jardin-sur-le-nil-eau-de-toilette-unissexo/p-80857/',
   'perfumes-companhia': 'https://www.perfumesecompanhia.pt/pt/dior-sauvage-eau-de-parfum/407225.html',
-  douglas: 'https://www.douglas.pt/p/dior-sauvage-eau-de-toilette-876970',
 }
 
 export const LOTES: string[][] = [
   ['primor'],
   ['notino'],
   ['perfumes-companhia'],
-  ['douglas'],
   ['primor', 'notino'],
-  ['perfumes-companhia', 'douglas'],
+  ['notino', 'perfumes-companhia'],
   ['primor', 'notino', 'perfumes-companhia'],
-  ['notino', 'perfumes-companhia', 'douglas'],
 ]
 
 interface PaginaSonda {

@@ -48,6 +48,28 @@ describe('Gestão: estado da recolha', () => {
     expect(comTexto(lojas, 'Loja M')).toMatch(/Só preços manuais/)
   })
 
+  it('uma loja inativa aparece como «Inativa», mesmo que só aceite preços manuais', async () => {
+    const catalogo = catalogoComPrecos(new Date())
+    catalogo.lojas = [
+      ...catalogo.lojas,
+      {
+        id: 'loja-x',
+        nome: 'Loja X',
+        site: 'https://x.exemplo/',
+        pais: 'PT',
+        moeda: 'EUR',
+        conector: 'manual',
+        ativa: false,
+        intervaloHoras: 24,
+        atrasoMinimoSegundos: 20,
+      },
+    ]
+    abrir({ endereco: ENDERECO }, catalogo)
+    const lojas = await itens('Lojas')
+    expect(comTexto(lojas, 'Loja X')).toMatch(/Inativa/)
+    expect(comTexto(lojas, 'Loja X')).not.toMatch(/Só preços manuais/)
+  })
+
   it('lista as ofertas com erro, com o motivo, e as páginas por confirmar', async () => {
     abrir()
     const erros = await itens('Ofertas com erro')

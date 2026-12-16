@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "primor",
+    "nome": "Primor",
+    "site": "https://pt.primor.eu/pt_pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "pagina_produto",
+    "ativa": true,
+    "termos": {
+      "url": "https://pt.primor.eu/pt_pt/condicoes-gerais",
+      "revistosEm": "2026-12-16",
+      "resumo": "As condições gerais regulam a utilização do site e as compras. Não têm cláusulas sobre acesso automático, robôs ou extração de dados. O preço a ler é o PVP, o preço final que o cliente paga."
+    },
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20,
+    "notaPortes": "Portugal continental: 2,95 €, grátis em encomendas acima de 25 €."
+  },
+  {
+    "id": "notino",
+    "nome": "Notino",
+    "site": "https://www.notino.pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "pagina_produto",
+    "ativa": true,
+    "termos": {
+      "url": "https://www.notino.pt/condices-gerais/",
+      "revistosEm": "2026-12-16",
+      "resumo": "As condições gerais tratam da compra na loja online. Não têm cláusulas sobre acesso automático, robôs ou extração de dados, e o site não publica termos de utilização em separado."
+    },
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20
+  },
+  {
+    "id": "perfumes-companhia",
+    "nome": "Perfumes & Companhia",
+    "site": "https://www.perfumesecompanhia.pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "pagina_produto",
+    "ativa": true,
+    "termos": {
+      "url": "https://www.perfumesecompanhia.pt/pt/termos-e-condicoes.html",
+      "revistosEm": "2026-12-16",
+      "resumo": "Os termos gerais e os de registo tratam de envios, pagamentos, devoluções, preços e privacidade. Não têm cláusulas sobre acesso automático, robôs ou extração de dados."
+    },
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20,
+    "notaPortes": "Portugal continental: 3 €, grátis acima de 35 €."
+  },
+  {
+    "id": "douglas",
+    "nome": "Douglas",
+    "site": "https://www.douglas.pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "manual",
+    "ativa": true,
+    "termos": {
+      "url": "https://www.douglas.pt/termos-e-condicoes-de-utilizacao/",
+      "revistosEm": "2026-12-16",
+      "resumo": "Os termos de utilização proíbem usar «software ou outros mecanismos automáticos ou manuais para copiar» o site ou o seu conteúdo. Por isso, esta loja só tem preços inseridos à mão."
+    },
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20,
+    "notaPortes": "Entrega gratuita a partir de 35 €, segundo o site."
+  },
+  {
+    "id": "sephora",
+    "nome": "Sephora",
+    "site": "https://www.sephora.pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "manual",
+    "ativa": false,
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20
+  },
+  {
+    "id": "el-corte-ingles",
+    "nome": "El Corte Inglés",
+    "site": "https://www.elcorteingles.pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "manual",
+    "ativa": false,
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20
+  },
+  {
+    "id": "wells",
+    "nome": "Wells",
+    "site": "https://wells.pt/",
+    "pais": "PT",
+    "moeda": "EUR",
+    "conector": "manual",
+    "ativa": false,
+    "intervaloHoras": 24,
+    "atrasoMinimoSegundos": 20
+  }
+]

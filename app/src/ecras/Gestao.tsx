@@ -26,8 +26,9 @@ interface Problema {
 
 /** Estado de cada loja: o da última publicação do serviço ou, sem ele, o que diz lojas.json. */
 function textoDoEstado(loja: Loja, r: EstadoLojaRecolha | undefined, agora: Date): string {
+  if (!loja.ativa) return 'Inativa'
   if (r?.estado === 'manual' || (!r && loja.conector === 'manual')) return 'Só preços manuais'
-  if (!r) return loja.ativa ? 'Ainda sem recolha' : 'Inativa'
+  if (!r) return 'Ainda sem recolha'
   if (r.estado === 'revisao') return 'Precisa de revisão'
   if (r.estado === 'pausada' && r.pausadaAte && Date.parse(r.pausadaAte) > agora.getTime()) {
     return `Em pausa até ${formatarDataHora(r.pausadaAte)}`

@@ -28,6 +28,23 @@ describe('robotsPermite (ficheiros reais de 15/12/2026)', () => {
   })
 })
 
+describe('robotsPermite (ficheiros reais de 16/12/2026)', () => {
+  it('Primor (pt.primor.eu, fins de linha CRLF): produto permitido; ordenação, pesquisa e checkout proibidos', () => {
+    const r = robots('primor')
+    expect(robotsPermite(r, 'https://pt.primor.eu/pt_pt/calvin-klein-ck-one-colonia-unisex-111565.html')).toBe(true)
+    expect(robotsPermite(r, 'https://pt.primor.eu/pt_pt/perfumes?orderby=price')).toBe(false)
+    expect(robotsPermite(r, 'https://pt.primor.eu/pt_pt/catalogsearch/result/?query=dior')).toBe(false)
+    expect(robotsPermite(r, 'https://pt.primor.eu/pt_pt/checkout/cart/')).toBe(false)
+  })
+  it('Notino: produto permitido; /api/, carrinho e imagens proibidos', () => {
+    const r = robots('notino')
+    expect(robotsPermite(r, 'https://www.notino.pt/hermes/un-jardin-sur-le-nil-eau-de-toilette-unissexo/p-80857/')).toBe(true)
+    expect(robotsPermite(r, 'https://www.notino.pt/api/produtos/1')).toBe(false)
+    expect(robotsPermite(r, 'https://www.notino.pt/cart/1')).toBe(false)
+    expect(robotsPermite(r, 'https://www.notino.pt/imagens/frasco.jpg')).toBe(false)
+  })
+})
+
 describe('robotsPermite (regras)', () => {
   it('o grupo com o nome do agente substitui o grupo *', () => {
     const r = 'User-agent: *\nDisallow: /\n\nUser-agent: PerfumeAdvisor\nDisallow: /privado\n'
